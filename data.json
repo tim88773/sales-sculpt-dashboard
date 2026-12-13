@@ -3,9 +3,9 @@
     "company": "黛莉貝爾有限公司",
     "title": "人員業績、客單與雕塑件數即時看板",
     "date": "115/12/13",
-    "print_time": "115年12月13日 21:10",
-    "generated_at": "2026-12-13 21:10:18",
-    "record_count": 1080,
+    "print_time": "115年12月13日 21:19",
+    "generated_at": "2026-12-13 21:20:07",
+    "record_count": 1105,
     "stores": [
       "6002 開發活動場",
       "8001 高雄明誠"
@@ -13,11 +13,11 @@
     "source_file": "櫃別交易明細表.xlsx"
   },
   "summary": {
-    "total_sales": 1026637,
-    "staff_order_sum": 113,
-    "staff_aov": 9085,
-    "unique_orders": 110,
-    "unique_aov": 9333,
+    "total_sales": 1046413,
+    "staff_order_sum": 116,
+    "staff_aov": 9021,
+    "unique_orders": 113,
+    "unique_aov": 9260,
     "target_qty": 32,
     "target_amount": 149555,
     "other_qty": 58,
@@ -72,9 +72,9 @@
       },
       {
         "store": "8001 高雄明誠",
-        "sales": 704903,
-        "net_orders": 72,
-        "aov": 9790,
+        "sales": 724679,
+        "net_orders": 75,
+        "aov": 9662,
         "target_qty": 24,
         "other_qty": 48,
         "all_sculpt": 72
@@ -204,6 +204,33 @@
     },
     {
       "rank": 5,
+      "name": "黃乙丹活動",
+      "sales": 68774,
+      "net_orders": 6,
+      "pos_orders": 6,
+      "neg_orders": 0,
+      "zero_orders": 1,
+      "aov": 11462,
+      "target_qty": 3,
+      "other_qty": 0,
+      "all_sculpt": 3,
+      "target_map": {
+        "R80201": 0,
+        "R80231": 0,
+        "N7001": 3,
+        "R982": 0,
+        "R8051": 0,
+        "R80511": 0
+      },
+      "target_items": [
+        {
+          "code": "N7001",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "name": "張瓊文活動",
       "sales": 66051,
       "net_orders": 6,
@@ -225,7 +252,29 @@
       "target_items": []
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "name": "許詩惠活動",
+      "sales": 62468,
+      "net_orders": 7,
+      "pos_orders": 7,
+      "neg_orders": 0,
+      "zero_orders": 0,
+      "aov": 8924,
+      "target_qty": 0,
+      "other_qty": 3,
+      "all_sculpt": 3,
+      "target_map": {
+        "R80201": 0,
+        "R80231": 0,
+        "N7001": 0,
+        "R982": 0,
+        "R8051": 0,
+        "R80511": 0
+      },
+      "target_items": []
+    },
+    {
+      "rank": 8,
       "name": "林宥岑活動",
       "sales": 59201,
       "net_orders": 7,
@@ -250,55 +299,6 @@
           "qty": 1
         }
       ]
-    },
-    {
-      "rank": 7,
-      "name": "黃乙丹活動",
-      "sales": 58478,
-      "net_orders": 5,
-      "pos_orders": 5,
-      "neg_orders": 0,
-      "zero_orders": 1,
-      "aov": 11696,
-      "target_qty": 3,
-      "other_qty": 0,
-      "all_sculpt": 3,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 0,
-        "N7001": 3,
-        "R982": 0,
-        "R8051": 0,
-        "R80511": 0
-      },
-      "target_items": [
-        {
-          "code": "N7001",
-          "qty": 3
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "name": "許詩惠活動",
-      "sales": 58328,
-      "net_orders": 6,
-      "pos_orders": 6,
-      "neg_orders": 0,
-      "zero_orders": 0,
-      "aov": 9721,
-      "target_qty": 0,
-      "other_qty": 3,
-      "all_sculpt": 3,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 0,
-        "N7001": 0,
-        "R982": 0,
-        "R8051": 0,
-        "R80511": 0
-      },
-      "target_items": []
     },
     {
       "rank": 9,
@@ -529,16 +529,16 @@
     },
     {
       "rank": 18,
-      "name": "閻佳蓉",
-      "sales": 22745,
+      "name": "林佳怡活動",
+      "sales": 26460,
       "net_orders": 4,
       "pos_orders": 4,
       "neg_orders": 0,
       "zero_orders": 0,
-      "aov": 5686,
+      "aov": 6615,
       "target_qty": 0,
-      "other_qty": 21,
-      "all_sculpt": 21,
+      "other_qty": 0,
+      "all_sculpt": 0,
       "target_map": {
         "R80201": 0,
         "R80231": 0,
@@ -551,16 +551,16 @@
     },
     {
       "rank": 19,
-      "name": "林佳怡活動",
-      "sales": 21120,
-      "net_orders": 3,
-      "pos_orders": 3,
+      "name": "閻佳蓉",
+      "sales": 22745,
+      "net_orders": 4,
+      "pos_orders": 4,
       "neg_orders": 0,
       "zero_orders": 0,
-      "aov": 7040,
+      "aov": 5686,
       "target_qty": 0,
-      "other_qty": 0,
-      "all_sculpt": 0,
+      "other_qty": 21,
+      "all_sculpt": 21,
       "target_map": {
         "R80201": 0,
         "R80231": 0,
@@ -1016,7 +1016,7 @@
     }
   ],
   "notes": [
-    "總業績對帳一致：6002 開發活動場 321,734 元 ＋ 8001 高雄明誠 704,903 元 ＝ 全區合計 1,026,637 元。",
+    "總業績對帳一致：6002 開發活動場 321,734 元 ＋ 8001 高雄明誠 724,679 元 ＝ 全區合計 1,046,413 元。",
     "同人代號歸戶：「蔡欣樺」（11,674 元，單號 [8001] 2026121300047）已併入「蔡欣樺活動」。",
     "款號精準比對：取 13 碼商品代號第 3–8 碼去除前導 0 比對，避免 R8020/R80201、R8023/R80231、R8051/R80511 重複計數。",
     "多人共單（3 筆）：[6002] 2026121300010（葉靜樺活動＋許容嫥活動）；[8001] 2026121300013（張瓊文活動＋葉靜樺活動）；[8001] 2026121300047（蔡欣樺活動＋黃思嫺），業績依明細歸屬各人，「實單合計」已扣除重複。",
