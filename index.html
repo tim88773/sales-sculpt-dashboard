@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>人員業績客單與雕塑件數即時看板｜黛莉貝爾</title>
+  <style>
+    :root {
+      --navy: #16325b;
+      --navy-2: #1f4e78;
+      --blue: #2f66a9;
+      --green: #2e6b34;
+      --green-soft: #e9f5eb;
+      --amber: #9a4b12;
+      --amber-soft: #fdf2e9;
+      --bg: #f3f6fb;
+      --card: #ffffff;
+      --text: #1c2434;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --zebra: #f8fafc;
+      --shadow: 0 6px 20px rgba(22, 50, 91, 0.07);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .num { font-variant-numeric: tabular-nums; }
+
+    /* Hero Header */
+    .hero {
+      background: linear-gradient(135deg, #102542 0%, #1f4e78 65%, #2b6cb0 100%);
+      color: #fff;
+      padding: 22px 20px 26px;
+      box-shadow: 0 4px 18px rgba(16, 37, 66, 0.18);
+    }
+    .hero-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.25rem, 2.5vw, 1.65rem);
+      font-weight: 800;
+      letter-spacing: 0.3px;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      font-size: 0.86rem;
+      color: #dbeafe;
+    }
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .btn-refresh {
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.32);
+      color: #fff;
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.18s, transform 0.12s;
+      font-family: inherit;
+    }
+    .btn-refresh:hover { background: rgba(255,255,255,0.24); }
+    .btn-refresh:active { transform: scale(0.97); }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 18px 16px 40px;
+    }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 960px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 520px) { .kpi-grid { grid-template-columns: 1fr; } }
+
+    .kpi-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+      border-top: 4px solid var(--navy-2);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .kpi-card.blue { border-top-color: var(--blue); }
+    .kpi-card.green { border-top-color: var(--green); }
+    .kpi-card.amber { border-top-color: var(--amber); }
+
+    .kpi-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .kpi-value {
+      font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -0.3px;
+    }
+    .kpi-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* Spotlight Strip (Top 3 Champions) */
+    .spot-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 760px) { .spot-grid { grid-template-columns: 1fr; } }
+
+    .spot-card {
+      background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .spot-left { display: flex; align-items: center; gap: 10px; }
+    .spot-icon {
+      width: 36px; height: 36px; border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.15rem; flex-shrink: 0;
+    }
+    .spot-icon.gold { background: #fef3c7; }
+    .spot-icon.blue { background: #dbeafe; }
+    .spot-icon.green { background: #dcfce7; }
+    .spot-title { font-size: 0.76rem; color: var(--muted); font-weight: 700; }
+    .spot-name { font-size: 1rem; font-weight: 800; color: var(--text); }
+    .spot-metric { text-align: right; font-weight: 800; font-size: 1.05rem; color: var(--navy-2); }
+    .spot-metric small { display: block; font-size: 0.73rem; font-weight: 500; color: var(--muted); }
+
+    /* Tabs */
+    .tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .tab-btn {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 9px 18px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.16s;
+      font-family: inherit;
+    }
+    .tab-btn:hover { border-color: var(--navy-2); color: var(--navy-2); }
+    .tab-btn.active {
+      background: var(--navy-2);
+      border-color: var(--navy-2);
+      color: #fff;
+      box-shadow: 0 3px 10px rgba(31, 78, 120, 0.25);
+    }
+
+    /* Panel Card */
+    .panel {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+    .panel-bar {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .panel-title {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .search-input {
+      padding: 7px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-family: inherit;
+      width: 170px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--navy-2); }
+    .pill {
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .pill.active {
+      background: #e8f0fa;
+      border-color: var(--navy-2);
+      color: var(--navy-2);
+    }
+
+    /* Responsive Table */
+    .table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      min-width: 780px;
+    }
+    thead th {
+      background: var(--navy-2);
+      color: #fff;
+      padding: 11px 10px;
+      font-weight: 700;
+      text-align: center;
+      white-space: nowrap;
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+    thead th.th-green { background: var(--green); }
+    thead th.th-green-lt { background: #467a36; }
+    thead th.th-amber { background: var(--amber); }
+    thead th.sortable { cursor: pointer; user-select: none; }
+    thead th.sortable:hover { filter: brightness(1.1); }
+
+    tbody td {
+      padding: 10px 10px;
+      border-bottom: 1px solid #edf2f7;
+      vertical-align: middle;
+    }
+    tbody tr:nth-child(even) { background: var(--zebra); }
+    tbody tr:hover { background: #eef5ff; }
+
+    /* Sticky first two columns on narrow viewports */
+    th.sticky-1, td.sticky-1 { position: sticky; left: 0; z-index: 1; }
+    th.sticky-2, td.sticky-2 { position: sticky; left: 50px; z-index: 1; }
+    thead th.sticky-1, thead th.sticky-2 { z-index: 3; }
+    tbody td.sticky-1, tbody td.sticky-2 { background: inherit; }
+    tbody tr:nth-child(odd) td.sticky-1, tbody tr:nth-child(odd) td.sticky-2 { background: #fff; }
+    tbody tr:nth-child(even) td.sticky-1, tbody tr:nth-child(even) td.sticky-2 { background: var(--zebra); }
+    tbody tr:hover td.sticky-1, tbody tr:hover td.sticky-2 { background: #eef5ff; }
+    tfoot tr.tot-1 td { background: #dce6f5; font-weight: 800; color: var(--navy); border-top: 2px solid var(--navy-2); }
+    tfoot tr.tot-2 td { background: #eef2f6; font-weight: 800; color: var(--text); border-bottom: 2px solid var(--navy-2); }
+    tfoot td { padding: 10px 10px; }
+
+    .ta-c { text-align: center; }
+    .ta-r { text-align: right; }
+    .ta-l { text-align: left; }
+
+    .rank-badge {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 26px; height: 24px; border-radius: 6px;
+      font-weight: 800; font-size: 0.82rem;
+    }
+    .rank-1 { background: #fef3c7; color: #b45309; }
+    .rank-2 { background: #e2e8f0; color: #334155; }
+    .rank-3 { background: #ffedd5; color: #9a3412; }
+
+    .sales-cell {
+      min-width: 120px;
+    }
+    .sales-val { font-weight: 800; color: var(--navy); }
+    .bar-track {
+      height: 5px; background: #e2e8f0; border-radius: 99px; margin-top: 4px; overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%; background: linear-gradient(90deg, #2f66a9, #1f4e78); border-radius: 99px;
+    }
+    .bar-fill.green { background: linear-gradient(90deg, #4f9446, #2e6b34); }
+    .bar-fill.amber { background: linear-gradient(90deg, #c76b25, #9a4b12); }
+
+    .sculpt-strong {
+      display: inline-block;
+      min-width: 28px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      color: var(--green);
+      font-weight: 800;
+    }
+    .zero-muted { color: #cbd5e1; }
+
+    .chip-wrap { display: flex; flex-wrap: wrap; gap: 5px; }
+    .chip {
+      display: inline-flex; align-items: center; gap: 3px;
+      padding: 2px 8px; border-radius: 6px;
+      font-size: 0.78rem; font-weight: 700;
+      background: var(--green-soft); color: var(--green);
+      white-space: nowrap;
+    }
+    .chip.amber { background: var(--amber-soft); color: var(--amber); }
+    .chip.seller { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+
+    .zero-row td { color: #94a3b8; }
+    .footnote {
+      padding: 12px 18px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      background: #f8fafc;
+      border-top: 1px solid var(--border);
+    }
+
+    .notes-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      box-shadow: var(--shadow);
+    }
+    .notes-card h3 {
+      margin: 0 0 8px;
+      font-size: 0.94rem;
+      color: var(--navy);
+    }
+    .notes-card ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.83rem;
+      color: #475569;
+    }
+    .notes-card li { margin-bottom: 4px; }
+
+    .hidden { display: none !important; }
+    .status-msg {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1 id="pageTitle">人員業績、客單與雕塑件數即時看板</h1>
+        <div class="hero-meta">
+          <span id="metaDate">📅 交易日期：載入中…</span>
+          <span id="metaUpdate">🕒 更新時間：載入中…</span>
+          <span id="metaScope">🏬 統計範圍：載入中…</span>
+        </div>
+      </div>
+      <button class="btn-refresh" id="btnRefresh" type="button">🔄 重新載入最新資料</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="loadingBox" class="status-msg">正在載入最新統計資料…</div>
+
+    <div id="app" class="hidden">
+      <!-- KPI Cards -->
+      <section class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">全區總業績</div>
+          <div class="kpi-value num" id="kpiSales">-</div>
+          <div class="kpi-sub" id="kpiSalesSub">-</div>
+        </div>
+        <div class="kpi-card blue">
+          <div class="kpi-label">全區實單數 / 客單價</div>
+          <div class="kpi-value num" id="kpiOrders">-</div>
+          <div class="kpi-sub" id="kpiOrdersSub">-</div>
+        </div>
+        <div class="kpi-card green">
+          <div class="kpi-label">雕塑件數（指定 15 款）</div>
+          <div class="kpi-value num" id="kpiTarget">-</div>
+          <div class="kpi-sub" id="kpiTargetSub">-</div>
+        </div>
+        <div class="kpi-card amber">
+          <div class="kpi-label">全雕塑合計（含塑身配件）</div>
+          <div class="kpi-value num" id="kpiAllSculpt">-</div>
+          <div class="kpi-sub" id="kpiAllSculptSub">-</div>
+        </div>
+      </section>
+
+      <!-- Top 3 Highlights -->
+      <section class="spot-grid" id="spotGrid"></section>
+
+      <!-- Tabs -->
+      <nav class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="staff" type="button">👥 人員業績排行</button>
+        <button class="tab-btn" data-tab="target" type="button">👗 指定 15 款雕塑明細</button>
+        <button class="tab-btn" data-tab="other" type="button">🧩 其他塑身配件明細</button>
+      </nav>
+
+      <!-- Tab 1: Staff Leaderboard -->
+      <section id="tab-staff" class="panel">
+        <div class="panel-bar">
+          <div class="panel-title">全區人員業績、客單與雕塑件數總表</div>
+          <div class="controls">
+            <input type="search" id="staffSearch" class="search-input" placeholder="搜尋人員姓名…" />
+            <button class="pill active" data-sort="sales" type="button">依業績</button>
+            <button class="pill" data-sort="aov" type="button">依客單</button>
+            <button class="pill" data-sort="target_qty" type="button">依指定雕塑</button>
+            <button class="pill" data-sort="all_sculpt" type="button">依全雕塑</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="staffTable">
+            <thead id="staffHead"></thead>
+            <tbody id="staffBody"></tbody>
+            <tfoot id="staffFoot"></tfoot>
+          </table>
+        </div>
+        <div class="footnote" id="zeroCodesNote"></div>
+      </section>
+
+      <!-- Tab 2: Target 15 SKUs -->
+      <section id="tab-target" class="panel hidden">
+        <div class="panel-bar">
+          <div class="panel-title">指定 15 款雕塑衣銷售數量與金額</div>
+          <div class="controls">
+            <button class="pill active" id="toggleAllTarget" type="button">顯示全部 15 款</button>
+            <button class="pill" id="toggleActiveTarget" type="button">僅顯示有銷量</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th class="th-green" style="width:110px">款號</th>
+                <th class="th-green" style="width:170px">商品名稱</th>
+                <th class="th-green" style="width:95px">合計數量</th>
+                <th class="th-green" style="width:140px">銷售金額 (元)</th>
+                <th class="th-green">銷售人員與件數明細</th>
+              </tr>
+            </thead>
+            <tbody id="targetBody"></tbody>
+            <tfoot id="targetFoot"></tfoot>
+          </table>
+        </div>
+      </section>
+
+      <!-- Tab 3: Other Sculpt Accessories -->
+      <section id="tab-other" class="panel hidden">
+        <div class="panel-bar">
+          <div class="panel-title">其他雕塑 / 塑身配件銷售明細（未列於上述 15 款）</div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th class="th-amber" style="width:110px">款號</th>
+                <th class="th-amber" style="width:170px">商品名稱</th>
+                <th class="th-amber" style="width:95px">合計數量</th>
+                <th class="th-amber" style="width:140px">銷售金額 (元)</th>
+                <th class="th-amber">銷售人員與件數明細</th>
+              </tr>
+            </thead>
+            <tbody id="otherBody"></tbody>
+            <tfoot id="otherFoot"></tfoot>
+          </table>
+        </div>
+      </section>
+
+      <!-- Reconciliation Notes -->
+      <section class="notes-card">
+        <h3>📋 統計口徑與對帳說明</h3>
+        <ul id="notesList"></ul>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const fmt = (n) => Number(n || 0).toLocaleString('zh-TW');
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+    const SKU_SHORT = {
+      R80201: '九分保健衣',
+      R80231: '五分保健衣',
+      N7001: '連身束',
+      R982: '鑽石連身束',
+      R8051: '胸罩長束衣',
+      R80511: '胸罩長束衣',
+      R80101: '雕塑衣',
+      R8020: '九分保健衣',
+      R8023: '五分保健衣',
+      R80131: '雕塑衣',
+      R8021: '雕塑衣',
+      R8022: '雕塑衣',
+      R8050: '胸罩長束衣',
+      R937: '長塑衣',
+      R8017: '雕塑衣',
+    };
+
+    let DATA = null;
+    let currentSort = 'sales';
+    let searchQuery = '';
+    let showOnlyActiveTarget = false;
+
+    async function loadData() {
+      const btn = document.getElementById('btnRefresh');
+      btn.textContent = '⏳ 載入中…';
+      try {
+        const res = await fetch(`./data.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        DATA = await res.json();
+        renderAll();
+        document.getElementById('loadingBox').classList.add('hidden');
+        document.getElementById('app').classList.remove('hidden');
+      } catch (err) {
+        document.getElementById('loadingBox').textContent = `載入資料失敗：${err.message}（請確認 data.json 存在於同目錄並透過網頁伺服器開啟）`;
+      } finally {
+        btn.textContent = '🔄 重新載入最新資料';
+      }
+    }
+
+    function renderAll() {
+      const { meta, summary, staff, notes } = DATA;
+      document.getElementById('pageTitle').textContent = `${meta.company}｜${meta.title}`;
+      document.getElementById('metaDate').textContent = `📅 交易日期：${meta.date}`;
+      document.getElementById('metaUpdate').textContent = `🕒 資料時間：${meta.print_time || meta.generated_at}（${fmt(meta.record_count)} 筆明細）`;
+      document.getElementById('metaScope').textContent = `🏬 統計範圍：${meta.stores.join('、')}`;
+
+      // KPIs
+      document.getElementById('kpiSales').textContent = `${fmt(summary.total_sales)} 元`;
+      document.getElementById('kpiSalesSub').textContent = summary.stores.map(s => `${s.store.slice(0,4)}：${fmt(s.sales)} 元`).join(' ｜ ');
+
+      document.getElementById('kpiOrders').textContent = `${fmt(summary.unique_orders)} 單 / ${fmt(summary.unique_aov)} 元`;
+      document.getElementById('kpiOrdersSub').textContent = `人單加總 ${fmt(summary.staff_order_sum)} 單（客單 ${fmt(summary.staff_aov)} 元）｜共 ${summary.staff_count} 人`;
+
+      document.getElementById('kpiTarget').textContent = `${fmt(summary.target_qty)} 件`;
+      document.getElementById('kpiTargetSub').textContent = `指定款金額 ${fmt(summary.target_amount)} 元（有銷量 ${summary.active_target_codes.length} 款）`;
+
+      document.getElementById('kpiAllSculpt').textContent = `${fmt(summary.all_sculpt)} 件`;
+      document.getElementById('kpiAllSculptSub').textContent = `指定款 ${fmt(summary.target_qty)} 件 ＋ 其他配件 ${fmt(summary.other_qty)} 件（配件金額 ${fmt(summary.other_amount)} 元）`;
+
+      // Spotlights
+      if (staff.length > 0) {
+        const topSales = [...staff].sort((a,b) => b.sales - a.sales)[0];
+        const topAov = [...staff].sort((a,b) => b.aov - a.aov)[0];
+        const topSculpt = [...staff].sort((a,b) => b.target_qty - a.target_qty || b.all_sculpt - a.all_sculpt)[0];
+        document.getElementById('spotGrid').innerHTML = `
+          <div class="spot-card">
+            <div class="spot-left">
+              <div class="spot-icon gold">👑</div>
+              <div><div class="spot-title">業績冠軍</div><div class="spot-name">${esc(topSales.name)}</div></div>
+            </div>
+            <div class="spot-metric num">${fmt(topSales.sales)} 元<small>${topSales.net_orders} 單｜客單 ${fmt(topSales.aov)}</small></div>
+          </div>
+          <div class="spot-card">
+            <div class="spot-left">
+              <div class="spot-icon blue">💎</div>
+              <div><div class="spot-title">客單冠軍</div><div class="spot-name">${esc(topAov.name)}</div></div>
+            </div>
+            <div class="spot-metric num">${fmt(topAov.aov)} 元<small>${topAov.net_orders} 單｜業績 ${fmt(topAov.sales)}</small></div>
+          </div>
+          <div class="spot-card">
+            <div class="spot-left">
+              <div class="spot-icon green">✨</div>
+              <div><div class="spot-title">指定雕塑件數王</div><div class="spot-name">${esc(topSculpt.name)}</div></div>
+            </div>
+            <div class="spot-metric num" style="color:var(--green)">${fmt(topSculpt.target_qty)} 件<small>全雕塑含配件 ${fmt(topSculpt.all_sculpt)} 件</small></div>
+          </div>
+        `;
+      }
+
+      renderStaffTable();
+      renderTargetTable();
+      renderOtherTable();
+
+      const zc = summary.zero_target_codes;
+      document.getElementById('zeroCodesNote').textContent = zc.length
+        ? `※ 指定 ${summary.target_codes.length} 款中，當日有銷量之 ${summary.active_target_codes.length} 款已列於上表右側；其餘 ${zc.length} 款（${zc.join('、')}）當日銷量皆為 0 件。`
+        : '';
+
+      document.getElementById('notesList').innerHTML = notes.map(n => `<li>${esc(n)}</li>`).join('');
+    }
+
+    function renderStaffTable() {
+      const { summary, staff } = DATA;
+      const activeCodes = summary.active_target_codes;
+      const maxSales = Math.max(...staff.map(s => s.sales), 1);
+
+      const headHtml = `<tr>
+        <th class="sticky-1" style="width:50px">排名</th>
+        <th class="sticky-2 ta-l" style="min-width:110px">服務員名稱</th>
+        <th class="sortable" data-col="sales">業績 (元)</th>
+        <th class="sortable" data-col="net_orders">有效單</th>
+        <th class="sortable" data-col="aov">客單價 (元)</th>
+        <th class="th-green sortable" data-col="target_qty">雕塑件數<br/><small>(指定15款)</small></th>
+        <th class="th-amber sortable" data-col="other_qty">其他塑身<br/><small>配件</small></th>
+        <th class="th-amber sortable" data-col="all_sculpt">全雕塑<br/><small>合計</small></th>
+        ${activeCodes.map(c => `<th class="th-green-lt">${esc(c)}<br/><small>${esc(SKU_SHORT[c] || '')}</small></th>`).join('')}
+      </tr>`;
+      document.getElementById('staffHead').innerHTML = headHtml;
+
+      document.querySelectorAll('#staffHead th.sortable').forEach(th => {
+        th.addEventListener('click', () => setSort(th.dataset.col));
+      });
+
+      let rows = [...staff];
+      if (searchQuery.trim()) {
+        const q = searchQuery.trim().toLowerCase();
+        rows = rows.filter(r => r.name.toLowerCase().includes(q));
+      }
+      rows.sort((a, b) => (b[currentSort] - a[currentSort]) || (b.sales - a.sales));
+
+      const bodyHtml = rows.map((r, i) => {
+        const displayRank = i + 1;
+        const rCls = displayRank <= 3 ? `rank-${displayRank}` : '';
+        const rTxt = displayRank === 1 ? '🥇' : displayRank === 2 ? '🥈' : displayRank === 3 ? '🥉' : displayRank;
+        const pct = Math.max(3, Math.round((r.sales / maxSales) * 100));
+        return `<tr>
+          <td class="ta-c sticky-1"><span class="rank-badge ${rCls}">${rTxt}</span></td>
+          <td class="ta-l sticky-2" style="font-weight:700">${esc(r.name)}</td>
+          <td class="ta-r sales-cell num">
+            <div class="sales-val">${fmt(r.sales)}</div>
+            <div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>
+          </td>
+          <td class="ta-c num" style="font-weight:700">${fmt(r.net_orders)}</td>
+          <td class="ta-r num">${fmt(r.aov)}</td>
+          <td class="ta-c num">${r.target_qty ? `<span class="sculpt-strong">${fmt(r.target_qty)}</span>` : '<span class="zero-muted">-</span>'}</td>
+          <td class="ta-c num">${r.other_qty ? fmt(r.other_qty) : '<span class="zero-muted">-</span>'}</td>
+          <td class="ta-c num" style="font-weight:700">${r.all_sculpt ? fmt(r.all_sculpt) : '<span class="zero-muted">-</span>'}</td>
+          ${activeCodes.map(c => {
+            const v = r.target_map[c] || 0;
+            return `<td class="ta-c num">${v ? `<span class="chip">${v}</span>` : '<span class="zero-muted">-</span>'}</td>`;
+          }).join('')}
+        </tr>`;
+      }).join('');
+      document.getElementById('staffBody').innerHTML = bodyHtml || `<tr><td colspan="${8 + activeCodes.length}" class="ta-c" style="padding:24px;color:var(--muted)">查無符合的人員資料</td></tr>`;
+
+      const skuTotals = activeCodes.map(c => {
+        const sumC = staff.reduce((acc, r) => acc + (r.target_map[c] || 0), 0);
+        return `<td class="ta-c num">${fmt(sumC)}</td>`;
+      }).join('');
+
+      document.getElementById('staffFoot').innerHTML = `
+        <tr class="tot-1">
+          <td class="sticky-1"></td>
+          <td class="ta-l sticky-2">合計 (人單加總)</td>
+          <td class="ta-r num">${fmt(summary.total_sales)}</td>
+          <td class="ta-c num">${fmt(summary.staff_order_sum)}</td>
+          <td class="ta-r num">${fmt(summary.staff_aov)}</td>
+          <td class="ta-c num">${fmt(summary.target_qty)}</td>
+          <td class="ta-c num">${fmt(summary.other_qty)}</td>
+          <td class="ta-c num">${fmt(summary.all_sculpt)}</td>
+          ${skuTotals}
+        </tr>
+        <tr class="tot-2">
+          <td class="sticky-1"></td>
+          <td class="ta-l sticky-2">實單合計 (扣共單)</td>
+          <td class="ta-r num">${fmt(summary.total_sales)}</td>
+          <td class="ta-c num">${fmt(summary.unique_orders)}</td>
+          <td class="ta-r num">${fmt(summary.unique_aov)}</td>
+          <td class="ta-c num">${fmt(summary.target_qty)}</td>
+          <td class="ta-c num">${fmt(summary.other_qty)}</td>
+          <td class="ta-c num">${fmt(summary.all_sculpt)}</td>
+          ${skuTotals}
+        </tr>
+      `;
+    }
+
+    function renderTargetTable() {
+      const { target_skus, summary } = DATA;
+      const list = showOnlyActiveTarget ? target_skus.filter(x => x.qty > 0) : target_skus;
+      const maxQ = Math.max(...target_skus.map(x => x.qty), 1);
+
+      document.getElementById('targetBody').innerHTML = list.map(item => {
+        const z = item.qty === 0;
+        const pct = z ? 0 : Math.max(6, Math.round((item.qty / maxQ) * 100));
+        const sellers = item.sellers.length
+          ? `<div class="chip-wrap">${item.sellers.map(s => `<span class="chip seller">${esc(s.staff)} (${s.qty})</span>`).join('')}</div>`
+          : '<span class="zero-muted">-</span>';
+        return `<tr class="${z ? 'zero-row' : ''}">
+          <td class="ta-c" style="font-weight:${z ? 500 : 800}">${esc(item.code)}</td>
+          <td class="ta-l">${esc(item.name)}</td>
+          <td class="ta-c num">
+            ${z ? '-' : `<span class="sculpt-strong">${fmt(item.qty)}</span><div class="bar-track"><div class="bar-fill green" style="width:${pct}%"></div></div>`}
+          </td>
+          <td class="ta-r num" style="font-weight:${z ? 400 : 700}">${z ? '-' : fmt(item.amount)}</td>
+          <td class="ta-l">${sellers}</td>
+        </tr>`;
+      }).join('');
+
+      document.getElementById('targetFoot').innerHTML = `<tr class="tot-1">
+        <td class="ta-c">指定 15 款合計</td>
+        <td></td>
+        <td class="ta-c num">${fmt(summary.target_qty)}</td>
+        <td class="ta-r num">${fmt(summary.target_amount)}</td>
+        <td></td>
+      </tr>`;
+    }
+
+    function renderOtherTable() {
+      const { other_skus, summary } = DATA;
+      const maxQ = Math.max(...other_skus.map(x => x.qty), 1);
+
+      document.getElementById('otherBody').innerHTML = other_skus.map(item => {
+        const pct = Math.max(6, Math.round((item.qty / maxQ) * 100));
+        const sellers = item.sellers.length
+          ? `<div class="chip-wrap">${item.sellers.map(s => `<span class="chip seller">${esc(s.staff)} (${s.qty})</span>`).join('')}</div>`
+          : '<span class="zero-muted">-</span>';
+        return `<tr>
+          <td class="ta-c" style="font-weight:800">${esc(item.code)}</td>
+          <td class="ta-l">${esc(item.name)}</td>
+          <td class="ta-c num">
+            <span class="chip amber">${fmt(item.qty)}</span>
+            <div class="bar-track"><div class="bar-fill amber" style="width:${pct}%"></div></div>
+          </td>
+          <td class="ta-r num" style="font-weight:700">${fmt(item.amount)}</td>
+          <td class="ta-l">${sellers}</td>
+        </tr>`;
+      }).join('');
+
+      document.getElementById('otherFoot').innerHTML = `<tr class="tot-1">
+        <td class="ta-c">其他配件合計</td>
+        <td></td>
+        <td class="ta-c num">${fmt(summary.other_qty)}</td>
+        <td class="ta-r num">${fmt(summary.other_amount)}</td>
+        <td></td>
+      </tr>`;
+    }
+
+    function setSort(col) {
+      currentSort = col;
+      document.querySelectorAll('.controls .pill[data-sort]').forEach(p => {
+        p.classList.toggle('active', p.dataset.sort === col);
+      });
+      renderStaffTable();
+    }
+
+    // Event bindings
+    document.getElementById('btnRefresh').addEventListener('click', loadData);
+    document.getElementById('staffSearch').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderStaffTable();
+    });
+    document.querySelectorAll('.controls .pill[data-sort]').forEach(p => {
+      p.addEventListener('click', () => setSort(p.dataset.sort));
+    });
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        ['staff', 'target', 'other'].forEach(t => {
+          document.getElementById(`tab-${t}`).classList.toggle('hidden', t !== btn.dataset.tab);
+        });
+      });
+    });
+    document.getElementById('toggleAllTarget').addEventListener('click', () => {
+      showOnlyActiveTarget = false;
+      document.getElementById('toggleAllTarget').classList.add('active');
+      document.getElementById('toggleActiveTarget').classList.remove('active');
+      renderTargetTable();
+    });
+    document.getElementById('toggleActiveTarget').addEventListener('click', () => {
+      showOnlyActiveTarget = true;
+      document.getElementById('toggleActiveTarget').classList.add('active');
+      document.getElementById('toggleAllTarget').classList.remove('active');
+      renderTargetTable();
+    });
+
+    loadData();
+  </script>
+</body>
+</html>
