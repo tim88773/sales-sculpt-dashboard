@@ -4,23 +4,24 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>人員業績客單與雕塑件數即時看板｜黛莉貝爾</title>
+  <title>活動目標與人員業績雕塑看板｜黛莉貝爾</title>
   <style>
     :root {
-      --navy: #16325b;
+      --navy: #142b4d;
       --navy-2: #1f4e78;
       --blue: #2f66a9;
-      --green: #2e6b34;
-      --green-soft: #e9f5eb;
-      --amber: #9a4b12;
-      --amber-soft: #fdf2e9;
+      --green: #1f7a3e;
+      --green-soft: #e6f6ec;
+      --amber: #b45309;
+      --amber-soft: #fef3c7;
+      --red: #c62828;
       --bg: #f3f6fb;
       --card: #ffffff;
       --text: #1c2434;
       --muted: #64748b;
       --border: #e2e8f0;
       --zebra: #f8fafc;
-      --shadow: 0 6px 20px rgba(22, 50, 91, 0.07);
+      --shadow: 0 6px 20px rgba(20, 43, 77, 0.07);
       --radius: 14px;
     }
 
@@ -33,70 +34,266 @@
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
     }
-
     .num { font-variant-numeric: tabular-nums; }
 
     /* Hero Header */
     .hero {
-      background: linear-gradient(135deg, #102542 0%, #1f4e78 65%, #2b6cb0 100%);
+      background: linear-gradient(135deg, #0f223d 0%, #1f4e78 65%, #2b6cb0 100%);
       color: #fff;
-      padding: 22px 20px 26px;
-      box-shadow: 0 4px 18px rgba(16, 37, 66, 0.18);
+      padding: 20px 20px 24px;
+      box-shadow: 0 4px 18px rgba(15, 34, 61, 0.2);
     }
     .hero-inner {
-      max-width: 1240px;
+      max-width: 1260px;
       margin: 0 auto;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 12px;
     }
     .hero h1 {
       margin: 0 0 6px;
-      font-size: clamp(1.25rem, 2.5vw, 1.65rem);
+      font-size: clamp(1.2rem, 2.4vw, 1.6rem);
       font-weight: 800;
       letter-spacing: 0.3px;
     }
     .hero-meta {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px 16px;
-      font-size: 0.86rem;
+      gap: 6px 16px;
+      font-size: 0.84rem;
       color: #dbeafe;
     }
-    .hero-meta span {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-    }
     .btn-refresh {
-      background: rgba(255,255,255,0.14);
-      border: 1px solid rgba(255,255,255,0.32);
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.35);
       color: #fff;
       padding: 8px 15px;
       border-radius: 999px;
-      font-size: 0.86rem;
-      font-weight: 600;
+      font-size: 0.85rem;
+      font-weight: 700;
       cursor: pointer;
       transition: background 0.18s, transform 0.12s;
       font-family: inherit;
     }
-    .btn-refresh:hover { background: rgba(255,255,255,0.24); }
+    .btn-refresh:hover { background: rgba(255,255,255,0.25); }
     .btn-refresh:active { transform: scale(0.97); }
 
     .container {
-      max-width: 1240px;
+      max-width: 1260px;
       margin: 0 auto;
-      padding: 18px 16px 40px;
+      padding: 18px 16px 44px;
+    }
+
+    /* Campaign Master Target Banner */
+    .goal-banner {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      border: 1px solid var(--border);
+    }
+    .goal-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .goal-title {
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: var(--navy-2);
+      letter-spacing: 0.3px;
+      margin-bottom: 4px;
+    }
+    .goal-numbers {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px 14px;
+    }
+    .goal-actual {
+      font-size: clamp(1.55rem, 3vw, 2.05rem);
+      font-weight: 900;
+      color: var(--navy);
+      line-height: 1.1;
+    }
+    .goal-target-txt {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .goal-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .goal-pct-badge {
+      font-size: 1.25rem;
+      font-weight: 900;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: #e8f0fa;
+      color: var(--navy-2);
+    }
+    .goal-pct-badge.hit { background: var(--green-soft); color: var(--green); }
+    .goal-gap-txt {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .goal-gap-txt.hit { color: var(--green); }
+
+    .master-bar-track {
+      height: 12px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 16px;
+    }
+    .master-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #2563eb 0%, #1f4e78 60%, #16a34a 100%);
+      border-radius: 999px;
+      transition: width 0.45s ease;
+    }
+    .master-bar-fill.hit {
+      background: linear-gradient(90deg, #16a34a 0%, #22c55e 100%);
+    }
+
+    /* Day Switcher Grid */
+    .day-section-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .day-grid {
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      gap: 8px;
+    }
+    @media (max-width: 1060px) { .day-grid { grid-template-columns: repeat(4, 1fr); } }
+    @media (max-width: 560px) { .day-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    .day-card {
+      background: #f8fafc;
+      border: 1.5px solid var(--border);
+      border-radius: 11px;
+      padding: 9px 10px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      font-family: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .day-card:hover {
+      border-color: var(--navy-2);
+      background: #f0f6ff;
+      transform: translateY(-1px);
+    }
+    .day-card.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #fff;
+      box-shadow: 0 5px 14px rgba(20, 43, 77, 0.25);
+    }
+    .day-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+    }
+    .day-date {
+      font-size: 0.86rem;
+      font-weight: 800;
+    }
+    .wk-end { color: var(--red); }
+    .day-card.active .wk-end { color: #fca5a5; }
+
+    .day-badge {
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: #e2e8f0;
+      color: #475569;
+    }
+    .day-badge.hit { background: var(--green-soft); color: var(--green); }
+    .day-badge.prog { background: var(--amber-soft); color: var(--amber); }
+    .day-card.active .day-badge { background: rgba(255,255,255,0.2); color: #fff; }
+    .day-card.active .day-badge.hit { background: #22c55e; color: #fff; }
+
+    .day-sales {
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .day-card.active .day-sales { color: #fff; }
+    .day-card.pending .day-sales { color: #94a3b8; font-weight: 600; font-size: 0.84rem; }
+    .day-card.active.pending .day-sales { color: #cbd5e1; }
+
+    .day-target {
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+    .day-card.active .day-target { color: #cbd5e1; }
+
+    .mini-bar {
+      height: 4px;
+      background: #e2e8f0;
+      border-radius: 99px;
+      overflow: hidden;
+      margin-top: 2px;
+    }
+    .day-card.active .mini-bar { background: rgba(255,255,255,0.22); }
+    .mini-bar-fill { height: 100%; background: var(--blue); border-radius: 99px; }
+    .mini-bar-fill.hit { background: #16a34a; }
+    .day-card.active .mini-bar-fill { background: #93c5fd; }
+    .day-card.active .mini-bar-fill.hit { background: #4ade80; }
+
+    /* Current View Indicator */
+    .view-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 4px 2px 12px;
+    }
+    .view-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .view-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: #dbeafe;
+      color: var(--navy-2);
     }
 
     /* KPI Grid */
     .kpi-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-      margin-bottom: 16px;
+      gap: 12px;
+      margin-bottom: 14px;
     }
     @media (max-width: 960px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 520px) { .kpi-grid { grid-template-columns: 1fr; } }
@@ -104,7 +301,7 @@
     .kpi-card {
       background: var(--card);
       border-radius: var(--radius);
-      padding: 16px 18px;
+      padding: 15px 17px;
       box-shadow: var(--shadow);
       border-top: 4px solid var(--navy-2);
       display: flex;
@@ -115,28 +312,16 @@
     .kpi-card.green { border-top-color: var(--green); }
     .kpi-card.amber { border-top-color: var(--amber); }
 
-    .kpi-label {
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--muted);
-    }
-    .kpi-value {
-      font-size: clamp(1.35rem, 2.4vw, 1.75rem);
-      font-weight: 800;
-      color: var(--text);
-      letter-spacing: -0.3px;
-    }
-    .kpi-sub {
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
+    .kpi-label { font-size: 0.8rem; font-weight: 700; color: var(--muted); }
+    .kpi-value { font-size: clamp(1.3rem, 2.3vw, 1.65rem); font-weight: 800; color: var(--text); }
+    .kpi-sub { font-size: 0.77rem; color: var(--muted); }
 
-    /* Spotlight Strip (Top 3 Champions) */
+    /* Spotlight Strip */
     .spot-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 12px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
     @media (max-width: 760px) { .spot-grid { grid-template-columns: 1fr; } }
 
@@ -144,7 +329,7 @@
       background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 12px 16px;
+      padding: 12px 15px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -159,25 +344,25 @@
     .spot-icon.gold { background: #fef3c7; }
     .spot-icon.blue { background: #dbeafe; }
     .spot-icon.green { background: #dcfce7; }
-    .spot-title { font-size: 0.76rem; color: var(--muted); font-weight: 700; }
-    .spot-name { font-size: 1rem; font-weight: 800; color: var(--text); }
-    .spot-metric { text-align: right; font-weight: 800; font-size: 1.05rem; color: var(--navy-2); }
-    .spot-metric small { display: block; font-size: 0.73rem; font-weight: 500; color: var(--muted); }
+    .spot-title { font-size: 0.75rem; color: var(--muted); font-weight: 700; }
+    .spot-name { font-size: 0.98rem; font-weight: 800; color: var(--text); }
+    .spot-metric { text-align: right; font-weight: 800; font-size: 1.02rem; color: var(--navy-2); }
+    .spot-metric small { display: block; font-size: 0.72rem; font-weight: 500; color: var(--muted); }
 
     /* Tabs */
     .tabs {
       display: flex;
       gap: 8px;
       flex-wrap: wrap;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
     .tab-btn {
       background: var(--card);
       border: 1px solid var(--border);
       color: var(--muted);
-      padding: 9px 18px;
+      padding: 8px 16px;
       border-radius: 10px;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 700;
       cursor: pointer;
       transition: all 0.16s;
@@ -191,16 +376,16 @@
       box-shadow: 0 3px 10px rgba(31, 78, 120, 0.25);
     }
 
-    /* Panel Card */
+    /* Panel & Table */
     .panel {
       background: var(--card);
       border-radius: var(--radius);
       box-shadow: var(--shadow);
       overflow: hidden;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
     .panel-bar {
-      padding: 14px 18px;
+      padding: 13px 18px;
       border-bottom: 1px solid var(--border);
       display: flex;
       flex-wrap: wrap;
@@ -208,62 +393,37 @@
       justify-content: space-between;
       gap: 10px;
     }
-    .panel-title {
-      font-size: 1rem;
-      font-weight: 800;
-      color: var(--navy);
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .controls {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
+    .panel-title { font-size: 0.98rem; font-weight: 800; color: var(--navy); }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
     .search-input {
-      padding: 7px 12px;
+      padding: 6px 11px;
       border: 1px solid var(--border);
       border-radius: 8px;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       font-family: inherit;
-      width: 170px;
+      width: 160px;
       outline: none;
     }
     .search-input:focus { border-color: var(--navy-2); }
     .pill {
-      padding: 6px 11px;
+      padding: 5px 11px;
       border-radius: 999px;
       border: 1px solid var(--border);
       background: #fff;
       color: var(--muted);
-      font-size: 0.8rem;
+      font-size: 0.79rem;
       font-weight: 600;
       cursor: pointer;
       font-family: inherit;
     }
-    .pill.active {
-      background: #e8f0fa;
-      border-color: var(--navy-2);
-      color: var(--navy-2);
-    }
+    .pill.active { background: #e8f0fa; border-color: var(--navy-2); color: var(--navy-2); }
 
-    /* Responsive Table */
-    .table-wrap {
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.88rem;
-      min-width: 780px;
-    }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; min-width: 780px; }
     thead th {
       background: var(--navy-2);
       color: #fff;
-      padding: 11px 10px;
+      padding: 10px 9px;
       font-weight: 700;
       text-align: center;
       white-space: nowrap;
@@ -272,30 +432,24 @@
       z-index: 2;
     }
     thead th.th-green { background: var(--green); }
-    thead th.th-green-lt { background: #467a36; }
+    thead th.th-green-lt { background: #3f7a44; }
     thead th.th-amber { background: var(--amber); }
     thead th.sortable { cursor: pointer; user-select: none; }
     thead th.sortable:hover { filter: brightness(1.1); }
 
-    tbody td {
-      padding: 10px 10px;
-      border-bottom: 1px solid #edf2f7;
-      vertical-align: middle;
-    }
+    tbody td { padding: 9px 9px; border-bottom: 1px solid #edf2f7; vertical-align: middle; }
     tbody tr:nth-child(even) { background: var(--zebra); }
     tbody tr:hover { background: #eef5ff; }
 
-    /* Sticky first two columns on narrow viewports */
     th.sticky-1, td.sticky-1 { position: sticky; left: 0; z-index: 1; }
-    th.sticky-2, td.sticky-2 { position: sticky; left: 50px; z-index: 1; }
+    th.sticky-2, td.sticky-2 { position: sticky; left: 48px; z-index: 1; }
     thead th.sticky-1, thead th.sticky-2 { z-index: 3; }
-    tbody td.sticky-1, tbody td.sticky-2 { background: inherit; }
     tbody tr:nth-child(odd) td.sticky-1, tbody tr:nth-child(odd) td.sticky-2 { background: #fff; }
     tbody tr:nth-child(even) td.sticky-1, tbody tr:nth-child(even) td.sticky-2 { background: var(--zebra); }
     tbody tr:hover td.sticky-1, tbody tr:hover td.sticky-2 { background: #eef5ff; }
     tfoot tr.tot-1 td { background: #dce6f5; font-weight: 800; color: var(--navy); border-top: 2px solid var(--navy-2); }
     tfoot tr.tot-2 td { background: #eef2f6; font-weight: 800; color: var(--text); border-bottom: 2px solid var(--navy-2); }
-    tfoot td { padding: 10px 10px; }
+    tfoot td { padding: 9px 9px; }
 
     .ta-c { text-align: center; }
     .ta-r { text-align: right; }
@@ -303,93 +457,61 @@
 
     .rank-badge {
       display: inline-flex; align-items: center; justify-content: center;
-      min-width: 26px; height: 24px; border-radius: 6px;
-      font-weight: 800; font-size: 0.82rem;
+      min-width: 24px; height: 22px; border-radius: 6px;
+      font-weight: 800; font-size: 0.8rem;
     }
     .rank-1 { background: #fef3c7; color: #b45309; }
     .rank-2 { background: #e2e8f0; color: #334155; }
     .rank-3 { background: #ffedd5; color: #9a3412; }
 
-    .sales-cell {
-      min-width: 120px;
-    }
+    .sales-cell { min-width: 118px; }
     .sales-val { font-weight: 800; color: var(--navy); }
-    .bar-track {
-      height: 5px; background: #e2e8f0; border-radius: 99px; margin-top: 4px; overflow: hidden;
-    }
-    .bar-fill {
-      height: 100%; background: linear-gradient(90deg, #2f66a9, #1f4e78); border-radius: 99px;
-    }
-    .bar-fill.green { background: linear-gradient(90deg, #4f9446, #2e6b34); }
-    .bar-fill.amber { background: linear-gradient(90deg, #c76b25, #9a4b12); }
+    .bar-track { height: 5px; background: #e2e8f0; border-radius: 99px; margin-top: 4px; overflow: hidden; }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, #2f66a9, #1f4e78); border-radius: 99px; }
+    .bar-fill.green { background: linear-gradient(90deg, #2ca055, #1f7a3e); }
+    .bar-fill.amber { background: linear-gradient(90deg, #d97706, #b45309); }
 
     .sculpt-strong {
-      display: inline-block;
-      min-width: 28px;
-      padding: 2px 7px;
-      border-radius: 999px;
-      background: var(--green-soft);
-      color: var(--green);
-      font-weight: 800;
+      display: inline-block; min-width: 26px; padding: 2px 7px;
+      border-radius: 999px; background: var(--green-soft); color: var(--green); font-weight: 800;
     }
     .zero-muted { color: #cbd5e1; }
-
     .chip-wrap { display: flex; flex-wrap: wrap; gap: 5px; }
     .chip {
-      display: inline-flex; align-items: center; gap: 3px;
-      padding: 2px 8px; border-radius: 6px;
-      font-size: 0.78rem; font-weight: 700;
-      background: var(--green-soft); color: var(--green);
-      white-space: nowrap;
+      display: inline-flex; align-items: center;
+      padding: 2px 7px; border-radius: 6px;
+      font-size: 0.76rem; font-weight: 700;
+      background: var(--green-soft); color: var(--green); white-space: nowrap;
     }
     .chip.amber { background: var(--amber-soft); color: var(--amber); }
     .chip.seller { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
 
     .zero-row td { color: #94a3b8; }
     .footnote {
-      padding: 12px 18px;
-      font-size: 0.8rem;
-      color: var(--muted);
-      background: #f8fafc;
-      border-top: 1px solid var(--border);
+      padding: 11px 18px; font-size: 0.79rem; color: var(--muted);
+      background: #f8fafc; border-top: 1px solid var(--border);
     }
 
     .notes-card {
-      background: var(--card);
-      border-radius: var(--radius);
-      padding: 16px 20px;
-      box-shadow: var(--shadow);
+      background: var(--card); border-radius: var(--radius);
+      padding: 15px 20px; box-shadow: var(--shadow);
     }
-    .notes-card h3 {
-      margin: 0 0 8px;
-      font-size: 0.94rem;
-      color: var(--navy);
-    }
-    .notes-card ul {
-      margin: 0;
-      padding-left: 18px;
-      font-size: 0.83rem;
-      color: #475569;
-    }
+    .notes-card h3 { margin: 0 0 8px; font-size: 0.92rem; color: var(--navy); }
+    .notes-card ul { margin: 0; padding-left: 18px; font-size: 0.82rem; color: #475569; }
     .notes-card li { margin-bottom: 4px; }
 
     .hidden { display: none !important; }
-    .status-msg {
-      text-align: center;
-      padding: 40px 20px;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
+    .status-msg { text-align: center; padding: 48px 20px; color: var(--muted); font-size: 0.95rem; }
   </style>
 </head>
 <body>
   <header class="hero">
     <div class="hero-inner">
       <div>
-        <h1 id="pageTitle">人員業績、客單與雕塑件數即時看板</h1>
+        <h1 id="pageTitle">活動業績目標、人員客單與雕塑件數即時看板</h1>
         <div class="hero-meta">
-          <span id="metaDate">📅 交易日期：載入中…</span>
-          <span id="metaUpdate">🕒 更新時間：載入中…</span>
+          <span id="metaSpan">📅 活動區間：載入中…</span>
+          <span id="metaUpdate">🕒 最新更新：載入中…</span>
           <span id="metaScope">🏬 統計範圍：載入中…</span>
         </div>
       </div>
@@ -401,15 +523,49 @@
     <div id="loadingBox" class="status-msg">正在載入最新統計資料…</div>
 
     <div id="app" class="hidden">
-      <!-- KPI Cards -->
+      <!-- Master Campaign Target & Day Switcher -->
+      <section class="goal-banner">
+        <div class="goal-top">
+          <div>
+            <div class="goal-title">🏆 活動總目標達成進度（12/08 二 ～ 12/14 一，共 7 天）</div>
+            <div class="goal-numbers">
+              <span class="goal-actual num" id="masterActual">-</span>
+              <span class="goal-target-txt num" id="masterTarget">/ 總目標 -</span>
+            </div>
+          </div>
+          <div class="goal-right">
+            <span class="goal-gap-txt num" id="masterGap">-</span>
+            <span class="goal-pct-badge num" id="masterPct">-</span>
+          </div>
+        </div>
+        <div class="master-bar-track">
+          <div class="master-bar-fill" id="masterBar" style="width:0%"></div>
+        </div>
+
+        <div class="day-section-label">
+          <span>📆 點擊下方日期切換「全期累計」或「單日明細」：</span>
+          <span id="deltaBadge" style="color:var(--navy-2)"></span>
+        </div>
+        <div class="day-grid" id="dayGrid"></div>
+      </section>
+
+      <!-- Selected View Header -->
+      <div class="view-bar">
+        <div class="view-pill">
+          <span id="currentViewLabel">目前檢視：全期累計</span>
+          <span class="view-tag num" id="currentViewGoalTag">-</span>
+        </div>
+      </div>
+
+      <!-- 4 KPI Cards for Selected View -->
       <section class="kpi-grid">
         <div class="kpi-card">
-          <div class="kpi-label">全區總業績</div>
+          <div class="kpi-label" id="kpiSalesLabel">業績合計</div>
           <div class="kpi-value num" id="kpiSales">-</div>
           <div class="kpi-sub" id="kpiSalesSub">-</div>
         </div>
         <div class="kpi-card blue">
-          <div class="kpi-label">全區實單數 / 客單價</div>
+          <div class="kpi-label">實單數 / 實單客單價</div>
           <div class="kpi-value num" id="kpiOrders">-</div>
           <div class="kpi-sub" id="kpiOrdersSub">-</div>
         </div>
@@ -438,7 +594,7 @@
       <!-- Tab 1: Staff Leaderboard -->
       <section id="tab-staff" class="panel">
         <div class="panel-bar">
-          <div class="panel-title">全區人員業績、客單與雕塑件數總表</div>
+          <div class="panel-title" id="staffPanelTitle">人員業績、客單與雕塑件數總表</div>
           <div class="controls">
             <input type="search" id="staffSearch" class="search-input" placeholder="搜尋人員姓名…" />
             <button class="pill active" data-sort="sales" type="button">依業績</button>
@@ -470,10 +626,10 @@
           <table>
             <thead>
               <tr>
-                <th class="th-green" style="width:110px">款號</th>
+                <th class="th-green" style="width:105px">款號</th>
                 <th class="th-green" style="width:170px">商品名稱</th>
                 <th class="th-green" style="width:95px">合計數量</th>
-                <th class="th-green" style="width:140px">銷售金額 (元)</th>
+                <th class="th-green" style="width:135px">銷售金額 (元)</th>
                 <th class="th-green">銷售人員與件數明細</th>
               </tr>
             </thead>
@@ -492,10 +648,10 @@
           <table>
             <thead>
               <tr>
-                <th class="th-amber" style="width:110px">款號</th>
+                <th class="th-amber" style="width:105px">款號</th>
                 <th class="th-amber" style="width:170px">商品名稱</th>
                 <th class="th-amber" style="width:95px">合計數量</th>
-                <th class="th-amber" style="width:140px">銷售金額 (元)</th>
+                <th class="th-amber" style="width:135px">銷售金額 (元)</th>
                 <th class="th-amber">銷售人員與件數明細</th>
               </tr>
             </thead>
@@ -505,7 +661,7 @@
         </div>
       </section>
 
-      <!-- Reconciliation Notes -->
+      <!-- Notes -->
       <section class="notes-card">
         <h3>📋 統計口徑與對帳說明</h3>
         <ul id="notesList"></ul>
@@ -522,6 +678,9 @@
       R80231: '五分保健衣',
       N7001: '連身束',
       R982: '鑽石連身束',
+      R8050: '冰肌長塑衣',
+      R937: '美雕塑裙',
+      R8017: '保健塑裙',
       R8051: '胸罩長束衣',
       R80511: '胸罩長束衣',
       R80101: '雕塑衣',
@@ -530,12 +689,10 @@
       R80131: '雕塑衣',
       R8021: '雕塑衣',
       R8022: '雕塑衣',
-      R8050: '胸罩長束衣',
-      R937: '長塑衣',
-      R8017: '雕塑衣',
     };
 
     let DATA = null;
+    let selectedDay = 'ALL';
     let currentSort = 'sales';
     let searchQuery = '';
     let showOnlyActiveTarget = false;
@@ -547,26 +704,115 @@
         const res = await fetch(`./data.json?t=${Date.now()}`, { cache: 'no-store' });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         DATA = await res.json();
-        renderAll();
+        if (!DATA.views[selectedDay]) selectedDay = 'ALL';
+        renderHeaderAndGoal();
+        renderCurrentView();
         document.getElementById('loadingBox').classList.add('hidden');
         document.getElementById('app').classList.remove('hidden');
       } catch (err) {
-        document.getElementById('loadingBox').textContent = `載入資料失敗：${err.message}（請確認 data.json 存在於同目錄並透過網頁伺服器開啟）`;
+        document.getElementById('loadingBox').textContent = `載入資料失敗：${err.message}`;
       } finally {
         btn.textContent = '🔄 重新載入最新資料';
       }
     }
 
-    function renderAll() {
-      const { meta, summary, staff, notes } = DATA;
+    function renderHeaderAndGoal() {
+      const { meta, schedule, views } = DATA;
+      const allSum = views.ALL.summary;
+
       document.getElementById('pageTitle').textContent = `${meta.company}｜${meta.title}`;
-      document.getElementById('metaDate').textContent = `📅 交易日期：${meta.date}`;
-      document.getElementById('metaUpdate').textContent = `🕒 資料時間：${meta.print_time || meta.generated_at}（${fmt(meta.record_count)} 筆明細）`;
+      document.getElementById('metaSpan').textContent = `📅 資料區間：${meta.date_span}`;
+      document.getElementById('metaUpdate').textContent = `🕒 最新資料時間：${meta.print_time || meta.generated_at}（累計 ${fmt(meta.record_count)} 筆明細）`;
       document.getElementById('metaScope').textContent = `🏬 統計範圍：${meta.stores.join('、')}`;
 
-      // KPIs
+      const di = meta.delta_info || {};
+      document.getElementById('deltaBadge').textContent = di.used
+        ? `⚡ 即時檔已掛載（${di.file}，新增 ${di.added_orders} 單）`
+        : '';
+
+      // Master target banner
+      const pct = allSum.achievement_pct;
+      const hit = pct >= 100;
+      document.getElementById('masterActual').textContent = `${fmt(allSum.total_sales)} 元`;
+      document.getElementById('masterTarget').textContent = `/ 7 天總目標 ${fmt(allSum.target_goal)} 元`;
+
+      const pctEl = document.getElementById('masterPct');
+      pctEl.textContent = `${pct.toFixed(1)}%`;
+      pctEl.classList.toggle('hit', hit);
+
+      const gapEl = document.getElementById('masterGap');
+      if (allSum.target_gap >= 0) {
+        gapEl.textContent = `🎉 已超標 +${fmt(allSum.target_gap)} 元`;
+        gapEl.classList.add('hit');
+      } else {
+        gapEl.textContent = `距總目標尚差 ${fmt(Math.abs(allSum.target_gap))} 元`;
+        gapEl.classList.remove('hit');
+      }
+
+      const barEl = document.getElementById('masterBar');
+      barEl.style.width = `${Math.min(100, pct)}%`;
+      barEl.classList.toggle('hit', hit);
+
+      // Day switcher cards: ALL + 7 schedule days
+      const allCard = `
+        <button class="day-card ${selectedDay === 'ALL' ? 'active' : ''}" data-day="ALL" type="button">
+          <div class="day-card-head">
+            <span class="day-date">全期累計</span>
+            <span class="day-badge ${hit ? 'hit' : 'prog'} num">${pct.toFixed(1)}%</span>
+          </div>
+          <div class="day-sales num">${fmt(allSum.total_sales)}</div>
+          <div class="day-target num">目標 ${fmt(allSum.target_goal)}</div>
+          <div class="mini-bar"><div class="mini-bar-fill ${hit ? 'hit' : ''}" style="width:${Math.min(100, pct)}%"></div></div>
+        </button>
+      `;
+
+      const dayCards = schedule.map(d => {
+        const isActive = selectedDay === d.date;
+        const isHit = d.has_data && d.target > 0 && d.achievement_pct >= 100;
+        const isWknd = d.weekday === '六' || d.weekday === '日';
+        const badgeCls = !d.has_data ? '' : (isHit ? 'hit' : 'prog');
+        const badgeTxt = !d.has_data ? '待更新' : `${d.achievement_pct.toFixed(1)}%`;
+        const salesTxt = d.has_data ? fmt(d.sales) : '尚未更新';
+        const barW = d.has_data && d.target > 0 ? Math.min(100, d.achievement_pct) : 0;
+        return `
+          <button class="day-card ${isActive ? 'active' : ''} ${!d.has_data ? 'pending' : ''}" data-day="${esc(d.date)}" type="button">
+            <div class="day-card-head">
+              <span class="day-date">${esc(d.short)} <span class="${isWknd ? 'wk-end' : ''}">(${esc(d.weekday)})</span></span>
+              <span class="day-badge ${badgeCls} num">${badgeTxt}</span>
+            </div>
+            <div class="day-sales num">${salesTxt}</div>
+            <div class="day-target num">目標 ${fmt(d.target)}</div>
+            <div class="mini-bar"><div class="mini-bar-fill ${isHit ? 'hit' : ''}" style="width:${barW}%"></div></div>
+          </button>
+        `;
+      }).join('');
+
+      document.getElementById('dayGrid').innerHTML = allCard + dayCards;
+      document.querySelectorAll('#dayGrid .day-card').forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectedDay = btn.dataset.day;
+          renderHeaderAndGoal();
+          renderCurrentView();
+        });
+      });
+    }
+
+    function renderCurrentView() {
+      const view = DATA.views[selectedDay];
+      const { summary, staff, notes, label } = view;
+
+      document.getElementById('currentViewLabel').textContent = `目前檢視：${label}`;
+      const gapStr = summary.target_goal > 0
+        ? (summary.target_gap >= 0 ? `超標 +${fmt(summary.target_gap)}` : `尚差 ${fmt(Math.abs(summary.target_gap))}`)
+        : '';
+      document.getElementById('currentViewGoalTag').textContent = summary.target_goal > 0
+        ? `目標 ${fmt(summary.target_goal)} 元｜達成率 ${summary.achievement_pct.toFixed(1)}%（${gapStr}）`
+        : `${fmt(view.record_count)} 筆明細`;
+
+      document.getElementById('kpiSalesLabel').textContent = selectedDay === 'ALL' ? '全期累計業績' : `${label} 業績合計`;
       document.getElementById('kpiSales').textContent = `${fmt(summary.total_sales)} 元`;
-      document.getElementById('kpiSalesSub').textContent = summary.stores.map(s => `${s.store.slice(0,4)}：${fmt(s.sales)} 元`).join(' ｜ ');
+      const storeTxt = summary.stores.filter(s => s.sales !== 0).map(s => `${s.store.slice(0,4)}：${fmt(s.sales)}`).join(' ｜ ');
+      document.getElementById('kpiSalesSub').textContent = storeTxt || '尚無交易資料';
 
       document.getElementById('kpiOrders').textContent = `${fmt(summary.unique_orders)} 單 / ${fmt(summary.unique_aov)} 元`;
       document.getElementById('kpiOrdersSub').textContent = `人單加總 ${fmt(summary.staff_order_sum)} 單（客單 ${fmt(summary.staff_aov)} 元）｜共 ${summary.staff_count} 人`;
@@ -575,58 +821,63 @@
       document.getElementById('kpiTargetSub').textContent = `指定款金額 ${fmt(summary.target_amount)} 元（有銷量 ${summary.active_target_codes.length} 款）`;
 
       document.getElementById('kpiAllSculpt').textContent = `${fmt(summary.all_sculpt)} 件`;
-      document.getElementById('kpiAllSculptSub').textContent = `指定款 ${fmt(summary.target_qty)} 件 ＋ 其他配件 ${fmt(summary.other_qty)} 件（配件金額 ${fmt(summary.other_amount)} 元）`;
+      document.getElementById('kpiAllSculptSub').textContent = `指定款 ${fmt(summary.target_qty)} 件 ＋ 其他配件 ${fmt(summary.other_qty)} 件（${fmt(summary.other_amount)} 元）`;
 
       // Spotlights
+      const spotEl = document.getElementById('spotGrid');
       if (staff.length > 0) {
         const topSales = [...staff].sort((a,b) => b.sales - a.sales)[0];
         const topAov = [...staff].sort((a,b) => b.aov - a.aov)[0];
         const topSculpt = [...staff].sort((a,b) => b.target_qty - a.target_qty || b.all_sculpt - a.all_sculpt)[0];
-        document.getElementById('spotGrid').innerHTML = `
+        spotEl.classList.remove('hidden');
+        spotEl.innerHTML = `
           <div class="spot-card">
             <div class="spot-left">
               <div class="spot-icon gold">👑</div>
-              <div><div class="spot-title">業績冠軍</div><div class="spot-name">${esc(topSales.name)}</div></div>
+              <div><div class="spot-title">${selectedDay === 'ALL' ? '全期業績王' : '本日業績王'}</div><div class="spot-name">${esc(topSales.name)}</div></div>
             </div>
             <div class="spot-metric num">${fmt(topSales.sales)} 元<small>${topSales.net_orders} 單｜客單 ${fmt(topSales.aov)}</small></div>
           </div>
           <div class="spot-card">
             <div class="spot-left">
               <div class="spot-icon blue">💎</div>
-              <div><div class="spot-title">客單冠軍</div><div class="spot-name">${esc(topAov.name)}</div></div>
+              <div><div class="spot-title">${selectedDay === 'ALL' ? '全期客單王' : '本日客單王'}</div><div class="spot-name">${esc(topAov.name)}</div></div>
             </div>
             <div class="spot-metric num">${fmt(topAov.aov)} 元<small>${topAov.net_orders} 單｜業績 ${fmt(topAov.sales)}</small></div>
           </div>
           <div class="spot-card">
             <div class="spot-left">
               <div class="spot-icon green">✨</div>
-              <div><div class="spot-title">指定雕塑件數王</div><div class="spot-name">${esc(topSculpt.name)}</div></div>
+              <div><div class="spot-title">${selectedDay === 'ALL' ? '全期雕塑王' : '本日雕塑王'}</div><div class="spot-name">${esc(topSculpt.name)}</div></div>
             </div>
             <div class="spot-metric num" style="color:var(--green)">${fmt(topSculpt.target_qty)} 件<small>全雕塑含配件 ${fmt(topSculpt.all_sculpt)} 件</small></div>
           </div>
         `;
+      } else {
+        spotEl.classList.add('hidden');
       }
 
-      renderStaffTable();
-      renderTargetTable();
-      renderOtherTable();
+      document.getElementById('staffPanelTitle').textContent = `${label} — 人員業績、客單與雕塑件數排行`;
+      renderStaffTable(view);
+      renderTargetTable(view);
+      renderOtherTable(view);
 
       const zc = summary.zero_target_codes;
       document.getElementById('zeroCodesNote').textContent = zc.length
-        ? `※ 指定 ${summary.target_codes.length} 款中，當日有銷量之 ${summary.active_target_codes.length} 款已列於上表右側；其餘 ${zc.length} 款（${zc.join('、')}）當日銷量皆為 0 件。`
+        ? `※ 指定 ${summary.target_codes.length} 款中，有銷量之 ${summary.active_target_codes.length} 款已列於上表右側；其餘 ${zc.length} 款（${zc.join('、')}）銷量皆為 0 件。`
         : '';
 
       document.getElementById('notesList').innerHTML = notes.map(n => `<li>${esc(n)}</li>`).join('');
     }
 
-    function renderStaffTable() {
-      const { summary, staff } = DATA;
+    function renderStaffTable(view) {
+      const { summary, staff } = view;
       const activeCodes = summary.active_target_codes;
       const maxSales = Math.max(...staff.map(s => s.sales), 1);
 
-      const headHtml = `<tr>
-        <th class="sticky-1" style="width:50px">排名</th>
-        <th class="sticky-2 ta-l" style="min-width:110px">服務員名稱</th>
+      document.getElementById('staffHead').innerHTML = `<tr>
+        <th class="sticky-1" style="width:48px">排名</th>
+        <th class="sticky-2 ta-l" style="min-width:108px">服務員名稱</th>
         <th class="sortable" data-col="sales">業績 (元)</th>
         <th class="sortable" data-col="net_orders">有效單</th>
         <th class="sortable" data-col="aov">客單價 (元)</th>
@@ -635,7 +886,6 @@
         <th class="th-amber sortable" data-col="all_sculpt">全雕塑<br/><small>合計</small></th>
         ${activeCodes.map(c => `<th class="th-green-lt">${esc(c)}<br/><small>${esc(SKU_SHORT[c] || '')}</small></th>`).join('')}
       </tr>`;
-      document.getElementById('staffHead').innerHTML = headHtml;
 
       document.querySelectorAll('#staffHead th.sortable').forEach(th => {
         th.addEventListener('click', () => setSort(th.dataset.col));
@@ -648,10 +898,16 @@
       }
       rows.sort((a, b) => (b[currentSort] - a[currentSort]) || (b.sales - a.sales));
 
-      const bodyHtml = rows.map((r, i) => {
-        const displayRank = i + 1;
-        const rCls = displayRank <= 3 ? `rank-${displayRank}` : '';
-        const rTxt = displayRank === 1 ? '🥇' : displayRank === 2 ? '🥈' : displayRank === 3 ? '🥉' : displayRank;
+      if (rows.length === 0) {
+        document.getElementById('staffBody').innerHTML = `<tr><td colspan="${8 + activeCodes.length}" class="ta-c" style="padding:28px;color:var(--muted)">此日期目前尚無交易資料</td></tr>`;
+        document.getElementById('staffFoot').innerHTML = '';
+        return;
+      }
+
+      document.getElementById('staffBody').innerHTML = rows.map((r, i) => {
+        const rk = i + 1;
+        const rCls = rk <= 3 ? `rank-${rk}` : '';
+        const rTxt = rk === 1 ? '🥇' : rk === 2 ? '🥈' : rk === 3 ? '🥉' : rk;
         const pct = Math.max(3, Math.round((r.sales / maxSales) * 100));
         return `<tr>
           <td class="ta-c sticky-1"><span class="rank-badge ${rCls}">${rTxt}</span></td>
@@ -671,7 +927,6 @@
           }).join('')}
         </tr>`;
       }).join('');
-      document.getElementById('staffBody').innerHTML = bodyHtml || `<tr><td colspan="${8 + activeCodes.length}" class="ta-c" style="padding:24px;color:var(--muted)">查無符合的人員資料</td></tr>`;
 
       const skuTotals = activeCodes.map(c => {
         const sumC = staff.reduce((acc, r) => acc + (r.target_map[c] || 0), 0);
@@ -704,8 +959,8 @@
       `;
     }
 
-    function renderTargetTable() {
-      const { target_skus, summary } = DATA;
+    function renderTargetTable(view) {
+      const { target_skus, summary } = view;
       const list = showOnlyActiveTarget ? target_skus.filter(x => x.qty > 0) : target_skus;
       const maxQ = Math.max(...target_skus.map(x => x.qty), 1);
 
@@ -735,9 +990,15 @@
       </tr>`;
     }
 
-    function renderOtherTable() {
-      const { other_skus, summary } = DATA;
+    function renderOtherTable(view) {
+      const { other_skus, summary } = view;
       const maxQ = Math.max(...other_skus.map(x => x.qty), 1);
+
+      if (other_skus.length === 0) {
+        document.getElementById('otherBody').innerHTML = `<tr><td colspan="5" class="ta-c" style="padding:24px;color:var(--muted)">尚無其他塑身配件銷量</td></tr>`;
+        document.getElementById('otherFoot').innerHTML = '';
+        return;
+      }
 
       document.getElementById('otherBody').innerHTML = other_skus.map(item => {
         const pct = Math.max(6, Math.round((item.qty / maxQ) * 100));
@@ -770,14 +1031,13 @@
       document.querySelectorAll('.controls .pill[data-sort]').forEach(p => {
         p.classList.toggle('active', p.dataset.sort === col);
       });
-      renderStaffTable();
+      if (DATA) renderStaffTable(DATA.views[selectedDay]);
     }
 
-    // Event bindings
     document.getElementById('btnRefresh').addEventListener('click', loadData);
     document.getElementById('staffSearch').addEventListener('input', (e) => {
       searchQuery = e.target.value;
-      renderStaffTable();
+      if (DATA) renderStaffTable(DATA.views[selectedDay]);
     });
     document.querySelectorAll('.controls .pill[data-sort]').forEach(p => {
       p.addEventListener('click', () => setSort(p.dataset.sort));
@@ -795,13 +1055,13 @@
       showOnlyActiveTarget = false;
       document.getElementById('toggleAllTarget').classList.add('active');
       document.getElementById('toggleActiveTarget').classList.remove('active');
-      renderTargetTable();
+      if (DATA) renderTargetTable(DATA.views[selectedDay]);
     });
     document.getElementById('toggleActiveTarget').addEventListener('click', () => {
       showOnlyActiveTarget = true;
       document.getElementById('toggleActiveTarget').classList.add('active');
       document.getElementById('toggleAllTarget').classList.remove('active');
-      renderTargetTable();
+      if (DATA) renderTargetTable(DATA.views[selectedDay]);
     });
 
     loadData();

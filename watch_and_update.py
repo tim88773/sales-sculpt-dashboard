@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 """
-監控《櫃別交易明細表.xlsx》，偵測檔案內容更新後自動：
-1. 更新 GitHub Pages 網站 data.json 並自動 git commit & push 上線
+雙檔自動監控：同時監控主檔《櫃別交易明細表.xlsx》與即時更新檔《櫃別交易明細表1.xlsx》。
+任一檔案變動時，只把《櫃別交易明細表1.xlsx》的新單併入主檔計算，並自動：
+1. 更新 GitHub Pages 網站 data.json 並 git commit & push 上線
 2. 同步更新 3 頁版 Word 報表 (.docx)
 """
 import argparse
@@ -24,7 +25,8 @@ def now_str():
 
 
 def file_sha256(path):
-    """Read file hash safely; returns None if file is temporarily locked or unreadable."""
+    if not path or not os.path.isfile(path):
+        return None
     try:
         h = hashlib.sha256()
         with open(path, 'rb') as f:
@@ -39,7 +41,6 @@ def file_sha256(path):
 
 
 def wait_until_stable(path, settle_sec=2.0, max_wait=20.0):
-    """Wait until file size and hash stop changing (ERP/Excel finished writing)."""
     deadline = time.time() + max_wait
     prev = None
     stable_since = None
@@ -57,12 +58,12 @@ def wait_until_stable(path, settle_sec=2.0, max_wait=20.0):
     return prev
 
 
-def run_updates(excel_path, update_word=True):
-    print(f'[{now_str()}] 偵測到檔案更新，開始重新統計與發布...', flush=True)
+def run_updates(base_path, delta_path, update_word=True):
+    print(f'[{now_str()}] 偵測到檔案更新，開始合併計算並發布...', flush=True)
 
-    # 1. Update data.json & push to GitHub Pages
+    # 1. Update multi-day data.json & push to GitHub Pages
     res_web = subprocess.run(
-        [PYTHON_EXE, UPDATE_SITE_PY, '--input', excel_path, '--site-dir', SITE_DIR, '--push'],
+        [PYTHON_EXE, UPDATE_SITE_PY, '--input', base_path, '--delta', delta_path, '--site-dir', SITE_DIR, '--push'],
         capture_output=True, text=True, encoding='utf-8', errors='replace'
     )
     if res_web.stdout:
@@ -71,12 +72,13 @@ def run_updates(excel_path, update_word=True):
     if res_web.returncode != 0:
         print(f'  [WEB ERROR rc={res_web.returncode}] {res_web.stderr.strip()}', flush=True)
 
-    # 2. Update 3-page Word report
-    if update_word and os.path.isfile(BUILD_WORD_PY):
+    # 2. Update 3-page Word report (use delta file if present & non-empty, else base file)
+    word_src = delta_path if (delta_path and os.path.isfile(delta_path)) else base_path
+    if update_word and os.path.isfile(BUILD_WORD_PY) and os.path.isfile(word_src):
         os.makedirs(WORD_FALLBACK_DIR, exist_ok=True)
-        out_dir = os.path.dirname(os.path.abspath(excel_path))
+        out_dir = os.path.dirname(os.path.abspath(base_path))
         res_word = subprocess.run(
-            [PYTHON_EXE, BUILD_WORD_PY, '--input', excel_path, '--output-dir', out_dir, '--fallback-dir', WORD_FALLBACK_DIR],
+            [PYTHON_EXE, BUILD_WORD_PY, '--input', word_src, '--output-dir', out_dir, '--fallback-dir', WORD_FALLBACK_DIR],
             capture_output=True, text=True, encoding='utf-8', errors='replace'
         )
         for line in (res_word.stdout or '').splitlines():
@@ -85,45 +87,55 @@ def run_updates(excel_path, update_word=True):
         if res_word.returncode != 0:
             print(f'  [WORD ERROR rc={res_word.returncode}] {res_word.stderr.strip()}', flush=True)
 
-    print(f'[{now_str()}] 本次自動更新流程結束，繼續監控中...\n', flush=True)
+    print(f'[{now_str()}] 自動更新結束，繼續監控雙檔中...\n', flush=True)
 
 
 def main():
-    parser = argparse.ArgumentParser(description='自動監控《櫃別交易明細表.xlsx》並推送更新至 GitHub Pages 與 Word')
-    parser.add_argument('--watch', '-w', default=r'C:\Users\User\Pictures\明成\櫃別交易明細表.xlsx', help='要監控的 Excel 路徑')
+    parser = argparse.ArgumentParser(description='自動雙檔監控主檔與即時更新檔並推送至 GitHub Pages')
+    parser.add_argument('--watch', '-w', default=r'C:\Users\User\Pictures\明成\櫃別交易明細表.xlsx', help='歷史主檔路徑')
+    parser.add_argument('--delta', '-u', default=r'C:\Users\User\Pictures\明成\櫃別交易明細表1.xlsx', help='即時更新檔路徑（只併入新單）')
     parser.add_argument('--interval', type=float, default=3.0, help='輪詢秒數（預設 3 秒）')
     parser.add_argument('--run-on-start', action='store_true', help='啟動時立即執行一次更新')
     parser.add_argument('--no-word', action='store_true', help='僅更新網站，不更新 Word 報表')
     args = parser.parse_args()
 
-    watch_path = args.watch
-    print(f'[{now_str()}] 自動監控啟動', flush=True)
-    print(f'  監控檔案：{watch_path}', flush=True)
+    base_path = args.watch
+    delta_path = args.delta
+
+    print(f'[{now_str()}] 雙檔自動監控啟動', flush=True)
+    print(f'  歷史主檔：{base_path}', flush=True)
+    print(f'  即時新檔：{delta_path}（只併入新單，不重複計算）', flush=True)
     print(f'  檢查頻率：每 {args.interval} 秒', flush=True)
-    print(f'  網站目錄：{SITE_DIR}', flush=True)
-    print(f'  Word 備援：{WORD_FALLBACK_DIR}', flush=True)
 
-    last_hash = file_sha256(watch_path) if os.path.isfile(watch_path) else None
-    if last_hash:
-        print(f'[{now_str()}] 目前檔案基準指紋：{last_hash[:12]}...（等待新檔案寫入）', flush=True)
-    else:
-        print(f'[{now_str()}] 尚未偵測到檔案，等待檔案出現...', flush=True)
+    last_base = file_sha256(base_path)
+    last_delta = file_sha256(delta_path)
+    print(f'[{now_str()}] 基準指紋：base={(last_base or "無")[:10]} | delta={(last_delta or "無")[:10]}', flush=True)
 
-    if args.run_on_start and last_hash:
-        run_updates(watch_path, update_word=not args.no_word)
+    if args.run_on_start and last_base:
+        run_updates(base_path, delta_path, update_word=not args.no_word)
 
     while True:
         time.sleep(args.interval)
-        if not os.path.isfile(watch_path):
-            continue
-        cur_hash = file_sha256(watch_path)
-        if cur_hash is None:
-            continue
-        if cur_hash != last_hash:
-            stable_hash = wait_until_stable(watch_path, settle_sec=2.0, max_wait=20.0)
-            if stable_hash and stable_hash != last_hash:
-                last_hash = stable_hash
-                run_updates(watch_path, update_word=not args.no_word)
+        cur_base = file_sha256(base_path)
+        cur_delta = file_sha256(delta_path)
+
+        changed_file = None
+        if cur_base and cur_base != last_base:
+            changed_file = base_path
+        elif cur_delta and cur_delta != last_delta:
+            changed_file = delta_path
+
+        if changed_file:
+            stable_h = wait_until_stable(changed_file, settle_sec=2.0, max_wait=20.0)
+            if not stable_h:
+                continue
+            new_base = file_sha256(base_path)
+            new_delta = file_sha256(delta_path)
+            if new_base != last_base or new_delta != last_delta:
+                last_base = new_base
+                last_delta = new_delta
+                if last_base:
+                    run_updates(base_path, delta_path, update_word=not args.no_word)
 
 
 if __name__ == '__main__':

@@ -1,5 +1,6 @@
 ﻿param(
-    [string]$ExcelPath = "C:\Users\User\Pictures\明成\櫃別交易明細表.xlsx",
+    [string]$BaseExcel  = "C:\Users\User\Pictures\明成\櫃別交易明細表.xlsx",
+    [string]$DeltaExcel = "C:\Users\User\Pictures\明成\櫃別交易明細表1.xlsx",
     [switch]$NoPush
 )
 
@@ -10,15 +11,15 @@ $PythonExe = "C:\Users\User\AppData\Local\Python\pythoncore-3.14-64\python.exe"
 $SiteDir   = $PSScriptRoot
 $UpdatePy  = Join-Path $SiteDir "update_site_data.py"
 
-if (-not (Test-Path -LiteralPath $ExcelPath)) {
-    Write-Error "找不到來源 Excel：$ExcelPath"
+if (-not (Test-Path -LiteralPath $BaseExcel)) {
+    Write-Error "找不到主檔 Excel：$BaseExcel"
     exit 2
 }
 
 $env:PYTHONUTF8 = "1"
 if ($NoPush) {
-    & $PythonExe $UpdatePy --input $ExcelPath --site-dir $SiteDir
+    & $PythonExe $UpdatePy --input $BaseExcel --delta $DeltaExcel --site-dir $SiteDir
 } else {
-    & $PythonExe $UpdatePy --input $ExcelPath --site-dir $SiteDir --push
+    & $PythonExe $UpdatePy --input $BaseExcel --delta $DeltaExcel --site-dir $SiteDir --push
 }
 exit $LASTEXITCODE

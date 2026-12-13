@@ -1,1759 +1,6596 @@
 {
   "meta": {
     "company": "黛莉貝爾有限公司",
-    "title": "人員業績、客單與雕塑件數即時看板",
-    "date": "115/12/08～115/12/13",
-    "print_time": "115年12月13日 23:57",
-    "generated_at": "2026-12-13 23:58:04",
+    "title": "活動業績目標、人員客單與雕塑件數即時看板",
+    "date_span": "115/12/08～115/12/13",
+    "base_print_time": "115年12月13日 23:57",
+    "print_time": "115年12月14日 00:05",
+    "generated_at": "2026-12-14 00:10:15",
     "record_count": 5088,
     "stores": [
       "6002 開發活動場",
       "8001 高雄明誠"
     ],
-    "source_file": "櫃別交易明細表.xlsx"
+    "source_file": "櫃別交易明細表.xlsx",
+    "delta_info": {
+      "used": true,
+      "file": "櫃別交易明細表1.xlsx",
+      "added_orders": 0,
+      "added_rows": 0,
+      "print_time": "115年12月14日 00:05"
+    },
+    "total_campaign_target": 5600000
   },
-  "summary": {
-    "total_sales": 5191730,
-    "staff_order_sum": 548,
-    "staff_aov": 9474,
-    "unique_orders": 515,
-    "unique_aov": 10081,
-    "target_qty": 174,
-    "target_amount": 916099,
-    "other_qty": 175,
-    "other_amount": 298037,
-    "all_sculpt": 349,
-    "staff_count": 25,
-    "target_codes": [
-      "R80101",
-      "R8020",
-      "R80201",
-      "R8023",
-      "R80231",
-      "R80131",
-      "N7001",
-      "R982",
-      "R8021",
-      "R8022",
-      "R8050",
-      "R937",
-      "R8017",
-      "R8051",
-      "R80511"
-    ],
-    "active_target_codes": [
-      "R80201",
-      "R80231",
-      "N7001",
-      "R982",
-      "R8050",
-      "R937",
-      "R8017",
-      "R8051",
-      "R80511"
-    ],
-    "zero_target_codes": [
-      "R80101",
-      "R8020",
-      "R8023",
-      "R80131",
-      "R8021",
-      "R8022"
-    ],
-    "stores": [
-      {
-        "store": "6002 開發活動場",
-        "sales": 1052823,
-        "net_orders": 130,
-        "aov": 8099,
-        "target_qty": 27,
-        "other_qty": 34,
-        "all_sculpt": 61
-      },
-      {
-        "store": "8001 高雄明誠",
-        "sales": 4138907,
-        "net_orders": 385,
-        "aov": 10750,
-        "target_qty": 147,
-        "other_qty": 141,
-        "all_sculpt": 288
-      }
-    ]
-  },
-  "staff": [
+  "schedule": [
     {
-      "rank": 1,
-      "name": "黃思嫺",
-      "sales": 524525,
-      "net_orders": 33,
-      "pos_orders": 33,
-      "neg_orders": 0,
-      "zero_orders": 4,
-      "aov": 15895,
-      "target_qty": 31,
-      "other_qty": 18,
-      "all_sculpt": 49,
-      "target_map": {
-        "R80201": 4,
-        "R80231": 14,
-        "N7001": 6,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 7,
-        "R80511": 0
-      },
-      "target_items": [
-        {
-          "code": "R80201",
-          "qty": 4
-        },
-        {
-          "code": "R80231",
-          "qty": 14
-        },
-        {
-          "code": "N7001",
-          "qty": 6
-        },
-        {
-          "code": "R8051",
-          "qty": 7
-        }
-      ]
+      "date": "115/12/08",
+      "short": "12/08",
+      "weekday": "二",
+      "target": 840000,
+      "sales": 843935,
+      "achievement_pct": 100.5,
+      "gap": 3935,
+      "unique_orders": 59,
+      "aov": 14304,
+      "target_qty": 22,
+      "all_sculpt": 41,
+      "has_data": true
     },
     {
-      "rank": 2,
-      "name": "王玉如活動",
-      "sales": 496364,
-      "net_orders": 44,
-      "pos_orders": 44,
-      "neg_orders": 0,
-      "zero_orders": 1,
-      "aov": 11281,
-      "target_qty": 19,
-      "other_qty": 5,
-      "all_sculpt": 24,
-      "target_map": {
-        "R80201": 2,
-        "R80231": 6,
-        "N7001": 0,
-        "R982": 3,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 0,
-        "R80511": 8
-      },
-      "target_items": [
-        {
-          "code": "R80201",
-          "qty": 2
-        },
-        {
-          "code": "R80231",
-          "qty": 6
-        },
-        {
-          "code": "R982",
-          "qty": 3
-        },
-        {
-          "code": "R80511",
-          "qty": 8
-        }
-      ]
+      "date": "115/12/09",
+      "short": "12/09",
+      "weekday": "三",
+      "target": 590000,
+      "sales": 592081,
+      "achievement_pct": 100.4,
+      "gap": 2081,
+      "unique_orders": 73,
+      "aov": 8111,
+      "target_qty": 13,
+      "all_sculpt": 36,
+      "has_data": true
     },
     {
-      "rank": 3,
-      "name": "蔡欣樺活動",
-      "sales": 389591,
-      "net_orders": 30,
-      "pos_orders": 30,
-      "neg_orders": 0,
-      "zero_orders": 0,
-      "aov": 12986,
-      "target_qty": 15,
-      "other_qty": 12,
-      "all_sculpt": 27,
-      "target_map": {
-        "R80201": 4,
-        "R80231": 1,
-        "N7001": 6,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 2,
-        "R80511": 2
-      },
-      "target_items": [
-        {
-          "code": "R80201",
-          "qty": 4
-        },
-        {
-          "code": "R80231",
-          "qty": 1
-        },
-        {
-          "code": "N7001",
-          "qty": 6
-        },
-        {
-          "code": "R8051",
-          "qty": 2
-        },
-        {
-          "code": "R80511",
-          "qty": 2
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "name": "張瓊文活動",
-      "sales": 347339,
-      "net_orders": 28,
-      "pos_orders": 28,
-      "neg_orders": 0,
-      "zero_orders": 0,
-      "aov": 12405,
-      "target_qty": 11,
-      "other_qty": 13,
-      "all_sculpt": 24,
-      "target_map": {
-        "R80201": 2,
-        "R80231": 5,
-        "N7001": 0,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 3,
-        "R8017": 0,
-        "R8051": 1,
-        "R80511": 0
-      },
-      "target_items": [
-        {
-          "code": "R80201",
-          "qty": 2
-        },
-        {
-          "code": "R80231",
-          "qty": 5
-        },
-        {
-          "code": "R937",
-          "qty": 3
-        },
-        {
-          "code": "R8051",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "name": "黃乙丹活動",
-      "sales": 311587,
-      "net_orders": 30,
-      "pos_orders": 30,
-      "neg_orders": 0,
-      "zero_orders": 2,
-      "aov": 10386,
-      "target_qty": 21,
-      "other_qty": 2,
-      "all_sculpt": 23,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 0,
-        "N7001": 18,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 3,
-        "R80511": 0
-      },
-      "target_items": [
-        {
-          "code": "N7001",
-          "qty": 18
-        },
-        {
-          "code": "R8051",
-          "qty": 3
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "name": "許婷茵活動",
-      "sales": 308903,
-      "net_orders": 25,
-      "pos_orders": 25,
-      "neg_orders": 0,
-      "zero_orders": 1,
-      "aov": 12356,
-      "target_qty": 11,
-      "other_qty": 16,
-      "all_sculpt": 27,
-      "target_map": {
-        "R80201": 2,
-        "R80231": 0,
-        "N7001": 2,
-        "R982": 1,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 4,
-        "R80511": 2
-      },
-      "target_items": [
-        {
-          "code": "R80201",
-          "qty": 2
-        },
-        {
-          "code": "N7001",
-          "qty": 2
-        },
-        {
-          "code": "R982",
-          "qty": 1
-        },
-        {
-          "code": "R8051",
-          "qty": 4
-        },
-        {
-          "code": "R80511",
-          "qty": 2
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "name": "林瑞芬活動",
-      "sales": 287721,
-      "net_orders": 33,
-      "pos_orders": 33,
-      "neg_orders": 0,
-      "zero_orders": 0,
-      "aov": 8719,
-      "target_qty": 4,
-      "other_qty": 8,
-      "all_sculpt": 12,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 1,
-        "N7001": 0,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 2,
-        "R80511": 1
-      },
-      "target_items": [
-        {
-          "code": "R80231",
-          "qty": 1
-        },
-        {
-          "code": "R8051",
-          "qty": 2
-        },
-        {
-          "code": "R80511",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "name": "劉淑萍活動",
-      "sales": 284943,
-      "net_orders": 37,
-      "pos_orders": 37,
-      "neg_orders": 0,
-      "zero_orders": 3,
-      "aov": 7701,
-      "target_qty": 1,
-      "other_qty": 13,
-      "all_sculpt": 14,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 0,
-        "N7001": 0,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 1,
-        "R80511": 0
-      },
-      "target_items": [
-        {
-          "code": "R8051",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "name": "郭雯琪活動",
-      "sales": 277230,
-      "net_orders": 25,
-      "pos_orders": 26,
-      "neg_orders": 1,
-      "zero_orders": 2,
-      "aov": 11089,
-      "target_qty": 6,
-      "other_qty": 7,
-      "all_sculpt": 13,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 2,
-        "N7001": 0,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 2,
-        "R80511": 2
-      },
-      "target_items": [
-        {
-          "code": "R80231",
-          "qty": 2
-        },
-        {
-          "code": "R8051",
-          "qty": 2
-        },
-        {
-          "code": "R80511",
-          "qty": 2
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "name": "翁淑惠",
-      "sales": 269824,
-      "net_orders": 28,
-      "pos_orders": 28,
-      "neg_orders": 0,
-      "zero_orders": 2,
-      "aov": 9637,
-      "target_qty": 5,
-      "other_qty": 8,
-      "all_sculpt": 13,
-      "target_map": {
-        "R80201": 3,
-        "R80231": 0,
-        "N7001": 0,
-        "R982": 2,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 0,
-        "R80511": 0
-      },
-      "target_items": [
-        {
-          "code": "R80201",
-          "qty": 3
-        },
-        {
-          "code": "R982",
-          "qty": 2
-        }
-      ]
-    },
-    {
-      "rank": 11,
-      "name": "許詩惠活動",
-      "sales": 262958,
-      "net_orders": 29,
-      "pos_orders": 29,
-      "neg_orders": 0,
-      "zero_orders": 0,
-      "aov": 9068,
-      "target_qty": 14,
-      "other_qty": 5,
-      "all_sculpt": 19,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 2,
-        "N7001": 3,
-        "R982": 6,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 2,
-        "R8051": 1,
-        "R80511": 0
-      },
-      "target_items": [
-        {
-          "code": "R80231",
-          "qty": 2
-        },
-        {
-          "code": "N7001",
-          "qty": 3
-        },
-        {
-          "code": "R982",
-          "qty": 6
-        },
-        {
-          "code": "R8017",
-          "qty": 2
-        },
-        {
-          "code": "R8051",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "rank": 12,
-      "name": "吳秉蒨活動",
-      "sales": 238477,
-      "net_orders": 25,
-      "pos_orders": 25,
-      "neg_orders": 0,
-      "zero_orders": 3,
-      "aov": 9539,
-      "target_qty": 12,
-      "other_qty": 5,
-      "all_sculpt": 17,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 0,
-        "N7001": 7,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 1,
-        "R8017": 3,
-        "R8051": 1,
-        "R80511": 0
-      },
-      "target_items": [
-        {
-          "code": "N7001",
-          "qty": 7
-        },
-        {
-          "code": "R937",
-          "qty": 1
-        },
-        {
-          "code": "R8017",
-          "qty": 3
-        },
-        {
-          "code": "R8051",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "rank": 13,
-      "name": "閻佳蓉",
-      "sales": 238233,
-      "net_orders": 24,
-      "pos_orders": 24,
-      "neg_orders": 0,
-      "zero_orders": 0,
-      "aov": 9926,
-      "target_qty": 5,
-      "other_qty": 30,
+      "date": "115/12/10",
+      "short": "12/10",
+      "weekday": "四",
+      "target": 540000,
+      "sales": 637404,
+      "achievement_pct": 118.0,
+      "gap": 97404,
+      "unique_orders": 70,
+      "aov": 9106,
+      "target_qty": 22,
       "all_sculpt": 35,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 0,
-        "N7001": 0,
-        "R982": 1,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 4,
-        "R80511": 0
-      },
-      "target_items": [
-        {
-          "code": "R982",
-          "qty": 1
-        },
-        {
-          "code": "R8051",
-          "qty": 4
-        }
-      ]
+      "has_data": true
     },
     {
-      "rank": 14,
-      "name": "許容嫥活動",
-      "sales": 220509,
-      "net_orders": 32,
-      "pos_orders": 32,
-      "neg_orders": 0,
-      "zero_orders": 2,
-      "aov": 6891,
-      "target_qty": 6,
-      "other_qty": 2,
-      "all_sculpt": 8,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 0,
-        "N7001": 1,
-        "R982": 0,
-        "R8050": 3,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 2,
-        "R80511": 0
+      "date": "115/12/11",
+      "short": "12/11",
+      "weekday": "五",
+      "target": 590000,
+      "sales": 892402,
+      "achievement_pct": 151.3,
+      "gap": 302402,
+      "unique_orders": 84,
+      "aov": 10624,
+      "target_qty": 39,
+      "all_sculpt": 57,
+      "has_data": true
+    },
+    {
+      "date": "115/12/12",
+      "short": "12/12",
+      "weekday": "六",
+      "target": 980000,
+      "sales": 1121419,
+      "achievement_pct": 114.4,
+      "gap": 141419,
+      "unique_orders": 111,
+      "aov": 10103,
+      "target_qty": 42,
+      "all_sculpt": 84,
+      "has_data": true
+    },
+    {
+      "date": "115/12/13",
+      "short": "12/13",
+      "weekday": "日",
+      "target": 1080000,
+      "sales": 1104489,
+      "achievement_pct": 102.3,
+      "gap": 24489,
+      "unique_orders": 118,
+      "aov": 9360,
+      "target_qty": 36,
+      "all_sculpt": 96,
+      "has_data": true
+    },
+    {
+      "date": "115/12/14",
+      "short": "12/14",
+      "weekday": "一",
+      "target": 980000,
+      "sales": 0,
+      "achievement_pct": 0.0,
+      "gap": -980000,
+      "unique_orders": 0,
+      "aov": 0,
+      "target_qty": 0,
+      "all_sculpt": 0,
+      "has_data": false
+    }
+  ],
+  "views": {
+    "ALL": {
+      "label": "全期累計 (12/08–12/14)",
+      "record_count": 5088,
+      "summary": {
+        "total_sales": 5191730,
+        "target_goal": 5600000,
+        "achievement_pct": 92.7,
+        "target_gap": -408270,
+        "staff_order_sum": 548,
+        "staff_aov": 9474,
+        "unique_orders": 515,
+        "unique_aov": 10081,
+        "target_qty": 174,
+        "target_amount": 916099,
+        "other_qty": 175,
+        "other_amount": 298037,
+        "all_sculpt": 349,
+        "staff_count": 25,
+        "target_codes": [
+          "R80101",
+          "R8020",
+          "R80201",
+          "R8023",
+          "R80231",
+          "R80131",
+          "N7001",
+          "R982",
+          "R8021",
+          "R8022",
+          "R8050",
+          "R937",
+          "R8017",
+          "R8051",
+          "R80511"
+        ],
+        "active_target_codes": [
+          "R80201",
+          "R80231",
+          "N7001",
+          "R982",
+          "R8050",
+          "R937",
+          "R8017",
+          "R8051",
+          "R80511"
+        ],
+        "zero_target_codes": [
+          "R80101",
+          "R8020",
+          "R8023",
+          "R80131",
+          "R8021",
+          "R8022"
+        ],
+        "stores": [
+          {
+            "store": "6002 開發活動場",
+            "sales": 1052823,
+            "net_orders": 130,
+            "aov": 8099,
+            "target_qty": 27,
+            "other_qty": 34,
+            "all_sculpt": 61
+          },
+          {
+            "store": "8001 高雄明誠",
+            "sales": 4138907,
+            "net_orders": 385,
+            "aov": 10750,
+            "target_qty": 147,
+            "other_qty": 141,
+            "all_sculpt": 288
+          }
+        ]
       },
-      "target_items": [
+      "staff": [
+        {
+          "rank": 1,
+          "name": "黃思嫺",
+          "sales": 524525,
+          "net_orders": 33,
+          "aov": 15895,
+          "target_qty": 31,
+          "other_qty": 18,
+          "all_sculpt": 49,
+          "target_map": {
+            "R80201": 4,
+            "R80231": 14,
+            "N7001": 6,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 7,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 2,
+          "name": "王玉如活動",
+          "sales": 496364,
+          "net_orders": 44,
+          "aov": 11281,
+          "target_qty": 19,
+          "other_qty": 5,
+          "all_sculpt": 24,
+          "target_map": {
+            "R80201": 2,
+            "R80231": 6,
+            "N7001": 0,
+            "R982": 3,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 8
+          }
+        },
+        {
+          "rank": 3,
+          "name": "蔡欣樺活動",
+          "sales": 389591,
+          "net_orders": 30,
+          "aov": 12986,
+          "target_qty": 15,
+          "other_qty": 12,
+          "all_sculpt": 27,
+          "target_map": {
+            "R80201": 4,
+            "R80231": 1,
+            "N7001": 6,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 2,
+            "R80511": 2
+          }
+        },
+        {
+          "rank": 4,
+          "name": "張瓊文活動",
+          "sales": 347339,
+          "net_orders": 28,
+          "aov": 12405,
+          "target_qty": 11,
+          "other_qty": 13,
+          "all_sculpt": 24,
+          "target_map": {
+            "R80201": 2,
+            "R80231": 5,
+            "N7001": 0,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 3,
+            "R8017": 0,
+            "R8051": 1,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 5,
+          "name": "黃乙丹活動",
+          "sales": 311587,
+          "net_orders": 30,
+          "aov": 10386,
+          "target_qty": 21,
+          "other_qty": 2,
+          "all_sculpt": 23,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 18,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 3,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 6,
+          "name": "許婷茵活動",
+          "sales": 308903,
+          "net_orders": 25,
+          "aov": 12356,
+          "target_qty": 11,
+          "other_qty": 16,
+          "all_sculpt": 27,
+          "target_map": {
+            "R80201": 2,
+            "R80231": 0,
+            "N7001": 2,
+            "R982": 1,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 4,
+            "R80511": 2
+          }
+        },
+        {
+          "rank": 7,
+          "name": "林瑞芬活動",
+          "sales": 287721,
+          "net_orders": 33,
+          "aov": 8719,
+          "target_qty": 4,
+          "other_qty": 8,
+          "all_sculpt": 12,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 1,
+            "N7001": 0,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 2,
+            "R80511": 1
+          }
+        },
+        {
+          "rank": 8,
+          "name": "劉淑萍活動",
+          "sales": 284943,
+          "net_orders": 37,
+          "aov": 7701,
+          "target_qty": 1,
+          "other_qty": 13,
+          "all_sculpt": 14,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 1,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 9,
+          "name": "郭雯琪活動",
+          "sales": 277230,
+          "net_orders": 25,
+          "aov": 11089,
+          "target_qty": 6,
+          "other_qty": 7,
+          "all_sculpt": 13,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 2,
+            "N7001": 0,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 2,
+            "R80511": 2
+          }
+        },
+        {
+          "rank": 10,
+          "name": "翁淑惠",
+          "sales": 269824,
+          "net_orders": 28,
+          "aov": 9637,
+          "target_qty": 5,
+          "other_qty": 8,
+          "all_sculpt": 13,
+          "target_map": {
+            "R80201": 3,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 2,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 11,
+          "name": "許詩惠活動",
+          "sales": 262958,
+          "net_orders": 29,
+          "aov": 9068,
+          "target_qty": 14,
+          "other_qty": 5,
+          "all_sculpt": 19,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 2,
+            "N7001": 3,
+            "R982": 6,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 2,
+            "R8051": 1,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 12,
+          "name": "吳秉蒨活動",
+          "sales": 238477,
+          "net_orders": 25,
+          "aov": 9539,
+          "target_qty": 12,
+          "other_qty": 5,
+          "all_sculpt": 17,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 7,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 1,
+            "R8017": 3,
+            "R8051": 1,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 13,
+          "name": "閻佳蓉",
+          "sales": 238233,
+          "net_orders": 24,
+          "aov": 9926,
+          "target_qty": 5,
+          "other_qty": 30,
+          "all_sculpt": 35,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 1,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 4,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 14,
+          "name": "許容嫥活動",
+          "sales": 220509,
+          "net_orders": 32,
+          "aov": 6891,
+          "target_qty": 6,
+          "other_qty": 2,
+          "all_sculpt": 8,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 1,
+            "R982": 0,
+            "R8050": 3,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 2,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 15,
+          "name": "葉靜樺活動",
+          "sales": 195615,
+          "net_orders": 28,
+          "aov": 6986,
+          "target_qty": 10,
+          "other_qty": 12,
+          "all_sculpt": 22,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 1,
+            "N7001": 9,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 16,
+          "name": "莊翊綺活動",
+          "sales": 100148,
+          "net_orders": 9,
+          "aov": 11128,
+          "target_qty": 0,
+          "other_qty": 1,
+          "all_sculpt": 1,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 17,
+          "name": "林宥岑活動",
+          "sales": 99379,
+          "net_orders": 18,
+          "aov": 5521,
+          "target_qty": 1,
+          "other_qty": 2,
+          "all_sculpt": 3,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 1,
+            "N7001": 0,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 18,
+          "name": "謝佳叡",
+          "sales": 92391,
+          "net_orders": 9,
+          "aov": 10266,
+          "target_qty": 2,
+          "other_qty": 10,
+          "all_sculpt": 12,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 2,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 19,
+          "name": "林佳怡活動",
+          "sales": 77878,
+          "net_orders": 12,
+          "aov": 6490,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 20,
+          "name": "洪靖雯活動",
+          "sales": 75867,
+          "net_orders": 9,
+          "aov": 8430,
+          "target_qty": 0,
+          "other_qty": 5,
+          "all_sculpt": 5,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 21,
+          "name": "李孟蓁",
+          "sales": 46617,
+          "net_orders": 9,
+          "aov": 5180,
+          "target_qty": 0,
+          "other_qty": 1,
+          "all_sculpt": 1,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 22,
+          "name": "蘇鳳美",
+          "sales": 43022,
+          "net_orders": 26,
+          "aov": 1655,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 23,
+          "name": "許文珊",
+          "sales": 1718,
+          "net_orders": 3,
+          "aov": 573,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 24,
+          "name": "楊秀梅",
+          "sales": 693,
+          "net_orders": 1,
+          "aov": 693,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 25,
+          "name": "林俊廷",
+          "sales": 198,
+          "net_orders": 1,
+          "aov": 198,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8050": 0,
+            "R937": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        }
+      ],
+      "target_skus": [
+        {
+          "code": "R80101",
+          "name": "（無銷售）",
+          "short_label": "R80101 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8020",
+          "name": "（無銷售）",
+          "short_label": "R8020 九分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R80201",
+          "name": "沁肌九分保健衣",
+          "short_label": "R80201 九分保健衣",
+          "qty": 17,
+          "amount": 188421,
+          "sellers": [
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 4
+            },
+            {
+              "staff": "黃思嫺",
+              "qty": 4
+            },
+            {
+              "staff": "翁淑惠",
+              "qty": 3
+            },
+            {
+              "staff": "張瓊文活動",
+              "qty": 2
+            },
+            {
+              "staff": "王玉如活動",
+              "qty": 2
+            },
+            {
+              "staff": "許婷茵活動",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R8023",
+          "name": "（無銷售）",
+          "short_label": "R8023 五分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R80231",
+          "name": "沁肌五分保健衣",
+          "short_label": "R80231 五分保健衣",
+          "qty": 33,
+          "amount": 280927,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 14
+            },
+            {
+              "staff": "王玉如活動",
+              "qty": 6
+            },
+            {
+              "staff": "張瓊文活動",
+              "qty": 5
+            },
+            {
+              "staff": "許詩惠活動",
+              "qty": 2
+            },
+            {
+              "staff": "郭雯琪活動",
+              "qty": 2
+            },
+            {
+              "staff": "林宥岑活動",
+              "qty": 1
+            },
+            {
+              "staff": "林瑞芬活動",
+              "qty": 1
+            },
+            {
+              "staff": "葉靜樺活動",
+              "qty": 1
+            },
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R80131",
+          "name": "（無銷售）",
+          "short_label": "R80131 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
         {
           "code": "N7001",
-          "qty": 1
+          "name": "連身束",
+          "short_label": "N7001 連身束",
+          "qty": 54,
+          "amount": 115182,
+          "sellers": [
+            {
+              "staff": "黃乙丹活動",
+              "qty": 18
+            },
+            {
+              "staff": "葉靜樺活動",
+              "qty": 9
+            },
+            {
+              "staff": "吳秉蒨活動",
+              "qty": 7
+            },
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 6
+            },
+            {
+              "staff": "黃思嫺",
+              "qty": 6
+            },
+            {
+              "staff": "許詩惠活動",
+              "qty": 3
+            },
+            {
+              "staff": "許婷茵活動",
+              "qty": 2
+            },
+            {
+              "staff": "謝佳叡",
+              "qty": 2
+            },
+            {
+              "staff": "許容嫥活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R982",
+          "name": "鑽石沁肌連身束",
+          "short_label": "R982 鑽石連身束",
+          "qty": 13,
+          "amount": 32835,
+          "sellers": [
+            {
+              "staff": "許詩惠活動",
+              "qty": 6
+            },
+            {
+              "staff": "王玉如活動",
+              "qty": 3
+            },
+            {
+              "staff": "翁淑惠",
+              "qty": 2
+            },
+            {
+              "staff": "許婷茵活動",
+              "qty": 1
+            },
+            {
+              "staff": "閻佳蓉",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8021",
+          "name": "（無銷售）",
+          "short_label": "R8021 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8022",
+          "name": "（無銷售）",
+          "short_label": "R8022 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
         },
         {
           "code": "R8050",
-          "qty": 3
+          "name": "經典冰肌長塑衣",
+          "short_label": "R8050 冰肌長塑衣",
+          "qty": 3,
+          "amount": 12613,
+          "sellers": [
+            {
+              "staff": "許容嫥活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "R937",
+          "name": "涼感美雕塑裙",
+          "short_label": "R937 美雕塑裙",
+          "qty": 4,
+          "amount": 5676,
+          "sellers": [
+            {
+              "staff": "張瓊文活動",
+              "qty": 3
+            },
+            {
+              "staff": "吳秉蒨活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8017",
+          "name": "沁涼保健美體塑裙",
+          "short_label": "R8017 保健塑裙",
+          "qty": 5,
+          "amount": 8010,
+          "sellers": [
+            {
+              "staff": "吳秉蒨活動",
+              "qty": 3
+            },
+            {
+              "staff": "許詩惠活動",
+              "qty": 2
+            }
+          ]
         },
         {
           "code": "R8051",
-          "qty": 2
+          "name": "胸罩長束衣",
+          "short_label": "R8051 胸罩長束衣",
+          "qty": 30,
+          "amount": 181942,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 7
+            },
+            {
+              "staff": "許婷茵活動",
+              "qty": 4
+            },
+            {
+              "staff": "閻佳蓉",
+              "qty": 4
+            },
+            {
+              "staff": "黃乙丹活動",
+              "qty": 3
+            },
+            {
+              "staff": "林瑞芬活動",
+              "qty": 2
+            },
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 2
+            },
+            {
+              "staff": "許容嫥活動",
+              "qty": 2
+            },
+            {
+              "staff": "郭雯琪活動",
+              "qty": 2
+            },
+            {
+              "staff": "劉淑萍活動",
+              "qty": 1
+            },
+            {
+              "staff": "吳秉蒨活動",
+              "qty": 1
+            },
+            {
+              "staff": "張瓊文活動",
+              "qty": 1
+            },
+            {
+              "staff": "許詩惠活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R80511",
+          "name": "胸罩長束衣",
+          "short_label": "R80511 胸罩長束衣",
+          "qty": 15,
+          "amount": 90493,
+          "sellers": [
+            {
+              "staff": "王玉如活動",
+              "qty": 8
+            },
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 2
+            },
+            {
+              "staff": "許婷茵活動",
+              "qty": 2
+            },
+            {
+              "staff": "郭雯琪活動",
+              "qty": 2
+            },
+            {
+              "staff": "林瑞芬活動",
+              "qty": 1
+            }
+          ]
         }
+      ],
+      "other_skus": [
+        {
+          "code": "R8015",
+          "name": "涼感機能短塑手臂",
+          "short_label": "R8015",
+          "qty": 59,
+          "amount": 154750,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 10
+            },
+            {
+              "staff": "閻佳蓉",
+              "qty": 7
+            },
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 6
+            },
+            {
+              "staff": "翁淑惠",
+              "qty": 5
+            },
+            {
+              "staff": "葉靜樺活動",
+              "qty": 5
+            },
+            {
+              "staff": "許婷茵活動",
+              "qty": 5
+            },
+            {
+              "staff": "張瓊文活動",
+              "qty": 4
+            },
+            {
+              "staff": "王玉如活動",
+              "qty": 3
+            },
+            {
+              "staff": "郭雯琪活動",
+              "qty": 3
+            },
+            {
+              "staff": "林宥岑活動",
+              "qty": 2
+            },
+            {
+              "staff": "洪靖雯活動",
+              "qty": 2
+            },
+            {
+              "staff": "許容嫥活動",
+              "qty": 2
+            },
+            {
+              "staff": "劉淑萍活動",
+              "qty": 1
+            },
+            {
+              "staff": "林瑞芬活動",
+              "qty": 1
+            },
+            {
+              "staff": "莊翊綺活動",
+              "qty": 1
+            },
+            {
+              "staff": "許詩惠活動",
+              "qty": 1
+            },
+            {
+              "staff": "黃乙丹活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "2302",
+          "name": "束褲",
+          "short_label": "2302",
+          "qty": 21,
+          "amount": 1899,
+          "sellers": [
+            {
+              "staff": "閻佳蓉",
+              "qty": 19
+            },
+            {
+              "staff": "許婷茵活動",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R8026",
+          "name": "腰夾",
+          "short_label": "R8026",
+          "qty": 13,
+          "amount": 55433,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 5
+            },
+            {
+              "staff": "翁淑惠",
+              "qty": 2
+            },
+            {
+              "staff": "劉淑萍活動",
+              "qty": 1
+            },
+            {
+              "staff": "李孟蓁",
+              "qty": 1
+            },
+            {
+              "staff": "林瑞芬活動",
+              "qty": 1
+            },
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 1
+            },
+            {
+              "staff": "許詩惠活動",
+              "qty": 1
+            },
+            {
+              "staff": "郭雯琪活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8008",
+          "name": "涼感九分塑褲",
+          "short_label": "R8008",
+          "qty": 11,
+          "amount": 10780,
+          "sellers": [
+            {
+              "staff": "劉淑萍活動",
+              "qty": 4
+            },
+            {
+              "staff": "吳秉蒨活動",
+              "qty": 3
+            },
+            {
+              "staff": "張瓊文活動",
+              "qty": 3
+            },
+            {
+              "staff": "葉靜樺活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8006",
+          "name": "冰肌纖腿套",
+          "short_label": "R8006",
+          "qty": 9,
+          "amount": 3972,
+          "sellers": [
+            {
+              "staff": "洪靖雯活動",
+              "qty": 3
+            },
+            {
+              "staff": "謝佳叡",
+              "qty": 3
+            },
+            {
+              "staff": "吳秉蒨活動",
+              "qty": 1
+            },
+            {
+              "staff": "翁淑惠",
+              "qty": 1
+            },
+            {
+              "staff": "許詩惠活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "2312",
+          "name": "蝴蝶袖",
+          "short_label": "2312",
+          "qty": 8,
+          "amount": 1932,
+          "sellers": [
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 4
+            },
+            {
+              "staff": "張瓊文活動",
+              "qty": 3
+            },
+            {
+              "staff": "謝佳叡",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8001",
+          "name": "經典冰肌短袖套",
+          "short_label": "R8001",
+          "qty": 8,
+          "amount": 3369,
+          "sellers": [
+            {
+              "staff": "劉淑萍活動",
+              "qty": 3
+            },
+            {
+              "staff": "郭雯琪活動",
+              "qty": 3
+            },
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 1
+            },
+            {
+              "staff": "謝佳叡",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "9982",
+          "name": "束衣",
+          "short_label": "9982",
+          "qty": 6,
+          "amount": 1180,
+          "sellers": [
+            {
+              "staff": "劉淑萍活動",
+              "qty": 3
+            },
+            {
+              "staff": "林瑞芬活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "R8007",
+          "name": "涼感五分束褲",
+          "short_label": "R8007",
+          "qty": 5,
+          "amount": 4170,
+          "sellers": [
+            {
+              "staff": "葉靜樺活動",
+              "qty": 5
+            }
+          ]
+        },
+        {
+          "code": "R8035",
+          "name": "機能三角高腰塑褲",
+          "short_label": "R8035",
+          "qty": 5,
+          "amount": 16685,
+          "sellers": [
+            {
+              "staff": "許婷茵活動",
+              "qty": 3
+            },
+            {
+              "staff": "王玉如活動",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R8002",
+          "name": "經典冰肌長袖套",
+          "short_label": "R8002",
+          "qty": 4,
+          "amount": 2692,
+          "sellers": [
+            {
+              "staff": "謝佳叡",
+              "qty": 2
+            },
+            {
+              "staff": "吳秉蒨活動",
+              "qty": 1
+            },
+            {
+              "staff": "閻佳蓉",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "2303",
+          "name": "束褲",
+          "short_label": "2303",
+          "qty": 3,
+          "amount": 254,
+          "sellers": [
+            {
+              "staff": "許婷茵活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "3068",
+          "name": "連身束",
+          "short_label": "3068",
+          "qty": 3,
+          "amount": 946,
+          "sellers": [
+            {
+              "staff": "林瑞芬活動",
+              "qty": 2
+            },
+            {
+              "staff": "許婷茵活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "910",
+          "name": "連身束",
+          "short_label": "910",
+          "qty": 3,
+          "amount": 621,
+          "sellers": [
+            {
+              "staff": "張瓊文活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "938",
+          "name": "經典冰肌長塑衣",
+          "short_label": "938",
+          "qty": 3,
+          "amount": 3192,
+          "sellers": [
+            {
+              "staff": "閻佳蓉",
+              "qty": 2
+            },
+            {
+              "staff": "謝佳叡",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8037",
+          "name": "高腰五分塑褲",
+          "short_label": "R8037",
+          "qty": 3,
+          "amount": 17906,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 2
+            },
+            {
+              "staff": "黃乙丹活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8038",
+          "name": "涼感九分塑褲",
+          "short_label": "R8038",
+          "qty": 3,
+          "amount": 11082,
+          "sellers": [
+            {
+              "staff": "許詩惠活動",
+              "qty": 2
+            },
+            {
+              "staff": "黃思嫺",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8003",
+          "name": "短袖塑衣",
+          "short_label": "R8003",
+          "qty": 2,
+          "amount": 1848,
+          "sellers": [
+            {
+              "staff": "林瑞芬活動",
+              "qty": 1
+            },
+            {
+              "staff": "許婷茵活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8012",
+          "name": "涼感短手臂保健衣",
+          "short_label": "R8012",
+          "qty": 2,
+          "amount": 1278,
+          "sellers": [
+            {
+              "staff": "葉靜樺活動",
+              "qty": 1
+            },
+            {
+              "staff": "謝佳叡",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "2313",
+          "name": "蝴蝶袖",
+          "short_label": "2313",
+          "qty": 1,
+          "amount": 294,
+          "sellers": [
+            {
+              "staff": "謝佳叡",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "927",
+          "name": "束衣",
+          "short_label": "927",
+          "qty": 1,
+          "amount": 353,
+          "sellers": [
+            {
+              "staff": "許婷茵活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "G8008",
+          "name": "涼感九分塑褲",
+          "short_label": "G8008",
+          "qty": 1,
+          "amount": 924,
+          "sellers": [
+            {
+              "staff": "劉淑萍活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8027",
+          "name": "保健骨盆帶",
+          "short_label": "R8027",
+          "qty": 1,
+          "amount": 2477,
+          "sellers": [
+            {
+              "staff": "閻佳蓉",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "全期累計 (12/08–12/14)業績彙總：6002 開發活動場 1,052,823 元 ＋ 8001 高雄明誠 4,138,907 元 ＝ 合計 5,191,730 元（共 5,088 筆明細）。",
+        "即時增量更新：已讀取 櫃別交易明細表1.xlsx，僅併入主檔未重複之新單共 0 單（0 筆明細）。",
+        "同人代號歸戶：「劉淑萍」併入「劉淑萍活動」、「洪靖雯」併入「洪靖雯活動」。",
+        "款號精準比對：取 13 碼商品代號第 3–8 碼去除前導 0 比對，避免 R8020/R80201、R8023/R80231、R8051/R80511 重複計數。",
+        "多人共單（37 筆）：業績依明細歸屬各人，「實單合計」列已扣除共單重複。",
+        "有效單數（淨）＝ 正單 － 退單，排除 25 筆 0 元單（贈品補領、同價換貨、補銷備品）。"
       ]
     },
-    {
-      "rank": 15,
-      "name": "葉靜樺活動",
-      "sales": 195615,
-      "net_orders": 28,
-      "pos_orders": 28,
-      "neg_orders": 0,
-      "zero_orders": 2,
-      "aov": 6986,
-      "target_qty": 10,
-      "other_qty": 12,
-      "all_sculpt": 22,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 1,
-        "N7001": 9,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 0,
-        "R80511": 0
+    "115/12/08": {
+      "label": "12/08 (二)",
+      "record_count": 878,
+      "summary": {
+        "total_sales": 843935,
+        "target_goal": 840000,
+        "achievement_pct": 100.5,
+        "target_gap": 3935,
+        "staff_order_sum": 89,
+        "staff_aov": 9482,
+        "unique_orders": 59,
+        "unique_aov": 14304,
+        "target_qty": 22,
+        "target_amount": 133826,
+        "other_qty": 19,
+        "other_amount": 35898,
+        "all_sculpt": 41,
+        "staff_count": 21,
+        "target_codes": [
+          "R80101",
+          "R8020",
+          "R80201",
+          "R8023",
+          "R80231",
+          "R80131",
+          "N7001",
+          "R982",
+          "R8021",
+          "R8022",
+          "R8050",
+          "R937",
+          "R8017",
+          "R8051",
+          "R80511"
+        ],
+        "active_target_codes": [
+          "R80201",
+          "R80231",
+          "N7001",
+          "R8051",
+          "R80511"
+        ],
+        "zero_target_codes": [
+          "R80101",
+          "R8020",
+          "R8023",
+          "R80131",
+          "R982",
+          "R8021",
+          "R8022",
+          "R8050",
+          "R937",
+          "R8017"
+        ],
+        "stores": [
+          {
+            "store": "6002 開發活動場",
+            "sales": 7600,
+            "net_orders": 1,
+            "aov": 7600,
+            "target_qty": 0,
+            "other_qty": 0,
+            "all_sculpt": 0
+          },
+          {
+            "store": "8001 高雄明誠",
+            "sales": 836335,
+            "net_orders": 58,
+            "aov": 14420,
+            "target_qty": 22,
+            "other_qty": 19,
+            "all_sculpt": 41
+          }
+        ]
       },
-      "target_items": [
+      "staff": [
+        {
+          "rank": 1,
+          "name": "黃思嫺",
+          "sales": 105431,
+          "net_orders": 6,
+          "aov": 17572,
+          "target_qty": 6,
+          "other_qty": 4,
+          "all_sculpt": 10,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 2,
+            "N7001": 3,
+            "R8051": 1,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 2,
+          "name": "蔡欣樺活動",
+          "sales": 104194,
+          "net_orders": 7,
+          "aov": 14885,
+          "target_qty": 4,
+          "other_qty": 5,
+          "all_sculpt": 9,
+          "target_map": {
+            "R80201": 2,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 1,
+            "R80511": 1
+          }
+        },
+        {
+          "rank": 3,
+          "name": "劉淑萍活動",
+          "sales": 66345,
+          "net_orders": 9,
+          "aov": 7372,
+          "target_qty": 0,
+          "other_qty": 2,
+          "all_sculpt": 2,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 4,
+          "name": "王玉如活動",
+          "sales": 65767,
+          "net_orders": 8,
+          "aov": 8221,
+          "target_qty": 2,
+          "other_qty": 0,
+          "all_sculpt": 2,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 0,
+            "R80511": 2
+          }
+        },
+        {
+          "rank": 5,
+          "name": "許婷茵活動",
+          "sales": 65200,
+          "net_orders": 4,
+          "aov": 16300,
+          "target_qty": 2,
+          "other_qty": 3,
+          "all_sculpt": 5,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 2,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 6,
+          "name": "張瓊文活動",
+          "sales": 61240,
+          "net_orders": 4,
+          "aov": 15310,
+          "target_qty": 3,
+          "other_qty": 1,
+          "all_sculpt": 4,
+          "target_map": {
+            "R80201": 2,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 1,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 7,
+          "name": "林瑞芬活動",
+          "sales": 58268,
+          "net_orders": 8,
+          "aov": 7284,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 8,
+          "name": "黃乙丹活動",
+          "sales": 48989,
+          "net_orders": 3,
+          "aov": 16330,
+          "target_qty": 2,
+          "other_qty": 0,
+          "all_sculpt": 2,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 2,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 9,
+          "name": "閻佳蓉",
+          "sales": 44741,
+          "net_orders": 5,
+          "aov": 8948,
+          "target_qty": 1,
+          "other_qty": 1,
+          "all_sculpt": 2,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 1,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 10,
+          "name": "郭雯琪活動",
+          "sales": 39548,
+          "net_orders": 5,
+          "aov": 7910,
+          "target_qty": 1,
+          "other_qty": 0,
+          "all_sculpt": 1,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 0,
+            "R80511": 1
+          }
+        },
+        {
+          "rank": 11,
+          "name": "翁淑惠",
+          "sales": 26743,
+          "net_orders": 3,
+          "aov": 8914,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 12,
+          "name": "許容嫥活動",
+          "sales": 24762,
+          "net_orders": 3,
+          "aov": 8254,
+          "target_qty": 0,
+          "other_qty": 1,
+          "all_sculpt": 1,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 13,
+          "name": "許詩惠活動",
+          "sales": 21300,
+          "net_orders": 3,
+          "aov": 7100,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 14,
+          "name": "葉靜樺活動",
+          "sales": 19161,
+          "net_orders": 3,
+          "aov": 6387,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 15,
+          "name": "謝佳叡",
+          "sales": 18398,
+          "net_orders": 2,
+          "aov": 9199,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 16,
+          "name": "林佳怡活動",
+          "sales": 18340,
+          "net_orders": 2,
+          "aov": 9170,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 17,
+          "name": "洪靖雯活動",
+          "sales": 14740,
+          "net_orders": 3,
+          "aov": 4913,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 18,
+          "name": "吳秉蒨活動",
+          "sales": 14464,
+          "net_orders": 3,
+          "aov": 4821,
+          "target_qty": 1,
+          "other_qty": 2,
+          "all_sculpt": 3,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 1,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 19,
+          "name": "李孟蓁",
+          "sales": 12612,
+          "net_orders": 3,
+          "aov": 4204,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 20,
+          "name": "莊翊綺活動",
+          "sales": 10115,
+          "net_orders": 1,
+          "aov": 10115,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 21,
+          "name": "蘇鳳美",
+          "sales": 3577,
+          "net_orders": 4,
+          "aov": 894,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        }
+      ],
+      "target_skus": [
+        {
+          "code": "R80101",
+          "name": "（無銷售）",
+          "short_label": "R80101 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8020",
+          "name": "（無銷售）",
+          "short_label": "R8020 九分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R80201",
+          "name": "沁肌九分保健衣",
+          "short_label": "R80201 九分保健衣",
+          "qty": 4,
+          "amount": 43776,
+          "sellers": [
+            {
+              "staff": "張瓊文活動",
+              "qty": 2
+            },
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R8023",
+          "name": "（無銷售）",
+          "short_label": "R8023 五分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
         {
           "code": "R80231",
-          "qty": 1
+          "name": "沁肌五分保健衣",
+          "short_label": "R80231 五分保健衣",
+          "qty": 2,
+          "amount": 16564,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R80131",
+          "name": "（無銷售）",
+          "short_label": "R80131 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
         },
         {
           "code": "N7001",
-          "qty": 9
+          "name": "連身束",
+          "short_label": "N7001 連身束",
+          "qty": 6,
+          "amount": 12864,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 3
+            },
+            {
+              "staff": "許婷茵活動",
+              "qty": 2
+            },
+            {
+              "staff": "吳秉蒨活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R982",
+          "name": "（無銷售）",
+          "short_label": "R982 鑽石連身束",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8021",
+          "name": "（無銷售）",
+          "short_label": "R8021 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8022",
+          "name": "（無銷售）",
+          "short_label": "R8022 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8050",
+          "name": "（無銷售）",
+          "short_label": "R8050 冰肌長塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R937",
+          "name": "（無銷售）",
+          "short_label": "R937 美雕塑裙",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8017",
+          "name": "（無銷售）",
+          "short_label": "R8017 保健塑裙",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8051",
+          "name": "胸罩長束衣",
+          "short_label": "R8051 胸罩長束衣",
+          "qty": 6,
+          "amount": 36860,
+          "sellers": [
+            {
+              "staff": "黃乙丹活動",
+              "qty": 2
+            },
+            {
+              "staff": "張瓊文活動",
+              "qty": 1
+            },
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 1
+            },
+            {
+              "staff": "閻佳蓉",
+              "qty": 1
+            },
+            {
+              "staff": "黃思嫺",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R80511",
+          "name": "胸罩長束衣",
+          "short_label": "R80511 胸罩長束衣",
+          "qty": 4,
+          "amount": 23762,
+          "sellers": [
+            {
+              "staff": "王玉如活動",
+              "qty": 2
+            },
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 1
+            },
+            {
+              "staff": "郭雯琪活動",
+              "qty": 1
+            }
+          ]
         }
+      ],
+      "other_skus": [
+        {
+          "code": "R8015",
+          "name": "涼感機能短塑手臂",
+          "short_label": "R8015",
+          "qty": 7,
+          "amount": 18180,
+          "sellers": [
+            {
+              "staff": "許婷茵活動",
+              "qty": 2
+            },
+            {
+              "staff": "黃思嫺",
+              "qty": 2
+            },
+            {
+              "staff": "劉淑萍活動",
+              "qty": 1
+            },
+            {
+              "staff": "張瓊文活動",
+              "qty": 1
+            },
+            {
+              "staff": "許容嫥活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "2312",
+          "name": "蝴蝶袖",
+          "short_label": "2312",
+          "qty": 4,
+          "amount": 1104,
+          "sellers": [
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 4
+            }
+          ]
+        },
+        {
+          "code": "R8026",
+          "name": "腰夾",
+          "short_label": "R8026",
+          "qty": 3,
+          "amount": 12429,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 2
+            },
+            {
+              "staff": "劉淑萍活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "938",
+          "name": "經典冰肌長塑衣",
+          "short_label": "938",
+          "qty": 1,
+          "amount": 1359,
+          "sellers": [
+            {
+              "staff": "閻佳蓉",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8001",
+          "name": "經典冰肌短袖套",
+          "short_label": "R8001",
+          "qty": 1,
+          "amount": 414,
+          "sellers": [
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8002",
+          "name": "經典冰肌長袖套",
+          "short_label": "R8002",
+          "qty": 1,
+          "amount": 564,
+          "sellers": [
+            {
+              "staff": "吳秉蒨活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8003",
+          "name": "短袖塑衣",
+          "short_label": "R8003",
+          "qty": 1,
+          "amount": 924,
+          "sellers": [
+            {
+              "staff": "許婷茵活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8008",
+          "name": "涼感九分塑褲",
+          "short_label": "R8008",
+          "qty": 1,
+          "amount": 924,
+          "sellers": [
+            {
+              "staff": "吳秉蒨活動",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "12/08 (二)業績彙總：6002 開發活動場 7,600 元 ＋ 8001 高雄明誠 836,335 元 ＝ 合計 843,935 元（共 878 筆明細）。",
+        "即時增量更新：已讀取 櫃別交易明細表1.xlsx，僅併入主檔未重複之新單共 0 單（0 筆明細）。",
+        "同人代號歸戶：「洪靖雯」併入「洪靖雯活動」。",
+        "款號精準比對：取 13 碼商品代號第 3–8 碼去除前導 0 比對，避免 R8020/R80201、R8023/R80231、R8051/R80511 重複計數。",
+        "多人共單（34 筆）：業績依明細歸屬各人，「實單合計」列已扣除共單重複。",
+        "有效單數（淨）＝ 正單 － 退單，排除 1 筆 0 元單（贈品補領、同價換貨、補銷備品）。"
       ]
     },
-    {
-      "rank": 16,
-      "name": "莊翊綺活動",
-      "sales": 100148,
-      "net_orders": 9,
-      "pos_orders": 9,
-      "neg_orders": 0,
-      "zero_orders": 0,
-      "aov": 11128,
-      "target_qty": 0,
-      "other_qty": 1,
-      "all_sculpt": 1,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 0,
-        "N7001": 0,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 0,
-        "R80511": 0
+    "115/12/09": {
+      "label": "12/09 (三)",
+      "record_count": 628,
+      "summary": {
+        "total_sales": 592081,
+        "target_goal": 590000,
+        "achievement_pct": 100.4,
+        "target_gap": 2081,
+        "staff_order_sum": 73,
+        "staff_aov": 8111,
+        "unique_orders": 73,
+        "unique_aov": 8111,
+        "target_qty": 13,
+        "target_amount": 60327,
+        "other_qty": 23,
+        "other_amount": 30482,
+        "all_sculpt": 36,
+        "staff_count": 21,
+        "target_codes": [
+          "R80101",
+          "R8020",
+          "R80201",
+          "R8023",
+          "R80231",
+          "R80131",
+          "N7001",
+          "R982",
+          "R8021",
+          "R8022",
+          "R8050",
+          "R937",
+          "R8017",
+          "R8051",
+          "R80511"
+        ],
+        "active_target_codes": [
+          "R80201",
+          "R80231",
+          "N7001",
+          "R982",
+          "R937",
+          "R8051"
+        ],
+        "zero_target_codes": [
+          "R80101",
+          "R8020",
+          "R8023",
+          "R80131",
+          "R8021",
+          "R8022",
+          "R8050",
+          "R8017",
+          "R80511"
+        ],
+        "stores": [
+          {
+            "store": "6002 開發活動場",
+            "sales": 149828,
+            "net_orders": 19,
+            "aov": 7886,
+            "target_qty": 1,
+            "other_qty": 10,
+            "all_sculpt": 11
+          },
+          {
+            "store": "8001 高雄明誠",
+            "sales": 442253,
+            "net_orders": 54,
+            "aov": 8190,
+            "target_qty": 12,
+            "other_qty": 13,
+            "all_sculpt": 25
+          }
+        ]
       },
-      "target_items": []
-    },
-    {
-      "rank": 17,
-      "name": "林宥岑活動",
-      "sales": 99379,
-      "net_orders": 18,
-      "pos_orders": 18,
-      "neg_orders": 0,
-      "zero_orders": 1,
-      "aov": 5521,
-      "target_qty": 1,
-      "other_qty": 2,
-      "all_sculpt": 3,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 1,
-        "N7001": 0,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 0,
-        "R80511": 0
-      },
-      "target_items": [
+      "staff": [
+        {
+          "rank": 1,
+          "name": "王玉如活動",
+          "sales": 77988,
+          "net_orders": 8,
+          "aov": 9749,
+          "target_qty": 2,
+          "other_qty": 0,
+          "all_sculpt": 2,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 2,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 2,
+          "name": "黃思嫺",
+          "sales": 48950,
+          "net_orders": 4,
+          "aov": 12238,
+          "target_qty": 3,
+          "other_qty": 2,
+          "all_sculpt": 5,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 3,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 3,
+          "name": "劉淑萍活動",
+          "sales": 43783,
+          "net_orders": 4,
+          "aov": 10946,
+          "target_qty": 0,
+          "other_qty": 3,
+          "all_sculpt": 3,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 4,
+          "name": "閻佳蓉",
+          "sales": 43185,
+          "net_orders": 3,
+          "aov": 14395,
+          "target_qty": 1,
+          "other_qty": 1,
+          "all_sculpt": 2,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 1
+          }
+        },
+        {
+          "rank": 5,
+          "name": "吳秉蒨活動",
+          "sales": 36400,
+          "net_orders": 3,
+          "aov": 12133,
+          "target_qty": 1,
+          "other_qty": 3,
+          "all_sculpt": 4,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 1,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 6,
+          "name": "郭雯琪活動",
+          "sales": 35320,
+          "net_orders": 3,
+          "aov": 11773,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 7,
+          "name": "許婷茵活動",
+          "sales": 33430,
+          "net_orders": 4,
+          "aov": 8358,
+          "target_qty": 1,
+          "other_qty": 4,
+          "all_sculpt": 5,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 1,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 8,
+          "name": "翁淑惠",
+          "sales": 32289,
+          "net_orders": 4,
+          "aov": 8072,
+          "target_qty": 1,
+          "other_qty": 1,
+          "all_sculpt": 2,
+          "target_map": {
+            "R80201": 1,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 9,
+          "name": "黃乙丹活動",
+          "sales": 30079,
+          "net_orders": 6,
+          "aov": 5013,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 10,
+          "name": "許詩惠活動",
+          "sales": 29007,
+          "net_orders": 3,
+          "aov": 9669,
+          "target_qty": 3,
+          "other_qty": 0,
+          "all_sculpt": 3,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 3,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 11,
+          "name": "張瓊文活動",
+          "sales": 25083,
+          "net_orders": 5,
+          "aov": 5017,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 12,
+          "name": "李孟蓁",
+          "sales": 24140,
+          "net_orders": 3,
+          "aov": 8047,
+          "target_qty": 0,
+          "other_qty": 1,
+          "all_sculpt": 1,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 13,
+          "name": "林瑞芬活動",
+          "sales": 22032,
+          "net_orders": 3,
+          "aov": 7344,
+          "target_qty": 0,
+          "other_qty": 6,
+          "all_sculpt": 6,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 14,
+          "name": "蘇鳳美",
+          "sales": 19726,
+          "net_orders": 5,
+          "aov": 3945,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 15,
+          "name": "葉靜樺活動",
+          "sales": 19431,
+          "net_orders": 4,
+          "aov": 4858,
+          "target_qty": 1,
+          "other_qty": 1,
+          "all_sculpt": 2,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 1,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 16,
+          "name": "許容嫥活動",
+          "sales": 19266,
+          "net_orders": 4,
+          "aov": 4817,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 17,
+          "name": "蔡欣樺活動",
+          "sales": 18862,
+          "net_orders": 2,
+          "aov": 9431,
+          "target_qty": 0,
+          "other_qty": 1,
+          "all_sculpt": 1,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 18,
+          "name": "洪靖雯活動",
+          "sales": 13530,
+          "net_orders": 1,
+          "aov": 13530,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 19,
+          "name": "莊翊綺活動",
+          "sales": 13080,
+          "net_orders": 2,
+          "aov": 6540,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 20,
+          "name": "謝佳叡",
+          "sales": 4840,
+          "net_orders": 1,
+          "aov": 4840,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0
+          }
+        },
+        {
+          "rank": 21,
+          "name": "林佳怡活動",
+          "sales": 1660,
+          "net_orders": 1,
+          "aov": 1660,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0
+          }
+        }
+      ],
+      "target_skus": [
+        {
+          "code": "R80101",
+          "name": "（無銷售）",
+          "short_label": "R80101 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8020",
+          "name": "（無銷售）",
+          "short_label": "R8020 九分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R80201",
+          "name": "沁肌九分保健衣",
+          "short_label": "R80201 九分保健衣",
+          "qty": 1,
+          "amount": 11937,
+          "sellers": [
+            {
+              "staff": "翁淑惠",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8023",
+          "name": "（無銷售）",
+          "short_label": "R8023 五分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
         {
           "code": "R80231",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "rank": 18,
-      "name": "謝佳叡",
-      "sales": 92391,
-      "net_orders": 9,
-      "pos_orders": 9,
-      "neg_orders": 0,
-      "zero_orders": 0,
-      "aov": 10266,
-      "target_qty": 2,
-      "other_qty": 10,
-      "all_sculpt": 12,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 0,
-        "N7001": 2,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 0,
-        "R80511": 0
-      },
-      "target_items": [
+          "name": "沁肌五分保健衣",
+          "short_label": "R80231 五分保健衣",
+          "qty": 3,
+          "amount": 25582,
+          "sellers": [
+            {
+              "staff": "王玉如活動",
+              "qty": 2
+            },
+            {
+              "staff": "葉靜樺活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R80131",
+          "name": "（無銷售）",
+          "short_label": "R80131 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
         {
           "code": "N7001",
-          "qty": 2
+          "name": "連身束",
+          "short_label": "N7001 連身束",
+          "qty": 3,
+          "amount": 6192,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "R982",
+          "name": "鑽石沁肌連身束",
+          "short_label": "R982 鑽石連身束",
+          "qty": 4,
+          "amount": 9263,
+          "sellers": [
+            {
+              "staff": "許詩惠活動",
+              "qty": 3
+            },
+            {
+              "staff": "許婷茵活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8021",
+          "name": "（無銷售）",
+          "short_label": "R8021 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8022",
+          "name": "（無銷售）",
+          "short_label": "R8022 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8050",
+          "name": "（無銷售）",
+          "short_label": "R8050 冰肌長塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R937",
+          "name": "涼感美雕塑裙",
+          "short_label": "R937 美雕塑裙",
+          "qty": 1,
+          "amount": 1374,
+          "sellers": [
+            {
+              "staff": "吳秉蒨活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8017",
+          "name": "（無銷售）",
+          "short_label": "R8017 保健塑裙",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8051",
+          "name": "胸罩長束衣",
+          "short_label": "R8051 胸罩長束衣",
+          "qty": 1,
+          "amount": 5979,
+          "sellers": [
+            {
+              "staff": "閻佳蓉",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R80511",
+          "name": "（無銷售）",
+          "short_label": "R80511 胸罩長束衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
         }
+      ],
+      "other_skus": [
+        {
+          "code": "R8015",
+          "name": "涼感機能短塑手臂",
+          "short_label": "R8015",
+          "qty": 5,
+          "amount": 13074,
+          "sellers": [
+            {
+              "staff": "許婷茵活動",
+              "qty": 2
+            },
+            {
+              "staff": "黃思嫺",
+              "qty": 2
+            },
+            {
+              "staff": "翁淑惠",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "3068",
+          "name": "連身束",
+          "short_label": "3068",
+          "qty": 3,
+          "amount": 946,
+          "sellers": [
+            {
+              "staff": "林瑞芬活動",
+              "qty": 2
+            },
+            {
+              "staff": "許婷茵活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "9982",
+          "name": "束衣",
+          "short_label": "9982",
+          "qty": 3,
+          "amount": 531,
+          "sellers": [
+            {
+              "staff": "林瑞芬活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "R8001",
+          "name": "經典冰肌短袖套",
+          "short_label": "R8001",
+          "qty": 3,
+          "amount": 1242,
+          "sellers": [
+            {
+              "staff": "劉淑萍活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "R8008",
+          "name": "涼感九分塑褲",
+          "short_label": "R8008",
+          "qty": 3,
+          "amount": 3388,
+          "sellers": [
+            {
+              "staff": "吳秉蒨活動",
+              "qty": 2
+            },
+            {
+              "staff": "葉靜樺活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8026",
+          "name": "腰夾",
+          "short_label": "R8026",
+          "qty": 2,
+          "amount": 8394,
+          "sellers": [
+            {
+              "staff": "李孟蓁",
+              "qty": 1
+            },
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "927",
+          "name": "束衣",
+          "short_label": "927",
+          "qty": 1,
+          "amount": 353,
+          "sellers": [
+            {
+              "staff": "許婷茵活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8002",
+          "name": "經典冰肌長袖套",
+          "short_label": "R8002",
+          "qty": 1,
+          "amount": 940,
+          "sellers": [
+            {
+              "staff": "閻佳蓉",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8003",
+          "name": "短袖塑衣",
+          "short_label": "R8003",
+          "qty": 1,
+          "amount": 924,
+          "sellers": [
+            {
+              "staff": "林瑞芬活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8006",
+          "name": "冰肌纖腿套",
+          "short_label": "R8006",
+          "qty": 1,
+          "amount": 690,
+          "sellers": [
+            {
+              "staff": "吳秉蒨活動",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "12/09 (三)業績彙總：6002 開發活動場 149,828 元 ＋ 8001 高雄明誠 442,253 元 ＝ 合計 592,081 元（共 628 筆明細）。",
+        "即時增量更新：已讀取 櫃別交易明細表1.xlsx，僅併入主檔未重複之新單共 0 單（0 筆明細）。",
+        "款號精準比對：取 13 碼商品代號第 3–8 碼去除前導 0 比對，避免 R8020/R80201、R8023/R80231、R8051/R80511 重複計數。",
+        "有效單數（淨）＝ 正單 － 退單，排除 3 筆 0 元單（贈品補領、同價換貨、補銷備品）。"
       ]
     },
-    {
-      "rank": 19,
-      "name": "林佳怡活動",
-      "sales": 77878,
-      "net_orders": 12,
-      "pos_orders": 13,
-      "neg_orders": 1,
-      "zero_orders": 1,
-      "aov": 6490,
-      "target_qty": 0,
-      "other_qty": 0,
-      "all_sculpt": 0,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 0,
-        "N7001": 0,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 0,
-        "R80511": 0
+    "115/12/10": {
+      "label": "12/10 (四)",
+      "record_count": 590,
+      "summary": {
+        "total_sales": 637404,
+        "target_goal": 540000,
+        "achievement_pct": 118.0,
+        "target_gap": 97404,
+        "staff_order_sum": 70,
+        "staff_aov": 9106,
+        "unique_orders": 70,
+        "unique_aov": 9106,
+        "target_qty": 22,
+        "target_amount": 137902,
+        "other_qty": 13,
+        "other_amount": 47765,
+        "all_sculpt": 35,
+        "staff_count": 20,
+        "target_codes": [
+          "R80101",
+          "R8020",
+          "R80201",
+          "R8023",
+          "R80231",
+          "R80131",
+          "N7001",
+          "R982",
+          "R8021",
+          "R8022",
+          "R8050",
+          "R937",
+          "R8017",
+          "R8051",
+          "R80511"
+        ],
+        "active_target_codes": [
+          "R80201",
+          "R80231",
+          "N7001",
+          "R8050",
+          "R8017",
+          "R8051",
+          "R80511"
+        ],
+        "zero_target_codes": [
+          "R80101",
+          "R8020",
+          "R8023",
+          "R80131",
+          "R982",
+          "R8021",
+          "R8022",
+          "R937"
+        ],
+        "stores": [
+          {
+            "store": "6002 開發活動場",
+            "sales": 122801,
+            "net_orders": 16,
+            "aov": 7675,
+            "target_qty": 5,
+            "other_qty": 2,
+            "all_sculpt": 7
+          },
+          {
+            "store": "8001 高雄明誠",
+            "sales": 514603,
+            "net_orders": 54,
+            "aov": 9530,
+            "target_qty": 17,
+            "other_qty": 11,
+            "all_sculpt": 28
+          }
+        ]
       },
-      "target_items": []
+      "staff": [
+        {
+          "rank": 1,
+          "name": "黃思嫺",
+          "sales": 69294,
+          "net_orders": 4,
+          "aov": 17324,
+          "target_qty": 4,
+          "other_qty": 4,
+          "all_sculpt": 8,
+          "target_map": {
+            "R80201": 2,
+            "R80231": 2,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 2,
+          "name": "王玉如活動",
+          "sales": 66243,
+          "net_orders": 5,
+          "aov": 13249,
+          "target_qty": 2,
+          "other_qty": 2,
+          "all_sculpt": 4,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 2,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 3,
+          "name": "張瓊文活動",
+          "sales": 60369,
+          "net_orders": 5,
+          "aov": 12074,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 4,
+          "name": "郭雯琪活動",
+          "sales": 57028,
+          "net_orders": 3,
+          "aov": 19009,
+          "target_qty": 2,
+          "other_qty": 2,
+          "all_sculpt": 4,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 2,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 5,
+          "name": "許容嫥活動",
+          "sales": 49329,
+          "net_orders": 7,
+          "aov": 7047,
+          "target_qty": 3,
+          "other_qty": 0,
+          "all_sculpt": 3,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8050": 3,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 6,
+          "name": "蔡欣樺活動",
+          "sales": 46404,
+          "net_orders": 3,
+          "aov": 15468,
+          "target_qty": 5,
+          "other_qty": 0,
+          "all_sculpt": 5,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 1,
+            "N7001": 3,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 1
+          }
+        },
+        {
+          "rank": 7,
+          "name": "許詩惠活動",
+          "sales": 39932,
+          "net_orders": 5,
+          "aov": 7986,
+          "target_qty": 4,
+          "other_qty": 2,
+          "all_sculpt": 6,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 2,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 2,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 8,
+          "name": "吳秉蒨活動",
+          "sales": 38759,
+          "net_orders": 5,
+          "aov": 7752,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 9,
+          "name": "林瑞芬活動",
+          "sales": 37234,
+          "net_orders": 3,
+          "aov": 12411,
+          "target_qty": 2,
+          "other_qty": 0,
+          "all_sculpt": 2,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 1,
+            "R80511": 1
+          }
+        },
+        {
+          "rank": 10,
+          "name": "翁淑惠",
+          "sales": 31903,
+          "net_orders": 4,
+          "aov": 7976,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 11,
+          "name": "劉淑萍活動",
+          "sales": 31479,
+          "net_orders": 5,
+          "aov": 6296,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 12,
+          "name": "黃乙丹活動",
+          "sales": 31023,
+          "net_orders": 5,
+          "aov": 6205,
+          "target_qty": 0,
+          "other_qty": 1,
+          "all_sculpt": 1,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 13,
+          "name": "葉靜樺活動",
+          "sales": 30737,
+          "net_orders": 3,
+          "aov": 10246,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 14,
+          "name": "閻佳蓉",
+          "sales": 16164,
+          "net_orders": 3,
+          "aov": 5388,
+          "target_qty": 0,
+          "other_qty": 2,
+          "all_sculpt": 2,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 15,
+          "name": "許婷茵活動",
+          "sales": 14180,
+          "net_orders": 2,
+          "aov": 7090,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 16,
+          "name": "莊翊綺活動",
+          "sales": 10379,
+          "net_orders": 1,
+          "aov": 10379,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 17,
+          "name": "林佳怡活動",
+          "sales": 4338,
+          "net_orders": 2,
+          "aov": 2169,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 18,
+          "name": "許文珊",
+          "sales": 1718,
+          "net_orders": 3,
+          "aov": 573,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 19,
+          "name": "楊秀梅",
+          "sales": 693,
+          "net_orders": 1,
+          "aov": 693,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 20,
+          "name": "林俊廷",
+          "sales": 198,
+          "net_orders": 1,
+          "aov": 198,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R8050": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        }
+      ],
+      "target_skus": [
+        {
+          "code": "R80101",
+          "name": "（無銷售）",
+          "short_label": "R80101 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8020",
+          "name": "（無銷售）",
+          "short_label": "R8020 九分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R80201",
+          "name": "沁肌九分保健衣",
+          "short_label": "R80201 九分保健衣",
+          "qty": 2,
+          "amount": 21247,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R8023",
+          "name": "（無銷售）",
+          "short_label": "R8023 五分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R80231",
+          "name": "沁肌五分保健衣",
+          "short_label": "R80231 五分保健衣",
+          "qty": 9,
+          "amount": 76349,
+          "sellers": [
+            {
+              "staff": "王玉如活動",
+              "qty": 2
+            },
+            {
+              "staff": "許詩惠活動",
+              "qty": 2
+            },
+            {
+              "staff": "郭雯琪活動",
+              "qty": 2
+            },
+            {
+              "staff": "黃思嫺",
+              "qty": 2
+            },
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R80131",
+          "name": "（無銷售）",
+          "short_label": "R80131 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "N7001",
+          "name": "連身束",
+          "short_label": "N7001 連身束",
+          "qty": 3,
+          "amount": 6304,
+          "sellers": [
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "R982",
+          "name": "（無銷售）",
+          "short_label": "R982 鑽石連身束",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8021",
+          "name": "（無銷售）",
+          "short_label": "R8021 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8022",
+          "name": "（無銷售）",
+          "short_label": "R8022 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8050",
+          "name": "經典冰肌長塑衣",
+          "short_label": "R8050 冰肌長塑衣",
+          "qty": 3,
+          "amount": 12613,
+          "sellers": [
+            {
+              "staff": "許容嫥活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "R937",
+          "name": "（無銷售）",
+          "short_label": "R937 美雕塑裙",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8017",
+          "name": "沁涼保健美體塑裙",
+          "short_label": "R8017 保健塑裙",
+          "qty": 2,
+          "amount": 2988,
+          "sellers": [
+            {
+              "staff": "許詩惠活動",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R8051",
+          "name": "胸罩長束衣",
+          "short_label": "R8051 胸罩長束衣",
+          "qty": 1,
+          "amount": 6003,
+          "sellers": [
+            {
+              "staff": "林瑞芬活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R80511",
+          "name": "胸罩長束衣",
+          "short_label": "R80511 胸罩長束衣",
+          "qty": 2,
+          "amount": 12398,
+          "sellers": [
+            {
+              "staff": "林瑞芬活動",
+              "qty": 1
+            },
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "other_skus": [
+        {
+          "code": "R8015",
+          "name": "涼感機能短塑手臂",
+          "short_label": "R8015",
+          "qty": 4,
+          "amount": 10698,
+          "sellers": [
+            {
+              "staff": "郭雯琪活動",
+              "qty": 2
+            },
+            {
+              "staff": "閻佳蓉",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R8037",
+          "name": "高腰五分塑褲",
+          "short_label": "R8037",
+          "qty": 3,
+          "amount": 17906,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 2
+            },
+            {
+              "staff": "黃乙丹活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8035",
+          "name": "機能三角高腰塑褲",
+          "short_label": "R8035",
+          "qty": 2,
+          "amount": 6674,
+          "sellers": [
+            {
+              "staff": "王玉如活動",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R8038",
+          "name": "涼感九分塑褲",
+          "short_label": "R8038",
+          "qty": 2,
+          "amount": 7366,
+          "sellers": [
+            {
+              "staff": "許詩惠活動",
+              "qty": 1
+            },
+            {
+              "staff": "黃思嫺",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8006",
+          "name": "冰肌纖腿套",
+          "short_label": "R8006",
+          "qty": 1,
+          "amount": 384,
+          "sellers": [
+            {
+              "staff": "許詩惠活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8026",
+          "name": "腰夾",
+          "short_label": "R8026",
+          "qty": 1,
+          "amount": 4737,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "12/10 (四)業績彙總：6002 開發活動場 122,801 元 ＋ 8001 高雄明誠 514,603 元 ＝ 合計 637,404 元（共 590 筆明細）。",
+        "即時增量更新：已讀取 櫃別交易明細表1.xlsx，僅併入主檔未重複之新單共 0 單（0 筆明細）。",
+        "同人代號歸戶：「劉淑萍」併入「劉淑萍活動」。",
+        "款號精準比對：取 13 碼商品代號第 3–8 碼去除前導 0 比對，避免 R8020/R80201、R8023/R80231、R8051/R80511 重複計數。",
+        "有效單數（淨）＝ 正單 － 退單，排除 5 筆 0 元單（贈品補領、同價換貨、補銷備品）。"
+      ]
     },
-    {
-      "rank": 20,
-      "name": "洪靖雯活動",
-      "sales": 75867,
-      "net_orders": 9,
-      "pos_orders": 9,
-      "neg_orders": 0,
-      "zero_orders": 2,
-      "aov": 8430,
-      "target_qty": 0,
-      "other_qty": 5,
-      "all_sculpt": 5,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 0,
-        "N7001": 0,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 0,
-        "R80511": 0
+    "115/12/11": {
+      "label": "12/11 (五)",
+      "record_count": 781,
+      "summary": {
+        "total_sales": 892402,
+        "target_goal": 590000,
+        "achievement_pct": 151.3,
+        "target_gap": 302402,
+        "staff_order_sum": 84,
+        "staff_aov": 10624,
+        "unique_orders": 84,
+        "unique_aov": 10624,
+        "target_qty": 39,
+        "target_amount": 205623,
+        "other_qty": 18,
+        "other_amount": 38478,
+        "all_sculpt": 57,
+        "staff_count": 21,
+        "target_codes": [
+          "R80101",
+          "R8020",
+          "R80201",
+          "R8023",
+          "R80231",
+          "R80131",
+          "N7001",
+          "R982",
+          "R8021",
+          "R8022",
+          "R8050",
+          "R937",
+          "R8017",
+          "R8051",
+          "R80511"
+        ],
+        "active_target_codes": [
+          "R80201",
+          "R80231",
+          "N7001",
+          "R982",
+          "R937",
+          "R8051",
+          "R80511"
+        ],
+        "zero_target_codes": [
+          "R80101",
+          "R8020",
+          "R8023",
+          "R80131",
+          "R8021",
+          "R8022",
+          "R8050",
+          "R8017"
+        ],
+        "stores": [
+          {
+            "store": "6002 開發活動場",
+            "sales": 174120,
+            "net_orders": 20,
+            "aov": 8706,
+            "target_qty": 8,
+            "other_qty": 3,
+            "all_sculpt": 11
+          },
+          {
+            "store": "8001 高雄明誠",
+            "sales": 718282,
+            "net_orders": 64,
+            "aov": 11223,
+            "target_qty": 31,
+            "other_qty": 15,
+            "all_sculpt": 46
+          }
+        ]
       },
-      "target_items": []
+      "staff": [
+        {
+          "rank": 1,
+          "name": "黃思嫺",
+          "sales": 108168,
+          "net_orders": 7,
+          "aov": 15453,
+          "target_qty": 6,
+          "other_qty": 3,
+          "all_sculpt": 9,
+          "target_map": {
+            "R80201": 2,
+            "R80231": 2,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 2,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 2,
+          "name": "張瓊文活動",
+          "sales": 101658,
+          "net_orders": 4,
+          "aov": 25415,
+          "target_qty": 8,
+          "other_qty": 2,
+          "all_sculpt": 10,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 5,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 3,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 3,
+          "name": "黃乙丹活動",
+          "sales": 75614,
+          "net_orders": 4,
+          "aov": 18904,
+          "target_qty": 7,
+          "other_qty": 1,
+          "all_sculpt": 8,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 6,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 1,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 4,
+          "name": "王玉如活動",
+          "sales": 73234,
+          "net_orders": 5,
+          "aov": 14647,
+          "target_qty": 3,
+          "other_qty": 0,
+          "all_sculpt": 3,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 2,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0,
+            "R80511": 1
+          }
+        },
+        {
+          "rank": 5,
+          "name": "許婷茵活動",
+          "sales": 63787,
+          "net_orders": 5,
+          "aov": 12757,
+          "target_qty": 2,
+          "other_qty": 1,
+          "all_sculpt": 3,
+          "target_map": {
+            "R80201": 2,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 6,
+          "name": "許詩惠活動",
+          "sales": 60083,
+          "net_orders": 8,
+          "aov": 7510,
+          "target_qty": 4,
+          "other_qty": 0,
+          "all_sculpt": 4,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 3,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 1,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 7,
+          "name": "林瑞芬活動",
+          "sales": 59801,
+          "net_orders": 7,
+          "aov": 8543,
+          "target_qty": 0,
+          "other_qty": 1,
+          "all_sculpt": 1,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 8,
+          "name": "閻佳蓉",
+          "sales": 57402,
+          "net_orders": 5,
+          "aov": 11480,
+          "target_qty": 1,
+          "other_qty": 3,
+          "all_sculpt": 4,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 1,
+            "R937": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 9,
+          "name": "蔡欣樺活動",
+          "sales": 48309,
+          "net_orders": 5,
+          "aov": 9662,
+          "target_qty": 1,
+          "other_qty": 0,
+          "all_sculpt": 1,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 1,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 10,
+          "name": "郭雯琪活動",
+          "sales": 45526,
+          "net_orders": 4,
+          "aov": 11382,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 11,
+          "name": "劉淑萍活動",
+          "sales": 36540,
+          "net_orders": 3,
+          "aov": 12180,
+          "target_qty": 1,
+          "other_qty": 5,
+          "all_sculpt": 6,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 1,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 12,
+          "name": "許容嫥活動",
+          "sales": 35197,
+          "net_orders": 7,
+          "aov": 5028,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 13,
+          "name": "葉靜樺活動",
+          "sales": 32045,
+          "net_orders": 5,
+          "aov": 6409,
+          "target_qty": 3,
+          "other_qty": 0,
+          "all_sculpt": 3,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 3,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 14,
+          "name": "翁淑惠",
+          "sales": 31544,
+          "net_orders": 3,
+          "aov": 10515,
+          "target_qty": 0,
+          "other_qty": 2,
+          "all_sculpt": 2,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 15,
+          "name": "吳秉蒨活動",
+          "sales": 26921,
+          "net_orders": 3,
+          "aov": 8974,
+          "target_qty": 3,
+          "other_qty": 0,
+          "all_sculpt": 3,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 3,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 16,
+          "name": "林佳怡活動",
+          "sales": 17000,
+          "net_orders": 1,
+          "aov": 17000,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 17,
+          "name": "林宥岑活動",
+          "sales": 8128,
+          "net_orders": 4,
+          "aov": 2032,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 18,
+          "name": "莊翊綺活動",
+          "sales": 6840,
+          "net_orders": 1,
+          "aov": 6840,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 19,
+          "name": "謝佳叡",
+          "sales": 3740,
+          "net_orders": 1,
+          "aov": 3740,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 20,
+          "name": "洪靖雯活動",
+          "sales": 766,
+          "net_orders": 1,
+          "aov": 766,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 21,
+          "name": "蘇鳳美",
+          "sales": 99,
+          "net_orders": 1,
+          "aov": 99,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R937": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        }
+      ],
+      "target_skus": [
+        {
+          "code": "R80101",
+          "name": "（無銷售）",
+          "short_label": "R80101 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8020",
+          "name": "（無銷售）",
+          "short_label": "R8020 九分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R80201",
+          "name": "沁肌九分保健衣",
+          "short_label": "R80201 九分保健衣",
+          "qty": 4,
+          "amount": 45994,
+          "sellers": [
+            {
+              "staff": "許婷茵活動",
+              "qty": 2
+            },
+            {
+              "staff": "黃思嫺",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R8023",
+          "name": "（無銷售）",
+          "short_label": "R8023 五分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R80231",
+          "name": "沁肌五分保健衣",
+          "short_label": "R80231 五分保健衣",
+          "qty": 9,
+          "amount": 77026,
+          "sellers": [
+            {
+              "staff": "張瓊文活動",
+              "qty": 5
+            },
+            {
+              "staff": "王玉如活動",
+              "qty": 2
+            },
+            {
+              "staff": "黃思嫺",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R80131",
+          "name": "（無銷售）",
+          "short_label": "R80131 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "N7001",
+          "name": "連身束",
+          "short_label": "N7001 連身束",
+          "qty": 15,
+          "amount": 31310,
+          "sellers": [
+            {
+              "staff": "黃乙丹活動",
+              "qty": 6
+            },
+            {
+              "staff": "吳秉蒨活動",
+              "qty": 3
+            },
+            {
+              "staff": "葉靜樺活動",
+              "qty": 3
+            },
+            {
+              "staff": "許詩惠活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "R982",
+          "name": "鑽石沁肌連身束",
+          "short_label": "R982 鑽石連身束",
+          "qty": 1,
+          "amount": 3940,
+          "sellers": [
+            {
+              "staff": "閻佳蓉",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8021",
+          "name": "（無銷售）",
+          "short_label": "R8021 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8022",
+          "name": "（無銷售）",
+          "short_label": "R8022 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8050",
+          "name": "（無銷售）",
+          "short_label": "R8050 冰肌長塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R937",
+          "name": "涼感美雕塑裙",
+          "short_label": "R937 美雕塑裙",
+          "qty": 3,
+          "amount": 4302,
+          "sellers": [
+            {
+              "staff": "張瓊文活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "R8017",
+          "name": "（無銷售）",
+          "short_label": "R8017 保健塑裙",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8051",
+          "name": "胸罩長束衣",
+          "short_label": "R8051 胸罩長束衣",
+          "qty": 6,
+          "amount": 37048,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 2
+            },
+            {
+              "staff": "劉淑萍活動",
+              "qty": 1
+            },
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 1
+            },
+            {
+              "staff": "許詩惠活動",
+              "qty": 1
+            },
+            {
+              "staff": "黃乙丹活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R80511",
+          "name": "胸罩長束衣",
+          "short_label": "R80511 胸罩長束衣",
+          "qty": 1,
+          "amount": 6003,
+          "sellers": [
+            {
+              "staff": "王玉如活動",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "other_skus": [
+        {
+          "code": "R8015",
+          "name": "涼感機能短塑手臂",
+          "short_label": "R8015",
+          "qty": 11,
+          "amount": 28247,
+          "sellers": [
+            {
+              "staff": "張瓊文活動",
+              "qty": 2
+            },
+            {
+              "staff": "翁淑惠",
+              "qty": 2
+            },
+            {
+              "staff": "閻佳蓉",
+              "qty": 2
+            },
+            {
+              "staff": "黃思嫺",
+              "qty": 2
+            },
+            {
+              "staff": "林瑞芬活動",
+              "qty": 1
+            },
+            {
+              "staff": "許婷茵活動",
+              "qty": 1
+            },
+            {
+              "staff": "黃乙丹活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "9982",
+          "name": "束衣",
+          "short_label": "9982",
+          "qty": 2,
+          "amount": 472,
+          "sellers": [
+            {
+              "staff": "劉淑萍活動",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R8008",
+          "name": "涼感九分塑褲",
+          "short_label": "R8008",
+          "qty": 2,
+          "amount": 1848,
+          "sellers": [
+            {
+              "staff": "劉淑萍活動",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "G8008",
+          "name": "涼感九分塑褲",
+          "short_label": "G8008",
+          "qty": 1,
+          "amount": 924,
+          "sellers": [
+            {
+              "staff": "劉淑萍活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8026",
+          "name": "腰夾",
+          "short_label": "R8026",
+          "qty": 1,
+          "amount": 4510,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8027",
+          "name": "保健骨盆帶",
+          "short_label": "R8027",
+          "qty": 1,
+          "amount": 2477,
+          "sellers": [
+            {
+              "staff": "閻佳蓉",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "12/11 (五)業績彙總：6002 開發活動場 174,120 元 ＋ 8001 高雄明誠 718,282 元 ＝ 合計 892,402 元（共 781 筆明細）。",
+        "即時增量更新：已讀取 櫃別交易明細表1.xlsx，僅併入主檔未重複之新單共 0 單（0 筆明細）。",
+        "款號精準比對：取 13 碼商品代號第 3–8 碼去除前導 0 比對，避免 R8020/R80201、R8023/R80231、R8051/R80511 重複計數。",
+        "有效單數（淨）＝ 正單 － 退單，排除 5 筆 0 元單（贈品補領、同價換貨、補銷備品）。"
+      ]
     },
-    {
-      "rank": 21,
-      "name": "李孟蓁",
-      "sales": 46617,
-      "net_orders": 9,
-      "pos_orders": 9,
-      "neg_orders": 0,
-      "zero_orders": 0,
-      "aov": 5180,
-      "target_qty": 0,
-      "other_qty": 1,
-      "all_sculpt": 1,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 0,
-        "N7001": 0,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 0,
-        "R80511": 0
+    "115/12/12": {
+      "label": "12/12 (六)",
+      "record_count": 1038,
+      "summary": {
+        "total_sales": 1121419,
+        "target_goal": 980000,
+        "achievement_pct": 114.4,
+        "target_gap": 141419,
+        "staff_order_sum": 111,
+        "staff_aov": 10103,
+        "unique_orders": 111,
+        "unique_aov": 10103,
+        "target_qty": 42,
+        "target_amount": 212032,
+        "other_qty": 42,
+        "other_amount": 65165,
+        "all_sculpt": 84,
+        "staff_count": 22,
+        "target_codes": [
+          "R80101",
+          "R8020",
+          "R80201",
+          "R8023",
+          "R80231",
+          "R80131",
+          "N7001",
+          "R982",
+          "R8021",
+          "R8022",
+          "R8050",
+          "R937",
+          "R8017",
+          "R8051",
+          "R80511"
+        ],
+        "active_target_codes": [
+          "R80201",
+          "R80231",
+          "N7001",
+          "R982",
+          "R8017",
+          "R8051",
+          "R80511"
+        ],
+        "zero_target_codes": [
+          "R80101",
+          "R8020",
+          "R8023",
+          "R80131",
+          "R8021",
+          "R8022",
+          "R8050",
+          "R937"
+        ],
+        "stores": [
+          {
+            "store": "6002 開發活動場",
+            "sales": 276740,
+            "net_orders": 36,
+            "aov": 7687,
+            "target_qty": 5,
+            "other_qty": 9,
+            "all_sculpt": 14
+          },
+          {
+            "store": "8001 高雄明誠",
+            "sales": 844679,
+            "net_orders": 75,
+            "aov": 11262,
+            "target_qty": 37,
+            "other_qty": 33,
+            "all_sculpt": 70
+          }
+        ]
       },
-      "target_items": []
+      "staff": [
+        {
+          "rank": 1,
+          "name": "黃思嫺",
+          "sales": 116987,
+          "net_orders": 5,
+          "aov": 23397,
+          "target_qty": 8,
+          "other_qty": 5,
+          "all_sculpt": 13,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 6,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 2,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 2,
+          "name": "王玉如活動",
+          "sales": 114198,
+          "net_orders": 8,
+          "aov": 14275,
+          "target_qty": 4,
+          "other_qty": 0,
+          "all_sculpt": 4,
+          "target_map": {
+            "R80201": 2,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 2
+          }
+        },
+        {
+          "rank": 3,
+          "name": "許婷茵活動",
+          "sales": 88730,
+          "net_orders": 7,
+          "aov": 12676,
+          "target_qty": 6,
+          "other_qty": 8,
+          "all_sculpt": 14,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 4,
+            "R80511": 2
+          }
+        },
+        {
+          "rank": 4,
+          "name": "蔡欣樺活動",
+          "sales": 87058,
+          "net_orders": 5,
+          "aov": 17412,
+          "target_qty": 3,
+          "other_qty": 3,
+          "all_sculpt": 6,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 3,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 5,
+          "name": "翁淑惠",
+          "sales": 84934,
+          "net_orders": 7,
+          "aov": 12133,
+          "target_qty": 2,
+          "other_qty": 1,
+          "all_sculpt": 3,
+          "target_map": {
+            "R80201": 2,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 6,
+          "name": "黃乙丹活動",
+          "sales": 57108,
+          "net_orders": 6,
+          "aov": 9518,
+          "target_qty": 9,
+          "other_qty": 0,
+          "all_sculpt": 9,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 9,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 7,
+          "name": "閻佳蓉",
+          "sales": 53996,
+          "net_orders": 4,
+          "aov": 13499,
+          "target_qty": 2,
+          "other_qty": 2,
+          "all_sculpt": 4,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 2,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 8,
+          "name": "林瑞芬活動",
+          "sales": 52984,
+          "net_orders": 6,
+          "aov": 8831,
+          "target_qty": 1,
+          "other_qty": 0,
+          "all_sculpt": 1,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 1,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 9,
+          "name": "劉淑萍活動",
+          "sales": 52665,
+          "net_orders": 9,
+          "aov": 5852,
+          "target_qty": 0,
+          "other_qty": 3,
+          "all_sculpt": 3,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 10,
+          "name": "許詩惠活動",
+          "sales": 50168,
+          "net_orders": 3,
+          "aov": 16723,
+          "target_qty": 3,
+          "other_qty": 0,
+          "all_sculpt": 3,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 3,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 11,
+          "name": "洪靖雯活動",
+          "sales": 46831,
+          "net_orders": 4,
+          "aov": 11708,
+          "target_qty": 0,
+          "other_qty": 5,
+          "all_sculpt": 5,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 12,
+          "name": "吳秉蒨活動",
+          "sales": 44403,
+          "net_orders": 4,
+          "aov": 11101,
+          "target_qty": 3,
+          "other_qty": 0,
+          "all_sculpt": 3,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 3,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 13,
+          "name": "許容嫥活動",
+          "sales": 40185,
+          "net_orders": 5,
+          "aov": 8037,
+          "target_qty": 0,
+          "other_qty": 1,
+          "all_sculpt": 1,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 14,
+          "name": "郭雯琪活動",
+          "sales": 38738,
+          "net_orders": 4,
+          "aov": 9685,
+          "target_qty": 0,
+          "other_qty": 4,
+          "all_sculpt": 4,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 15,
+          "name": "葉靜樺活動",
+          "sales": 36688,
+          "net_orders": 5,
+          "aov": 7338,
+          "target_qty": 0,
+          "other_qty": 4,
+          "all_sculpt": 4,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 16,
+          "name": "張瓊文活動",
+          "sales": 32938,
+          "net_orders": 4,
+          "aov": 8235,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 17,
+          "name": "林宥岑活動",
+          "sales": 32050,
+          "net_orders": 7,
+          "aov": 4579,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 18,
+          "name": "謝佳叡",
+          "sales": 31764,
+          "net_orders": 2,
+          "aov": 15882,
+          "target_qty": 1,
+          "other_qty": 5,
+          "all_sculpt": 6,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 1,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 19,
+          "name": "莊翊綺活動",
+          "sales": 30674,
+          "net_orders": 3,
+          "aov": 10225,
+          "target_qty": 0,
+          "other_qty": 1,
+          "all_sculpt": 1,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 20,
+          "name": "蘇鳳美",
+          "sales": 10655,
+          "net_orders": 9,
+          "aov": 1184,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 21,
+          "name": "林佳怡活動",
+          "sales": 10080,
+          "net_orders": 2,
+          "aov": 5040,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 22,
+          "name": "李孟蓁",
+          "sales": 7585,
+          "net_orders": 2,
+          "aov": 3793,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8017": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        }
+      ],
+      "target_skus": [
+        {
+          "code": "R80101",
+          "name": "（無銷售）",
+          "short_label": "R80101 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8020",
+          "name": "（無銷售）",
+          "short_label": "R8020 九分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R80201",
+          "name": "沁肌九分保健衣",
+          "short_label": "R80201 九分保健衣",
+          "qty": 4,
+          "amount": 43579,
+          "sellers": [
+            {
+              "staff": "王玉如活動",
+              "qty": 2
+            },
+            {
+              "staff": "翁淑惠",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R8023",
+          "name": "（無銷售）",
+          "short_label": "R8023 五分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R80231",
+          "name": "沁肌五分保健衣",
+          "short_label": "R80231 五分保健衣",
+          "qty": 6,
+          "amount": 50664,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 6
+            }
+          ]
+        },
+        {
+          "code": "R80131",
+          "name": "（無銷售）",
+          "short_label": "R80131 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "N7001",
+          "name": "連身束",
+          "short_label": "N7001 連身束",
+          "qty": 13,
+          "amount": 27372,
+          "sellers": [
+            {
+              "staff": "黃乙丹活動",
+              "qty": 9
+            },
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 3
+            },
+            {
+              "staff": "謝佳叡",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R982",
+          "name": "鑽石沁肌連身束",
+          "short_label": "R982 鑽石連身束",
+          "qty": 3,
+          "amount": 7452,
+          "sellers": [
+            {
+              "staff": "許詩惠活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "R8021",
+          "name": "（無銷售）",
+          "short_label": "R8021 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8022",
+          "name": "（無銷售）",
+          "short_label": "R8022 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8050",
+          "name": "（無銷售）",
+          "short_label": "R8050 冰肌長塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R937",
+          "name": "（無銷售）",
+          "short_label": "R937 美雕塑裙",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8017",
+          "name": "沁涼保健美體塑裙",
+          "short_label": "R8017 保健塑裙",
+          "qty": 3,
+          "amount": 5022,
+          "sellers": [
+            {
+              "staff": "吳秉蒨活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "R8051",
+          "name": "胸罩長束衣",
+          "short_label": "R8051 胸罩長束衣",
+          "qty": 9,
+          "amount": 53931,
+          "sellers": [
+            {
+              "staff": "許婷茵活動",
+              "qty": 4
+            },
+            {
+              "staff": "閻佳蓉",
+              "qty": 2
+            },
+            {
+              "staff": "黃思嫺",
+              "qty": 2
+            },
+            {
+              "staff": "林瑞芬活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R80511",
+          "name": "胸罩長束衣",
+          "short_label": "R80511 胸罩長束衣",
+          "qty": 4,
+          "amount": 24012,
+          "sellers": [
+            {
+              "staff": "王玉如活動",
+              "qty": 2
+            },
+            {
+              "staff": "許婷茵活動",
+              "qty": 2
+            }
+          ]
+        }
+      ],
+      "other_skus": [
+        {
+          "code": "R8015",
+          "name": "涼感機能短塑手臂",
+          "short_label": "R8015",
+          "qty": 16,
+          "amount": 41640,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 4
+            },
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 3
+            },
+            {
+              "staff": "洪靖雯活動",
+              "qty": 2
+            },
+            {
+              "staff": "閻佳蓉",
+              "qty": 2
+            },
+            {
+              "staff": "翁淑惠",
+              "qty": 1
+            },
+            {
+              "staff": "莊翊綺活動",
+              "qty": 1
+            },
+            {
+              "staff": "葉靜樺活動",
+              "qty": 1
+            },
+            {
+              "staff": "許容嫥活動",
+              "qty": 1
+            },
+            {
+              "staff": "郭雯琪活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8006",
+          "name": "冰肌纖腿套",
+          "short_label": "R8006",
+          "qty": 5,
+          "amount": 2070,
+          "sellers": [
+            {
+              "staff": "洪靖雯活動",
+              "qty": 3
+            },
+            {
+              "staff": "謝佳叡",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "2303",
+          "name": "束褲",
+          "short_label": "2303",
+          "qty": 3,
+          "amount": 254,
+          "sellers": [
+            {
+              "staff": "許婷茵活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "R8001",
+          "name": "經典冰肌短袖套",
+          "short_label": "R8001",
+          "qty": 3,
+          "amount": 1321,
+          "sellers": [
+            {
+              "staff": "郭雯琪活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "R8007",
+          "name": "涼感五分束褲",
+          "short_label": "R8007",
+          "qty": 3,
+          "amount": 2502,
+          "sellers": [
+            {
+              "staff": "葉靜樺活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "R8035",
+          "name": "機能三角高腰塑褲",
+          "short_label": "R8035",
+          "qty": 3,
+          "amount": 10011,
+          "sellers": [
+            {
+              "staff": "許婷茵活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "2302",
+          "name": "束褲",
+          "short_label": "2302",
+          "qty": 2,
+          "amount": 170,
+          "sellers": [
+            {
+              "staff": "許婷茵活動",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R8008",
+          "name": "涼感九分塑褲",
+          "short_label": "R8008",
+          "qty": 2,
+          "amount": 1848,
+          "sellers": [
+            {
+              "staff": "劉淑萍活動",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "2312",
+          "name": "蝴蝶袖",
+          "short_label": "2312",
+          "qty": 1,
+          "amount": 207,
+          "sellers": [
+            {
+              "staff": "謝佳叡",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "2313",
+          "name": "蝴蝶袖",
+          "short_label": "2313",
+          "qty": 1,
+          "amount": 294,
+          "sellers": [
+            {
+              "staff": "謝佳叡",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "938",
+          "name": "經典冰肌長塑衣",
+          "short_label": "938",
+          "qty": 1,
+          "amount": 474,
+          "sellers": [
+            {
+              "staff": "謝佳叡",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "9982",
+          "name": "束衣",
+          "short_label": "9982",
+          "qty": 1,
+          "amount": 177,
+          "sellers": [
+            {
+              "staff": "劉淑萍活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8026",
+          "name": "腰夾",
+          "short_label": "R8026",
+          "qty": 1,
+          "amount": 4197,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "12/12 (六)業績彙總：6002 開發活動場 276,740 元 ＋ 8001 高雄明誠 844,679 元 ＝ 合計 1,121,419 元（共 1,038 筆明細）。",
+        "即時增量更新：已讀取 櫃別交易明細表1.xlsx，僅併入主檔未重複之新單共 0 單（0 筆明細）。",
+        "款號精準比對：取 13 碼商品代號第 3–8 碼去除前導 0 比對，避免 R8020/R80201、R8023/R80231、R8051/R80511 重複計數。",
+        "有效單數（淨）＝ 正單 － 退單，排除 5 筆 0 元單（贈品補領、同價換貨、補銷備品）。"
+      ]
     },
-    {
-      "rank": 22,
-      "name": "蘇鳳美",
-      "sales": 43022,
-      "net_orders": 26,
-      "pos_orders": 26,
-      "neg_orders": 0,
-      "zero_orders": 2,
-      "aov": 1655,
-      "target_qty": 0,
-      "other_qty": 0,
-      "all_sculpt": 0,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 0,
-        "N7001": 0,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 0,
-        "R80511": 0
+    "115/12/13": {
+      "label": "12/13 (日)",
+      "record_count": 1173,
+      "summary": {
+        "total_sales": 1104489,
+        "target_goal": 1080000,
+        "achievement_pct": 102.3,
+        "target_gap": 24489,
+        "staff_order_sum": 121,
+        "staff_aov": 9128,
+        "unique_orders": 118,
+        "unique_aov": 9360,
+        "target_qty": 36,
+        "target_amount": 166389,
+        "other_qty": 60,
+        "other_amount": 80249,
+        "all_sculpt": 96,
+        "staff_count": 22,
+        "target_codes": [
+          "R80101",
+          "R8020",
+          "R80201",
+          "R8023",
+          "R80231",
+          "R80131",
+          "N7001",
+          "R982",
+          "R8021",
+          "R8022",
+          "R8050",
+          "R937",
+          "R8017",
+          "R8051",
+          "R80511"
+        ],
+        "active_target_codes": [
+          "R80201",
+          "R80231",
+          "N7001",
+          "R982",
+          "R8051",
+          "R80511"
+        ],
+        "zero_target_codes": [
+          "R80101",
+          "R8020",
+          "R8023",
+          "R80131",
+          "R8021",
+          "R8022",
+          "R8050",
+          "R937",
+          "R8017"
+        ],
+        "stores": [
+          {
+            "store": "6002 開發活動場",
+            "sales": 321734,
+            "net_orders": 38,
+            "aov": 8467,
+            "target_qty": 8,
+            "other_qty": 10,
+            "all_sculpt": 18
+          },
+          {
+            "store": "8001 高雄明誠",
+            "sales": 782755,
+            "net_orders": 80,
+            "aov": 9784,
+            "target_qty": 28,
+            "other_qty": 50,
+            "all_sculpt": 78
+          }
+        ]
       },
-      "target_items": []
+      "staff": [
+        {
+          "rank": 1,
+          "name": "王玉如活動",
+          "sales": 98934,
+          "net_orders": 10,
+          "aov": 9893,
+          "target_qty": 6,
+          "other_qty": 3,
+          "all_sculpt": 9,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 3,
+            "R8051": 0,
+            "R80511": 3
+          }
+        },
+        {
+          "rank": 2,
+          "name": "蔡欣樺活動",
+          "sales": 84764,
+          "net_orders": 8,
+          "aov": 10596,
+          "target_qty": 2,
+          "other_qty": 3,
+          "all_sculpt": 5,
+          "target_map": {
+            "R80201": 2,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 3,
+          "name": "吳秉蒨活動",
+          "sales": 77530,
+          "net_orders": 7,
+          "aov": 11076,
+          "target_qty": 4,
+          "other_qty": 0,
+          "all_sculpt": 4,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 3,
+            "R982": 0,
+            "R8051": 1,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 4,
+          "name": "黃思嫺",
+          "sales": 75695,
+          "net_orders": 7,
+          "aov": 10814,
+          "target_qty": 4,
+          "other_qty": 0,
+          "all_sculpt": 4,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 2,
+            "N7001": 0,
+            "R982": 0,
+            "R8051": 2,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 5,
+          "name": "黃乙丹活動",
+          "sales": 68774,
+          "net_orders": 6,
+          "aov": 11462,
+          "target_qty": 3,
+          "other_qty": 0,
+          "all_sculpt": 3,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 3,
+            "R982": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 6,
+          "name": "張瓊文活動",
+          "sales": 66051,
+          "net_orders": 6,
+          "aov": 11009,
+          "target_qty": 0,
+          "other_qty": 10,
+          "all_sculpt": 10,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 7,
+          "name": "許詩惠活動",
+          "sales": 62468,
+          "net_orders": 7,
+          "aov": 8924,
+          "target_qty": 0,
+          "other_qty": 3,
+          "all_sculpt": 3,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 8,
+          "name": "翁淑惠",
+          "sales": 62411,
+          "net_orders": 7,
+          "aov": 8916,
+          "target_qty": 2,
+          "other_qty": 4,
+          "all_sculpt": 6,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 2,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 9,
+          "name": "郭雯琪活動",
+          "sales": 61070,
+          "net_orders": 6,
+          "aov": 10178,
+          "target_qty": 3,
+          "other_qty": 1,
+          "all_sculpt": 4,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8051": 2,
+            "R80511": 1
+          }
+        },
+        {
+          "rank": 10,
+          "name": "林宥岑活動",
+          "sales": 59201,
+          "net_orders": 7,
+          "aov": 8457,
+          "target_qty": 1,
+          "other_qty": 2,
+          "all_sculpt": 3,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 1,
+            "N7001": 0,
+            "R982": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 11,
+          "name": "葉靜樺活動",
+          "sales": 57553,
+          "net_orders": 8,
+          "aov": 7194,
+          "target_qty": 6,
+          "other_qty": 7,
+          "all_sculpt": 13,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 6,
+            "R982": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 12,
+          "name": "林瑞芬活動",
+          "sales": 57402,
+          "net_orders": 6,
+          "aov": 9567,
+          "target_qty": 1,
+          "other_qty": 1,
+          "all_sculpt": 2,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 1,
+            "N7001": 0,
+            "R982": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 13,
+          "name": "劉淑萍活動",
+          "sales": 54131,
+          "net_orders": 7,
+          "aov": 7733,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 14,
+          "name": "許容嫥活動",
+          "sales": 51770,
+          "net_orders": 6,
+          "aov": 8628,
+          "target_qty": 3,
+          "other_qty": 0,
+          "all_sculpt": 3,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 1,
+            "R982": 0,
+            "R8051": 2,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 15,
+          "name": "許婷茵活動",
+          "sales": 43576,
+          "net_orders": 3,
+          "aov": 14525,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 16,
+          "name": "謝佳叡",
+          "sales": 33649,
+          "net_orders": 3,
+          "aov": 11216,
+          "target_qty": 1,
+          "other_qty": 5,
+          "all_sculpt": 6,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 1,
+            "R982": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 17,
+          "name": "莊翊綺活動",
+          "sales": 29060,
+          "net_orders": 1,
+          "aov": 29060,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 18,
+          "name": "林佳怡活動",
+          "sales": 26460,
+          "net_orders": 4,
+          "aov": 6615,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 19,
+          "name": "閻佳蓉",
+          "sales": 22745,
+          "net_orders": 4,
+          "aov": 5686,
+          "target_qty": 0,
+          "other_qty": 21,
+          "all_sculpt": 21,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 20,
+          "name": "蘇鳳美",
+          "sales": 8965,
+          "net_orders": 7,
+          "aov": 1281,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 21,
+          "name": "李孟蓁",
+          "sales": 2280,
+          "net_orders": 1,
+          "aov": 2280,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        },
+        {
+          "rank": 22,
+          "name": "林俊廷",
+          "sales": 0,
+          "net_orders": 0,
+          "aov": 0,
+          "target_qty": 0,
+          "other_qty": 0,
+          "all_sculpt": 0,
+          "target_map": {
+            "R80201": 0,
+            "R80231": 0,
+            "N7001": 0,
+            "R982": 0,
+            "R8051": 0,
+            "R80511": 0
+          }
+        }
+      ],
+      "target_skus": [
+        {
+          "code": "R80101",
+          "name": "（無銷售）",
+          "short_label": "R80101 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8020",
+          "name": "（無銷售）",
+          "short_label": "R8020 九分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R80201",
+          "name": "沁肌九分保健衣",
+          "short_label": "R80201 九分保健衣",
+          "qty": 2,
+          "amount": 21888,
+          "sellers": [
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R8023",
+          "name": "（無銷售）",
+          "short_label": "R8023 五分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R80231",
+          "name": "沁肌五分保健衣",
+          "short_label": "R80231 五分保健衣",
+          "qty": 4,
+          "amount": 34742,
+          "sellers": [
+            {
+              "staff": "黃思嫺",
+              "qty": 2
+            },
+            {
+              "staff": "林宥岑活動",
+              "qty": 1
+            },
+            {
+              "staff": "林瑞芬活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R80131",
+          "name": "（無銷售）",
+          "short_label": "R80131 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "N7001",
+          "name": "連身束",
+          "short_label": "N7001 連身束",
+          "qty": 14,
+          "amount": 31140,
+          "sellers": [
+            {
+              "staff": "葉靜樺活動",
+              "qty": 6
+            },
+            {
+              "staff": "吳秉蒨活動",
+              "qty": 3
+            },
+            {
+              "staff": "黃乙丹活動",
+              "qty": 3
+            },
+            {
+              "staff": "許容嫥活動",
+              "qty": 1
+            },
+            {
+              "staff": "謝佳叡",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R982",
+          "name": "鑽石沁肌連身束",
+          "short_label": "R982 鑽石連身束",
+          "qty": 5,
+          "amount": 12180,
+          "sellers": [
+            {
+              "staff": "王玉如活動",
+              "qty": 3
+            },
+            {
+              "staff": "翁淑惠",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R8021",
+          "name": "（無銷售）",
+          "short_label": "R8021 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8022",
+          "name": "（無銷售）",
+          "short_label": "R8022 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8050",
+          "name": "（無銷售）",
+          "short_label": "R8050 冰肌長塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R937",
+          "name": "（無銷售）",
+          "short_label": "R937 美雕塑裙",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8017",
+          "name": "（無銷售）",
+          "short_label": "R8017 保健塑裙",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8051",
+          "name": "胸罩長束衣",
+          "short_label": "R8051 胸罩長束衣",
+          "qty": 7,
+          "amount": 42121,
+          "sellers": [
+            {
+              "staff": "許容嫥活動",
+              "qty": 2
+            },
+            {
+              "staff": "郭雯琪活動",
+              "qty": 2
+            },
+            {
+              "staff": "黃思嫺",
+              "qty": 2
+            },
+            {
+              "staff": "吳秉蒨活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R80511",
+          "name": "胸罩長束衣",
+          "short_label": "R80511 胸罩長束衣",
+          "qty": 4,
+          "amount": 24318,
+          "sellers": [
+            {
+              "staff": "王玉如活動",
+              "qty": 3
+            },
+            {
+              "staff": "郭雯琪活動",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "other_skus": [
+        {
+          "code": "2302",
+          "name": "束褲",
+          "short_label": "2302",
+          "qty": 19,
+          "amount": 1729,
+          "sellers": [
+            {
+              "staff": "閻佳蓉",
+              "qty": 19
+            }
+          ]
+        },
+        {
+          "code": "R8015",
+          "name": "涼感機能短塑手臂",
+          "short_label": "R8015",
+          "qty": 16,
+          "amount": 42911,
+          "sellers": [
+            {
+              "staff": "葉靜樺活動",
+              "qty": 4
+            },
+            {
+              "staff": "王玉如活動",
+              "qty": 3
+            },
+            {
+              "staff": "蔡欣樺活動",
+              "qty": 3
+            },
+            {
+              "staff": "林宥岑活動",
+              "qty": 2
+            },
+            {
+              "staff": "張瓊文活動",
+              "qty": 1
+            },
+            {
+              "staff": "翁淑惠",
+              "qty": 1
+            },
+            {
+              "staff": "許詩惠活動",
+              "qty": 1
+            },
+            {
+              "staff": "閻佳蓉",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8026",
+          "name": "腰夾",
+          "short_label": "R8026",
+          "qty": 5,
+          "amount": 21166,
+          "sellers": [
+            {
+              "staff": "翁淑惠",
+              "qty": 2
+            },
+            {
+              "staff": "林瑞芬活動",
+              "qty": 1
+            },
+            {
+              "staff": "許詩惠活動",
+              "qty": 1
+            },
+            {
+              "staff": "郭雯琪活動",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "2312",
+          "name": "蝴蝶袖",
+          "short_label": "2312",
+          "qty": 3,
+          "amount": 621,
+          "sellers": [
+            {
+              "staff": "張瓊文活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "910",
+          "name": "連身束",
+          "short_label": "910",
+          "qty": 3,
+          "amount": 621,
+          "sellers": [
+            {
+              "staff": "張瓊文活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "R8008",
+          "name": "涼感九分塑褲",
+          "short_label": "R8008",
+          "qty": 3,
+          "amount": 2772,
+          "sellers": [
+            {
+              "staff": "張瓊文活動",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "code": "R8002",
+          "name": "經典冰肌長袖套",
+          "short_label": "R8002",
+          "qty": 2,
+          "amount": 1188,
+          "sellers": [
+            {
+              "staff": "謝佳叡",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R8006",
+          "name": "冰肌纖腿套",
+          "short_label": "R8006",
+          "qty": 2,
+          "amount": 828,
+          "sellers": [
+            {
+              "staff": "翁淑惠",
+              "qty": 1
+            },
+            {
+              "staff": "謝佳叡",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8007",
+          "name": "涼感五分束褲",
+          "short_label": "R8007",
+          "qty": 2,
+          "amount": 1668,
+          "sellers": [
+            {
+              "staff": "葉靜樺活動",
+              "qty": 2
+            }
+          ]
+        },
+        {
+          "code": "R8012",
+          "name": "涼感短手臂保健衣",
+          "short_label": "R8012",
+          "qty": 2,
+          "amount": 1278,
+          "sellers": [
+            {
+              "staff": "葉靜樺活動",
+              "qty": 1
+            },
+            {
+              "staff": "謝佳叡",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "938",
+          "name": "經典冰肌長塑衣",
+          "short_label": "938",
+          "qty": 1,
+          "amount": 1359,
+          "sellers": [
+            {
+              "staff": "閻佳蓉",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8001",
+          "name": "經典冰肌短袖套",
+          "short_label": "R8001",
+          "qty": 1,
+          "amount": 392,
+          "sellers": [
+            {
+              "staff": "謝佳叡",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "code": "R8038",
+          "name": "涼感九分塑褲",
+          "short_label": "R8038",
+          "qty": 1,
+          "amount": 3716,
+          "sellers": [
+            {
+              "staff": "許詩惠活動",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "12/13 (日)業績彙總：6002 開發活動場 321,734 元 ＋ 8001 高雄明誠 782,755 元 ＝ 合計 1,104,489 元（共 1,173 筆明細）。",
+        "即時增量更新：已讀取 櫃別交易明細表1.xlsx，僅併入主檔未重複之新單共 0 單（0 筆明細）。",
+        "款號精準比對：取 13 碼商品代號第 3–8 碼去除前導 0 比對，避免 R8020/R80201、R8023/R80231、R8051/R80511 重複計數。",
+        "多人共單（3 筆）：業績依明細歸屬各人，「實單合計」列已扣除共單重複。",
+        "有效單數（淨）＝ 正單 － 退單，排除 6 筆 0 元單（贈品補領、同價換貨、補銷備品）。"
+      ]
     },
-    {
-      "rank": 23,
-      "name": "許文珊",
-      "sales": 1718,
-      "net_orders": 3,
-      "pos_orders": 3,
-      "neg_orders": 0,
-      "zero_orders": 0,
-      "aov": 573,
-      "target_qty": 0,
-      "other_qty": 0,
-      "all_sculpt": 0,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 0,
-        "N7001": 0,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 0,
-        "R80511": 0
+    "115/12/14": {
+      "label": "12/14 (一)",
+      "record_count": 0,
+      "summary": {
+        "total_sales": 0,
+        "target_goal": 980000,
+        "achievement_pct": 0.0,
+        "target_gap": -980000,
+        "staff_order_sum": 0,
+        "staff_aov": 0,
+        "unique_orders": 0,
+        "unique_aov": 0,
+        "target_qty": 0,
+        "target_amount": 0,
+        "other_qty": 0,
+        "other_amount": 0,
+        "all_sculpt": 0,
+        "staff_count": 0,
+        "target_codes": [
+          "R80101",
+          "R8020",
+          "R80201",
+          "R8023",
+          "R80231",
+          "R80131",
+          "N7001",
+          "R982",
+          "R8021",
+          "R8022",
+          "R8050",
+          "R937",
+          "R8017",
+          "R8051",
+          "R80511"
+        ],
+        "active_target_codes": [],
+        "zero_target_codes": [
+          "R80101",
+          "R8020",
+          "R80201",
+          "R8023",
+          "R80231",
+          "R80131",
+          "N7001",
+          "R982",
+          "R8021",
+          "R8022",
+          "R8050",
+          "R937",
+          "R8017",
+          "R8051",
+          "R80511"
+        ],
+        "stores": [
+          {
+            "store": "6002 開發活動場",
+            "sales": 0,
+            "net_orders": 0,
+            "aov": 0,
+            "target_qty": 0,
+            "other_qty": 0,
+            "all_sculpt": 0
+          },
+          {
+            "store": "8001 高雄明誠",
+            "sales": 0,
+            "net_orders": 0,
+            "aov": 0,
+            "target_qty": 0,
+            "other_qty": 0,
+            "all_sculpt": 0
+          }
+        ]
       },
-      "target_items": []
-    },
-    {
-      "rank": 24,
-      "name": "楊秀梅",
-      "sales": 693,
-      "net_orders": 1,
-      "pos_orders": 1,
-      "neg_orders": 0,
-      "zero_orders": 0,
-      "aov": 693,
-      "target_qty": 0,
-      "other_qty": 0,
-      "all_sculpt": 0,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 0,
-        "N7001": 0,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 0,
-        "R80511": 0
-      },
-      "target_items": []
-    },
-    {
-      "rank": 25,
-      "name": "林俊廷",
-      "sales": 198,
-      "net_orders": 1,
-      "pos_orders": 1,
-      "neg_orders": 0,
-      "zero_orders": 2,
-      "aov": 198,
-      "target_qty": 0,
-      "other_qty": 0,
-      "all_sculpt": 0,
-      "target_map": {
-        "R80201": 0,
-        "R80231": 0,
-        "N7001": 0,
-        "R982": 0,
-        "R8050": 0,
-        "R937": 0,
-        "R8017": 0,
-        "R8051": 0,
-        "R80511": 0
-      },
-      "target_items": []
+      "staff": [],
+      "target_skus": [
+        {
+          "code": "R80101",
+          "name": "（無銷售）",
+          "short_label": "R80101 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8020",
+          "name": "（無銷售）",
+          "short_label": "R8020 九分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R80201",
+          "name": "（無銷售）",
+          "short_label": "R80201 九分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8023",
+          "name": "（無銷售）",
+          "short_label": "R8023 五分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R80231",
+          "name": "（無銷售）",
+          "short_label": "R80231 五分保健衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R80131",
+          "name": "（無銷售）",
+          "short_label": "R80131 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "N7001",
+          "name": "（無銷售）",
+          "short_label": "N7001 連身束",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R982",
+          "name": "（無銷售）",
+          "short_label": "R982 鑽石連身束",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8021",
+          "name": "（無銷售）",
+          "short_label": "R8021 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8022",
+          "name": "（無銷售）",
+          "short_label": "R8022 雕塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8050",
+          "name": "（無銷售）",
+          "short_label": "R8050 冰肌長塑衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R937",
+          "name": "（無銷售）",
+          "short_label": "R937 美雕塑裙",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8017",
+          "name": "（無銷售）",
+          "short_label": "R8017 保健塑裙",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R8051",
+          "name": "（無銷售）",
+          "short_label": "R8051 胸罩長束衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        },
+        {
+          "code": "R80511",
+          "name": "（無銷售）",
+          "short_label": "R80511 胸罩長束衣",
+          "qty": 0,
+          "amount": 0,
+          "sellers": []
+        }
+      ],
+      "other_skus": [],
+      "notes": [
+        "12/14 (一)業績彙總：尚無交易 ＝ 合計 0 元（共 0 筆明細）。",
+        "即時增量更新：已讀取 櫃別交易明細表1.xlsx，僅併入主檔未重複之新單共 0 單（0 筆明細）。",
+        "款號精準比對：取 13 碼商品代號第 3–8 碼去除前導 0 比對，避免 R8020/R80201、R8023/R80231、R8051/R80511 重複計數。",
+        "有效單數（淨）＝ 正單 － 退單，排除 0 筆 0 元單（贈品補領、同價換貨、補銷備品）。"
+      ]
     }
-  ],
-  "target_skus": [
-    {
-      "code": "R80101",
-      "name": "（當日無銷售）",
-      "short_label": "R80101 雕塑衣",
-      "qty": 0,
-      "amount": 0,
-      "sellers": []
-    },
-    {
-      "code": "R8020",
-      "name": "（當日無銷售）",
-      "short_label": "R8020 九分保健衣",
-      "qty": 0,
-      "amount": 0,
-      "sellers": []
-    },
-    {
-      "code": "R80201",
-      "name": "沁肌九分保健衣",
-      "short_label": "R80201 九分保健衣",
-      "qty": 17,
-      "amount": 188421,
-      "sellers": [
-        {
-          "staff": "蔡欣樺活動",
-          "qty": 4
-        },
-        {
-          "staff": "黃思嫺",
-          "qty": 4
-        },
-        {
-          "staff": "翁淑惠",
-          "qty": 3
-        },
-        {
-          "staff": "張瓊文活動",
-          "qty": 2
-        },
-        {
-          "staff": "王玉如活動",
-          "qty": 2
-        },
-        {
-          "staff": "許婷茵活動",
-          "qty": 2
-        }
-      ]
-    },
-    {
-      "code": "R8023",
-      "name": "（當日無銷售）",
-      "short_label": "R8023 五分保健衣",
-      "qty": 0,
-      "amount": 0,
-      "sellers": []
-    },
-    {
-      "code": "R80231",
-      "name": "沁肌五分保健衣",
-      "short_label": "R80231 五分保健衣",
-      "qty": 33,
-      "amount": 280927,
-      "sellers": [
-        {
-          "staff": "黃思嫺",
-          "qty": 14
-        },
-        {
-          "staff": "王玉如活動",
-          "qty": 6
-        },
-        {
-          "staff": "張瓊文活動",
-          "qty": 5
-        },
-        {
-          "staff": "許詩惠活動",
-          "qty": 2
-        },
-        {
-          "staff": "郭雯琪活動",
-          "qty": 2
-        },
-        {
-          "staff": "林宥岑活動",
-          "qty": 1
-        },
-        {
-          "staff": "林瑞芬活動",
-          "qty": 1
-        },
-        {
-          "staff": "葉靜樺活動",
-          "qty": 1
-        },
-        {
-          "staff": "蔡欣樺活動",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "R80131",
-      "name": "（當日無銷售）",
-      "short_label": "R80131 雕塑衣",
-      "qty": 0,
-      "amount": 0,
-      "sellers": []
-    },
-    {
-      "code": "N7001",
-      "name": "連身束",
-      "short_label": "N7001 連身束",
-      "qty": 54,
-      "amount": 115182,
-      "sellers": [
-        {
-          "staff": "黃乙丹活動",
-          "qty": 18
-        },
-        {
-          "staff": "葉靜樺活動",
-          "qty": 9
-        },
-        {
-          "staff": "吳秉蒨活動",
-          "qty": 7
-        },
-        {
-          "staff": "蔡欣樺活動",
-          "qty": 6
-        },
-        {
-          "staff": "黃思嫺",
-          "qty": 6
-        },
-        {
-          "staff": "許詩惠活動",
-          "qty": 3
-        },
-        {
-          "staff": "許婷茵活動",
-          "qty": 2
-        },
-        {
-          "staff": "謝佳叡",
-          "qty": 2
-        },
-        {
-          "staff": "許容嫥活動",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "R982",
-      "name": "鑽石沁肌連身束",
-      "short_label": "R982 鑽石連身束",
-      "qty": 13,
-      "amount": 32835,
-      "sellers": [
-        {
-          "staff": "許詩惠活動",
-          "qty": 6
-        },
-        {
-          "staff": "王玉如活動",
-          "qty": 3
-        },
-        {
-          "staff": "翁淑惠",
-          "qty": 2
-        },
-        {
-          "staff": "許婷茵活動",
-          "qty": 1
-        },
-        {
-          "staff": "閻佳蓉",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "R8021",
-      "name": "（當日無銷售）",
-      "short_label": "R8021 雕塑衣",
-      "qty": 0,
-      "amount": 0,
-      "sellers": []
-    },
-    {
-      "code": "R8022",
-      "name": "（當日無銷售）",
-      "short_label": "R8022 雕塑衣",
-      "qty": 0,
-      "amount": 0,
-      "sellers": []
-    },
-    {
-      "code": "R8050",
-      "name": "經典冰肌長塑衣",
-      "short_label": "R8050 胸罩長束衣",
-      "qty": 3,
-      "amount": 12613,
-      "sellers": [
-        {
-          "staff": "許容嫥活動",
-          "qty": 3
-        }
-      ]
-    },
-    {
-      "code": "R937",
-      "name": "涼感美雕塑裙",
-      "short_label": "R937 長塑衣",
-      "qty": 4,
-      "amount": 5676,
-      "sellers": [
-        {
-          "staff": "張瓊文活動",
-          "qty": 3
-        },
-        {
-          "staff": "吳秉蒨活動",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "R8017",
-      "name": "沁涼保健美體塑裙",
-      "short_label": "R8017 雕塑衣",
-      "qty": 5,
-      "amount": 8010,
-      "sellers": [
-        {
-          "staff": "吳秉蒨活動",
-          "qty": 3
-        },
-        {
-          "staff": "許詩惠活動",
-          "qty": 2
-        }
-      ]
-    },
-    {
-      "code": "R8051",
-      "name": "胸罩長束衣",
-      "short_label": "R8051 胸罩長束衣",
-      "qty": 30,
-      "amount": 181942,
-      "sellers": [
-        {
-          "staff": "黃思嫺",
-          "qty": 7
-        },
-        {
-          "staff": "許婷茵活動",
-          "qty": 4
-        },
-        {
-          "staff": "閻佳蓉",
-          "qty": 4
-        },
-        {
-          "staff": "黃乙丹活動",
-          "qty": 3
-        },
-        {
-          "staff": "林瑞芬活動",
-          "qty": 2
-        },
-        {
-          "staff": "蔡欣樺活動",
-          "qty": 2
-        },
-        {
-          "staff": "許容嫥活動",
-          "qty": 2
-        },
-        {
-          "staff": "郭雯琪活動",
-          "qty": 2
-        },
-        {
-          "staff": "劉淑萍活動",
-          "qty": 1
-        },
-        {
-          "staff": "吳秉蒨活動",
-          "qty": 1
-        },
-        {
-          "staff": "張瓊文活動",
-          "qty": 1
-        },
-        {
-          "staff": "許詩惠活動",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "R80511",
-      "name": "胸罩長束衣",
-      "short_label": "R80511 胸罩長束衣",
-      "qty": 15,
-      "amount": 90493,
-      "sellers": [
-        {
-          "staff": "王玉如活動",
-          "qty": 8
-        },
-        {
-          "staff": "蔡欣樺活動",
-          "qty": 2
-        },
-        {
-          "staff": "許婷茵活動",
-          "qty": 2
-        },
-        {
-          "staff": "郭雯琪活動",
-          "qty": 2
-        },
-        {
-          "staff": "林瑞芬活動",
-          "qty": 1
-        }
-      ]
-    }
-  ],
-  "other_skus": [
-    {
-      "code": "R8015",
-      "name": "涼感機能短塑手臂",
-      "short_label": "R8015",
-      "qty": 59,
-      "amount": 154750,
-      "sellers": [
-        {
-          "staff": "黃思嫺",
-          "qty": 10
-        },
-        {
-          "staff": "閻佳蓉",
-          "qty": 7
-        },
-        {
-          "staff": "蔡欣樺活動",
-          "qty": 6
-        },
-        {
-          "staff": "翁淑惠",
-          "qty": 5
-        },
-        {
-          "staff": "葉靜樺活動",
-          "qty": 5
-        },
-        {
-          "staff": "許婷茵活動",
-          "qty": 5
-        },
-        {
-          "staff": "張瓊文活動",
-          "qty": 4
-        },
-        {
-          "staff": "王玉如活動",
-          "qty": 3
-        },
-        {
-          "staff": "郭雯琪活動",
-          "qty": 3
-        },
-        {
-          "staff": "林宥岑活動",
-          "qty": 2
-        },
-        {
-          "staff": "洪靖雯活動",
-          "qty": 2
-        },
-        {
-          "staff": "許容嫥活動",
-          "qty": 2
-        },
-        {
-          "staff": "劉淑萍活動",
-          "qty": 1
-        },
-        {
-          "staff": "林瑞芬活動",
-          "qty": 1
-        },
-        {
-          "staff": "莊翊綺活動",
-          "qty": 1
-        },
-        {
-          "staff": "許詩惠活動",
-          "qty": 1
-        },
-        {
-          "staff": "黃乙丹活動",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "2302",
-      "name": "束褲",
-      "short_label": "2302",
-      "qty": 21,
-      "amount": 1899,
-      "sellers": [
-        {
-          "staff": "閻佳蓉",
-          "qty": 19
-        },
-        {
-          "staff": "許婷茵活動",
-          "qty": 2
-        }
-      ]
-    },
-    {
-      "code": "R8026",
-      "name": "腰夾",
-      "short_label": "R8026",
-      "qty": 13,
-      "amount": 55433,
-      "sellers": [
-        {
-          "staff": "黃思嫺",
-          "qty": 5
-        },
-        {
-          "staff": "翁淑惠",
-          "qty": 2
-        },
-        {
-          "staff": "劉淑萍活動",
-          "qty": 1
-        },
-        {
-          "staff": "李孟蓁",
-          "qty": 1
-        },
-        {
-          "staff": "林瑞芬活動",
-          "qty": 1
-        },
-        {
-          "staff": "蔡欣樺活動",
-          "qty": 1
-        },
-        {
-          "staff": "許詩惠活動",
-          "qty": 1
-        },
-        {
-          "staff": "郭雯琪活動",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "R8008",
-      "name": "涼感九分塑褲",
-      "short_label": "R8008",
-      "qty": 11,
-      "amount": 10780,
-      "sellers": [
-        {
-          "staff": "劉淑萍活動",
-          "qty": 4
-        },
-        {
-          "staff": "吳秉蒨活動",
-          "qty": 3
-        },
-        {
-          "staff": "張瓊文活動",
-          "qty": 3
-        },
-        {
-          "staff": "葉靜樺活動",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "R8006",
-      "name": "冰肌纖腿套",
-      "short_label": "R8006",
-      "qty": 9,
-      "amount": 3972,
-      "sellers": [
-        {
-          "staff": "洪靖雯活動",
-          "qty": 3
-        },
-        {
-          "staff": "謝佳叡",
-          "qty": 3
-        },
-        {
-          "staff": "吳秉蒨活動",
-          "qty": 1
-        },
-        {
-          "staff": "翁淑惠",
-          "qty": 1
-        },
-        {
-          "staff": "許詩惠活動",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "2312",
-      "name": "蝴蝶袖",
-      "short_label": "2312",
-      "qty": 8,
-      "amount": 1932,
-      "sellers": [
-        {
-          "staff": "蔡欣樺活動",
-          "qty": 4
-        },
-        {
-          "staff": "張瓊文活動",
-          "qty": 3
-        },
-        {
-          "staff": "謝佳叡",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "R8001",
-      "name": "經典冰肌短袖套",
-      "short_label": "R8001",
-      "qty": 8,
-      "amount": 3369,
-      "sellers": [
-        {
-          "staff": "劉淑萍活動",
-          "qty": 3
-        },
-        {
-          "staff": "郭雯琪活動",
-          "qty": 3
-        },
-        {
-          "staff": "蔡欣樺活動",
-          "qty": 1
-        },
-        {
-          "staff": "謝佳叡",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "9982",
-      "name": "束衣",
-      "short_label": "9982",
-      "qty": 6,
-      "amount": 1180,
-      "sellers": [
-        {
-          "staff": "劉淑萍活動",
-          "qty": 3
-        },
-        {
-          "staff": "林瑞芬活動",
-          "qty": 3
-        }
-      ]
-    },
-    {
-      "code": "R8007",
-      "name": "涼感五分束褲",
-      "short_label": "R8007",
-      "qty": 5,
-      "amount": 4170,
-      "sellers": [
-        {
-          "staff": "葉靜樺活動",
-          "qty": 5
-        }
-      ]
-    },
-    {
-      "code": "R8035",
-      "name": "機能三角高腰塑褲",
-      "short_label": "R8035",
-      "qty": 5,
-      "amount": 16685,
-      "sellers": [
-        {
-          "staff": "許婷茵活動",
-          "qty": 3
-        },
-        {
-          "staff": "王玉如活動",
-          "qty": 2
-        }
-      ]
-    },
-    {
-      "code": "R8002",
-      "name": "經典冰肌長袖套",
-      "short_label": "R8002",
-      "qty": 4,
-      "amount": 2692,
-      "sellers": [
-        {
-          "staff": "謝佳叡",
-          "qty": 2
-        },
-        {
-          "staff": "吳秉蒨活動",
-          "qty": 1
-        },
-        {
-          "staff": "閻佳蓉",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "2303",
-      "name": "束褲",
-      "short_label": "2303",
-      "qty": 3,
-      "amount": 254,
-      "sellers": [
-        {
-          "staff": "許婷茵活動",
-          "qty": 3
-        }
-      ]
-    },
-    {
-      "code": "3068",
-      "name": "連身束",
-      "short_label": "3068",
-      "qty": 3,
-      "amount": 946,
-      "sellers": [
-        {
-          "staff": "林瑞芬活動",
-          "qty": 2
-        },
-        {
-          "staff": "許婷茵活動",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "910",
-      "name": "連身束",
-      "short_label": "910",
-      "qty": 3,
-      "amount": 621,
-      "sellers": [
-        {
-          "staff": "張瓊文活動",
-          "qty": 3
-        }
-      ]
-    },
-    {
-      "code": "938",
-      "name": "經典冰肌長塑衣",
-      "short_label": "938",
-      "qty": 3,
-      "amount": 3192,
-      "sellers": [
-        {
-          "staff": "閻佳蓉",
-          "qty": 2
-        },
-        {
-          "staff": "謝佳叡",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "R8037",
-      "name": "高腰五分塑褲",
-      "short_label": "R8037",
-      "qty": 3,
-      "amount": 17906,
-      "sellers": [
-        {
-          "staff": "黃思嫺",
-          "qty": 2
-        },
-        {
-          "staff": "黃乙丹活動",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "R8038",
-      "name": "涼感九分塑褲",
-      "short_label": "R8038",
-      "qty": 3,
-      "amount": 11082,
-      "sellers": [
-        {
-          "staff": "許詩惠活動",
-          "qty": 2
-        },
-        {
-          "staff": "黃思嫺",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "R8003",
-      "name": "短袖塑衣",
-      "short_label": "R8003",
-      "qty": 2,
-      "amount": 1848,
-      "sellers": [
-        {
-          "staff": "林瑞芬活動",
-          "qty": 1
-        },
-        {
-          "staff": "許婷茵活動",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "R8012",
-      "name": "涼感短手臂保健衣",
-      "short_label": "R8012",
-      "qty": 2,
-      "amount": 1278,
-      "sellers": [
-        {
-          "staff": "葉靜樺活動",
-          "qty": 1
-        },
-        {
-          "staff": "謝佳叡",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "2313",
-      "name": "蝴蝶袖",
-      "short_label": "2313",
-      "qty": 1,
-      "amount": 294,
-      "sellers": [
-        {
-          "staff": "謝佳叡",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "927",
-      "name": "束衣",
-      "short_label": "927",
-      "qty": 1,
-      "amount": 353,
-      "sellers": [
-        {
-          "staff": "許婷茵活動",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "G8008",
-      "name": "涼感九分塑褲",
-      "short_label": "G8008",
-      "qty": 1,
-      "amount": 924,
-      "sellers": [
-        {
-          "staff": "劉淑萍活動",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "code": "R8027",
-      "name": "保健骨盆帶",
-      "short_label": "R8027",
-      "qty": 1,
-      "amount": 2477,
-      "sellers": [
-        {
-          "staff": "閻佳蓉",
-          "qty": 1
-        }
-      ]
-    }
-  ],
-  "notes": [
-    "總業績對帳一致：6002 開發活動場 1,052,823 元 ＋ 8001 高雄明誠 4,138,907 元 ＝ 全區合計 5,191,730 元。",
-    "同人代號歸戶：「劉淑萍」（5,800 元，單號 [8001] 2026121000037、[8001] 2026121000039、[8001] 2026121000041）已併入「劉淑萍活動」；「洪靖雯」（1,660 元，單號 [8001] 2026120800003、[8001] 2026120800024）已併入「洪靖雯活動」。",
-    "款號精準比對：取 13 碼商品代號第 3–8 碼去除前導 0 比對，避免 R8020/R80201、R8023/R80231、R8051/R80511 重複計數。",
-    "多人共單（37 筆）：[6002] 2026121300010（葉靜樺活動＋許容嫥活動）；[8001] 2026120800001（李孟蓁＋王玉如活動）；[8001] 2026120800002（林瑞芬活動＋許詩惠活動）；[8001] 2026120800003（洪靖雯活動＋許婷茵活動＋黃思嫺）；[8001] 2026120800004（張瓊文活動＋蘇鳳美）；[8001] 2026120800005（李孟蓁＋蔡欣樺活動）；[8001] 2026120800006（林瑞芬活動＋郭雯琪活動）；[8001] 2026120800007（吳秉蒨活動＋林瑞芬活動）；[8001] 2026120800008（林佳怡活動＋王玉如活動）；[8001] 2026120800009（翁淑惠＋蔡欣樺活動）；[8001] 2026120800010（劉淑萍活動＋閻佳蓉）；[8001] 2026120800011（劉淑萍活動＋許容嫥活動）；[8001] 2026120800012（蔡欣樺活動＋閻佳蓉）；[8001] 2026120800013（王玉如活動＋許婷茵活動）；[8001] 2026120800015（葉靜樺活動＋黃思嫺）；[8001] 2026120800016（蔡欣樺活動＋郭雯琪活動）；[8001] 2026120800017（劉淑萍活動＋張瓊文活動）；[8001] 2026120800018（林瑞芬活動＋許容嫥活動）；[8001] 2026120800019（劉淑萍活動＋王玉如活動）；[8001] 2026120800020（葉靜樺活動＋黃乙丹活動）；[8001] 2026120800021（劉淑萍活動＋王玉如活動）；[8001] 2026120800022（劉淑萍活動＋許婷茵活動）；[8001] 2026120800023（蔡欣樺活動＋黃思嫺）；[8001] 2026120800024（洪靖雯活動＋黃思嫺）；[8001] 2026120800025（葉靜樺活動＋郭雯琪活動）；[8001] 2026120800026（張瓊文活動＋王玉如活動）；[8001] 2026120800027（林瑞芬活動＋蘇鳳美）；[8001] 2026120800028（翁淑惠＋蔡欣樺活動）；[8001] 2026120800029（林瑞芬活動＋蘇鳳美）；[8001] 2026120800030（郭雯琪活動＋閻佳蓉）；[8001] 2026120800031（李孟蓁＋葉靜樺活動）；[8001] 2026120800032（葉靜樺活動＋許詩惠活動）；[8001] 2026120800034（許容嫥活動＋黃思嫺）；[8001] 2026120800035（許容嫥活動＋黃乙丹活動）；[8001] 2026120800042（張瓊文活動＋閻佳蓉）；[8001] 2026121300013（張瓊文活動＋葉靜樺活動）；[8001] 2026121300047（蔡欣樺活動＋黃思嫺），業績依明細歸屬各人，「實單合計」已扣除重複。",
-    "有效單數（淨）＝ 正單 － 退單，排除 25 筆 0 元單（贈品補領、同價換貨、補銷備品）。"
-  ]
+  }
 }
